@@ -42,7 +42,7 @@ const codeSurfaces = [
 const collections: Record<string, { files: string[]; enabled: boolean }> = {
   blog: { files: walk(path.join(root, 'src/content/blog'), /\.md$/).map(rel), enabled: true },
   articles: { files: walk(path.join(root, 'src/content/articles'), /\.md$/).map(rel), enabled: true },
-  projects: { files: walk(path.join(root, 'src/content/projects'), /\.md$/).map(rel), enabled: false },
+  projects: { files: walk(path.join(root, 'src/content/projects'), /\.md$/).map(rel), enabled: true },
   essays: { files: walk(path.join(root, 'src/content/essays'), /\.md$/).map(rel), enabled: false },
 };
 
