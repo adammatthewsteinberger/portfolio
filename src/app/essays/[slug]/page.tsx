@@ -4,6 +4,7 @@ import Image from 'next/image';
 import type { Metadata } from 'next';
 import Icon from '@/components/Icon';
 import EntryCard from '@/components/EntryCard';
+import ListenToThis from '@/components/ListenToThis';
 import MarkdownArticle from '@/components/MarkdownArticle';
 import {
   getCollectionEntry,
@@ -138,6 +139,8 @@ export default async function EssayPage({ params }: EssayPageProps) {
               <span className="text-[var(--color-text-muted)]">{essay.readTime}</span>
             </div>
           </div>
+
+          <ListenToThis collection="essays" slug={slug} />
 
           {essay.tags.length > 0 && (
             <ul className="flex justify-center flex-wrap gap-2 list-none p-0">

@@ -6,6 +6,7 @@ import remarkGfm from 'remark-gfm';
 import rehypeHighlight from 'rehype-highlight';
 import Link from 'next/link';
 import MultipleCTAs from '@/components/MultipleCTAs';
+import ListenToThis from '@/components/ListenToThis';
 import ProseTable from '@/components/ProseTable';
 import SecondEditionNudge from '@/components/SecondEditionNudge';
 import type { Metadata } from 'next';
@@ -105,6 +106,8 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
               <span className="text-[var(--color-text-muted)]">•</span>
               <span className="text-[var(--color-text-muted)]">{articleContent.meta.readTime}</span>
             </div>
+
+            <ListenToThis collection="articles" slug={slug} />
 
             <div className="bg-[var(--color-dark-card)] border border-[var(--color-dark-border)] rounded-xl p-6 md:p-8 article-body prose prose-invert max-w-none mb-8">
               <ReactMarkdown
