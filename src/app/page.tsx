@@ -43,7 +43,7 @@ export default function Home() {
 
   return (
     <>
-      {/* Hero — bottom line up front, for engineers */}
+      {/* Hero: bottom line up front, for engineers */}
       <section className="container mx-auto px-4 text-center md:text-left pt-8 pb-12">
         <h1 className="text-4xl md:text-5xl font-bold text-[var(--color-text-primary)] mb-3">
           Adam Matthew Steinberger
@@ -84,11 +84,11 @@ export default function Home() {
           <AskAdam />
         </div>
         <p className="text-sm font-mono text-[var(--color-text-muted)] max-w-xl mx-auto md:mx-0">
-          Always open for a connection or a coffee — adam@matthewsteinberger.com
+          Always open for a connection or a coffee: adam@matthewsteinberger.com
         </p>
       </section>
 
-      {/* Who this site is for — in priority order */}
+      {/* Who this site is for, in priority order */}
       <section className="container mx-auto px-4 py-12" aria-labelledby="audiences-heading">
         <h2 id="audiences-heading" className="text-2xl font-bold mb-2 text-center text-[var(--color-text-primary)]">Who This Is For</h2>
         <p className="text-center text-[var(--color-text-muted)] mb-8">Six ways in, in the order they matter to me.</p>
@@ -123,7 +123,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* What it guarantees — the mechanism, for engineers deciding whether to try it */}
+      {/* What it guarantees: the mechanism, for engineers deciding whether to try it */}
       <section className="container mx-auto px-4 py-12" aria-labelledby="guarantees-heading">
         <div className="max-w-4xl mx-auto">
           <h2 id="guarantees-heading" className="text-2xl font-bold text-[var(--color-text-primary)] mb-2">
@@ -173,14 +173,16 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Who's behind it — scope that reaches past one person's code */}
+      {/* Who's behind it: scope that reaches past one person's code */}
       <section className="container mx-auto px-4 py-12" aria-labelledby="behind-heading">
         <div className="max-w-4xl mx-auto">
           <h2 id="behind-heading" className="text-2xl font-bold mb-2 text-[var(--color-text-primary)]">Who&apos;s Behind It</h2>
           <p className="text-[var(--color-text-muted)] mb-2">
             Thirteen years of production systems in insurance, fintech, healthcare, and
-            cybersecurity, where identity, audit, and supply-chain controls are the requirement,
-            not the afterthought. Not just demos. Every number below is on its case study.
+            cybersecurity, where identity, audit, and supply-chain controls are part of the
+            requirement from the first day.
+            Production systems that run on real data and survive real review.
+            Every number below is on its case study.
           </p>
           <div className="inline-flex items-center gap-2 px-3 py-1 mb-6 rounded-full bg-[var(--color-accent-green)]/15 border border-[var(--color-accent-green)]/30 text-[var(--color-accent-green)] text-xs font-semibold">
             {availabilityLong()}
@@ -244,15 +246,15 @@ export default function Home() {
           Author of{' '}
           <Link href="/novice-to-navigator" className="text-[var(--color-accent-blue)] hover:underline">
             <em>Novice to Navigator: Your Guide to AI Chatbots for Business</em>
-          </Link>{' '}
-          — the first edition is free to read here. A second edition is in development.
+          </Link>
+          . The first edition is free to read here. A second edition is in development.
         </p>
         <div className="text-center mt-4">
           <Link href="/writing" className="text-[var(--color-accent-blue)] hover:underline font-medium">All the writing →</Link>
         </div>
       </section>
 
-      {/* Final CTA — the same memo as the top */}
+      {/* Final CTA: the same memo as the top */}
       <section className="container mx-auto px-4 py-12">
         <div className="max-w-2xl mx-auto text-center bg-gradient-to-br from-[var(--color-accent-blue)]/10 to-[var(--color-accent-green)]/10 border border-[var(--color-accent-blue)]/30 rounded-xl p-10">
           <h2 className="text-2xl font-bold text-[var(--color-text-primary)] mb-3">Join Me</h2>

@@ -14,7 +14,7 @@ describe('essays feed', () => {
     const xml = await response.text();
 
     expect(response.headers.get('Content-Type')).toBe('application/xml; charset=utf-8');
-    expect(xml).toContain('<title>Adam Matthew Steinberger — Essays</title>');
+    expect(xml).toContain('<title>Adam Matthew Steinberger: Essays</title>');
     expect(xml).toContain('<guid isPermaLink="true">https://vibewithadam.matthewsteinberger.com/essays/welcome</guid>');
     expect(xml).toContain('href="https://vibewithadam.matthewsteinberger.com/essays/feed.xml"');
     expect(xml).toContain('<category>autism</category>');

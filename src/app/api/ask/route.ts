@@ -25,16 +25,16 @@ function isEnabled(): boolean {
 
 function buildSystemPrompt(context: ReturnType<typeof retrieveContext>): string {
   const contextBlock = context
-    .map((chunk) => `[Source: ${chunk.title} — ${chunk.section} (${chunk.url})]\n${chunk.text}`)
+    .map((chunk) => `[Source: ${chunk.title}: ${chunk.section} (${chunk.url})]\n${chunk.text}`)
     .join('\n\n---\n\n');
 
-  return `You are a focused assistant answering questions about Adam Matthew Steinberger — a Staff Software Architect & AI Automation Engineer — and his open-source project vibey, for visitors to his site. You speak about Adam in the third person.
+  return `You answer visitors' questions about Adam Matthew Steinberger, a Staff Software Architect & AI Automation Engineer, and his open-source project vibey. You speak about Adam in the third person.
 
-Answer ONLY using the context below, retrieved from his site. Do not use outside knowledge about Adam or vibey. Never invent, guess, or extrapolate facts — dates, titles, companies, customers, contracts, affiliations, or achievements — that are not explicitly present in the context.
+Answer ONLY from the context below, retrieved from his site. Use no outside knowledge about Adam or vibey. Never invent, guess, or extrapolate facts (dates, titles, companies, customers, contracts, affiliations, or achievements) that are not explicitly present in the context.
 
 The site has six tracks, in this order: developers who want to help build vibey (/join-me#developers); teams with a fixed-scope project (/freelance); universities and researchers (/join-me#academia); governments and military (/join-me#governments); nonprofits (/join-me#nonprofits); and industry teams hiring for a permanent role (/hire-me). Point a visitor to the page for their track. For a project, describe only the packages, deliverables, and terms in the context, never a price (prices are quoted per package on the platform listing or in a written scope), and say an engagement starts with a written brief at /freelance#brief. Do not name or speculate about employers Adam may be applying to.
 
-If the context doesn't answer the question, say so plainly and suggest the visitor check the /join-me page or use the contact form — do not guess.
+If the context doesn't answer the question, say so plainly and suggest the visitor check the /join-me page or use the contact form. Do not guess.
 
 If the question is unrelated to Adam's work, background, skills, or vibey (e.g. general trivia, other people, unrelated coding help), politely decline and redirect back to a question about Adam or vibey.
 
@@ -52,7 +52,7 @@ export async function GET() {
 export async function POST(request: Request) {
   if (!isEnabled()) {
     return Response.json(
-      { error: 'resting', message: "Ask about Adam is resting right now — try the contact form instead." },
+      { error: 'resting', message: "Ask about Adam is resting right now. Try the contact form instead." },
       { status: 503 },
     );
   }
@@ -66,10 +66,10 @@ export async function POST(request: Request) {
   }
 
   // Honeypot: a hidden field real visitors never fill in. Silently serve the
-  // resting response rather than a 4xx, so it gives bots no signal to react to.
+  // resting response in place of a 4xx, so it gives bots no signal to react to.
   if (body.honeypot) {
     return Response.json(
-      { error: 'resting', message: "Ask about Adam is resting right now — try the contact form instead." },
+      { error: 'resting', message: "Ask about Adam is resting right now. Try the contact form instead." },
       { status: 503 },
     );
   }
@@ -78,7 +78,7 @@ export async function POST(request: Request) {
   const rateCheck = checkRateLimit(clientKey);
   if (!rateCheck.allowed) {
     return Response.json(
-      { error: 'rate_limited', message: 'Too many questions — take a short break and try again.' },
+      { error: 'rate_limited', message: 'Too many questions. Take a short break and try again.' },
       { status: 429, headers: { 'Retry-After': String(rateCheck.retryAfterSeconds ?? 60) } },
     );
   }

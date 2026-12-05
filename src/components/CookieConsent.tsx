@@ -26,7 +26,7 @@ export default function CookieConsent() {
 
   return (
     <>
-      {/* Bottom sheet — no full-screen backdrop; the rest of the page stays usable. */}
+      {/* Bottom sheet with no full-screen backdrop; the rest of the page stays usable. */}
       <div className="fixed bottom-0 left-0 right-0 p-4 z-[1051] pointer-events-none">
         <div className="container mx-auto max-w-4xl pointer-events-auto">
           <div className="bg-[var(--color-dark-card)] border border-[var(--color-dark-border)] rounded-xl shadow-2xl">

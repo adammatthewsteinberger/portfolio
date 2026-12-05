@@ -26,7 +26,7 @@
   --font-hebrew: var(--font-heebo), var(--font-sans);
 
   /* Signal colours from the banners: hairlines, eyebrows, and the exec chip
-     only — never text on a surface. */
+     only, and never text on a surface. */
   --color-signal: oklch(0.87 0.16 200);
   --color-edition-exec: oklch(0.72 0.24 340);
 
@@ -262,7 +262,7 @@
 }
 
 /* ========================================
-   EDITIONS — one palette, two densities.
+   EDITIONS: one palette, two densities.
    The executive edition (/for-executives) widens the measure, raises body
    size, and gives each section more air. Nothing here introduces a colour.
    ======================================== */
@@ -290,7 +290,7 @@
   background: linear-gradient(90deg, var(--color-signal), var(--color-edition-exec));
 }
 
-/* Section headings reveal as they enter the viewport — CSS only, no JS,
+/* Section headings reveal as they enter the viewport. CSS only, no JS,
    and only for readers who haven't asked for reduced motion. */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {

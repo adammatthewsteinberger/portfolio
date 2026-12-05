@@ -137,8 +137,8 @@ describe('InfiniteScrollBlog', () => {
 
   describe('edge cases', () => {
     it('stops offering more posts once a load returns nothing new', async () => {
-      // `hasMore` is seeded once from props and isn't resynced on prop
-      // changes (a deliberate lazy-initializer trade-off — see
+      // `hasMore` is seeded once from props and is never resynced on prop
+      // changes (a deliberate lazy-initializer trade-off, see
       // InfiniteScrollBlog.tsx). Shrinking `allPosts` after the first render
       // reproduces the case where a scheduled load finds nothing left,
       // exercising the `newPosts.length === 0` branch.
@@ -210,7 +210,7 @@ describe('InfiniteScrollBlog', () => {
       expect(screen.getByText('Loading more articles...')).toBeInTheDocument();
 
       // A scroll event that fires mid-load should be a no-op (the loading
-      // guard short-circuits it) rather than scheduling a second load.
+      // guard short-circuits it) and no second load is scheduled.
       Object.defineProperty(window, 'innerHeight', { value: 800, configurable: true });
       Object.defineProperty(document.documentElement, 'scrollTop', {
         value: 5000,
@@ -225,14 +225,14 @@ describe('InfiniteScrollBlog', () => {
       await waitFor(() => {
         expect(screen.getByText('Test Post 4')).toBeInTheDocument();
       });
-      // Only the batch from the original click landed — posts 4-6.
+      // Only the batch from the original click landed: posts 4-6.
       expect(screen.queryByText('Test Post 7')).not.toBeInTheDocument();
     });
 
     it('a bottom-of-page scroll is a no-op once hasMore is already false', () => {
       // hasMore is already false here (6 posts, 6 per page): no "Load More"
       // button renders, and a scroll event past the threshold must hit the
-      // `!hasMore` side of the loadMorePosts guard rather than re-loading.
+      // `!hasMore` side of the loadMorePosts guard and skip a reload.
       const posts = createMockPosts(6);
       render(<InfiniteScrollBlog allPosts={posts} postsPerPage={6} />);
 

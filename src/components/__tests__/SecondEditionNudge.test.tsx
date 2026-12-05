@@ -63,7 +63,7 @@ describe('SecondEditionNudge', () => {
     expect(screen.queryByText(/second edition is in the works/i)).not.toBeInTheDocument();
   });
 
-  it('never locks page scroll — no scroll-lock side effects on mount', () => {
+  it('never locks page scroll: no scroll-lock side effects on mount', () => {
     mockUseScrollDepth.mockReturnValue(true);
     document.body.style.overflow = '';
 

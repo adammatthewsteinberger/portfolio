@@ -21,7 +21,7 @@ export function GET() {
   }));
 
   const xml = buildRss({
-    title: 'Adam Matthew Steinberger — Essays',
+    title: 'Adam Matthew Steinberger: Essays',
     description: essaysSection.description,
     link: `${DOMAIN}${ESSAYS_PATH}`,
     selfLink: `${DOMAIN}${ESSAYS_FEED_PATH}`,

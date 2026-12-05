@@ -80,6 +80,15 @@ After adding a `.md` file, also add its slug/metadata to the corresponding `src/
 
 Do not invent or round up metrics in case studies, blog posts, or anywhere else on the site. Every stat on `/work/*` should be traceable to the résumé, LinkedIn, or a source doc — if you can't verify a number, use honest qualitative language instead ("significant growth" rather than "10x growth"). This has already caused one cleanup pass (removing fabricated percentages from several case studies) — don't reintroduce the pattern.
 
+## Voice
+
+Every word a visitor, a crawler, or the chat bot can reach follows `docs/voice.md`. The rules a machine can check are enforced by `src/__tests__/voice.test.ts`:
+
+- **No em dash and no en dash**, in copy or in comments. Ranges take a hyphen ("2013-2015") or "to".
+- **No contrast framing**: no "isn't X, it's Y", "not just X but Y", "X, not Y", "rather than". Say what the thing is.
+
+The rest is craft, and `docs/voice.md` holds it: the C. S. Lewis register (plain words, one concrete picture per idea, quiet confidence); intelligence shown through depth and specifics and never claimed; and teaching written as a dialogue between **Professor Feynman** and a student named **Daniel**, using the Feynman method (name the idea plainly, give a picture, have the student explain it back and find the gap, simplify again). Dialogue lines are always original. Do not put version numbers of vibey or vibey-engine in copy; they go stale on every release.
+
 ## Audiences (open source first, freelance second, hiring sixth)
 
 The site serves tracks in priority order — open-source developers, freelance clients, universities and academia, governments and military, nonprofits, then industry hiring teams (`src/data/tracks.ts` drives the homepage "Who This Is For" cards; the header keeps three entries, Join Me, Freelance, and Hire Me, because `/join-me` covers the open-source audiences). The consulting pitch retired by the-vibey-project/vibey#238 stays retired; freelance work is a different, narrower thing. Concretely:

@@ -2,14 +2,14 @@ import { describe, expect, it } from 'vitest';
 import { INVITATION, INVITATION_CTA, quickstart } from '../quickstart';
 
 describe('quickstart', () => {
-  it('is the vibey 4.2 README quickstart: one install, a database, then vibey commands', () => {
+  it('is the vibey README quickstart: one install, a database, then vibey commands', () => {
     expect(quickstart[0].cmd).toBe('uv tool install vibey-engine');
     expect(quickstart[1].cmd).toMatch(/^export VIBEY_PG_URL=/);
     for (const step of quickstart.slice(2)) {
       expect(step.cmd).toMatch(/^vibey /);
     }
     // The paid path names its provider and its engines; Cursor and Antigravity are
-    // retired (ADR-0078) and 4.x refuses a config that still names them.
+    // retired (ADR-0078) and the engine refuses a config that still names them.
     const worker = quickstart.find((step) => step.cmd.startsWith('vibey worker'))?.cmd;
     expect(worker).toMatch(/--provider claudeloop/);
     expect(worker).toMatch(/--engines claudeloop,codexloop/);

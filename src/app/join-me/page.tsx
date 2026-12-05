@@ -10,17 +10,18 @@ import {
   helpWanted,
   nonprofitClaims,
 } from '@/data/audiences';
+import Dialogue from '@/components/Dialogue';
 import { INVITATION, quickstart } from '@/data/quickstart';
 import { OG_IMAGE } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Join Me — Help Build vibey',
+  title: 'Join Me: Help Build vibey',
   description:
     'I’m looking for developers to help build vibey, the open-source conductor for autonomous software delivery. Here is how to get started. Nonprofits, universities and academia, and governments and military each have their own section.',
   alternates: { canonical: '/join-me' },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'Join Me — Help Build vibey | Adam Matthew Steinberger',
+    title: 'Join Me: Help Build vibey | Adam Matthew Steinberger',
     description:
       'How developers get started on vibey, what it offers nonprofits, the research paper and book for universities, and what it offers governments and the military.',
     url: 'https://vibewithadam.matthewsteinberger.com/join-me',
@@ -70,7 +71,7 @@ export default function JoinMePage() {
         </p>
       </section>
 
-      {/* 1 — Developers */}
+      {/* 1. Developers */}
       <section id="developers" aria-labelledby="developers-heading" className="container mx-auto px-4 py-10 scroll-mt-24">
         <div className="max-w-3xl mx-auto">
           <p className="text-xs font-mono uppercase tracking-wider text-[var(--color-accent-blue)] mb-2">01 · Developers</p>
@@ -82,7 +83,7 @@ export default function JoinMePage() {
             one loses the thread, re-explaining everything after a crash, and watching a run die at
             2am because one vendor&apos;s credits ran out. vibey takes that job over. It interviews you
             until the spec is sharp, builds unattended across a pool of engines, and brings you back only
-            for the decisions that are genuinely yours.
+            for the decisions that are yours.
           </p>
           <p className="text-[var(--color-text-muted)]">
             It&apos;s MIT licensed and one <code>uv tool install</code> away. The whole family lives in{' '}
@@ -108,6 +109,7 @@ export default function JoinMePage() {
                 {step.commands.length > 0 && (
                   <pre className="mt-3 mb-0 overflow-x-auto"><code>{step.commands.join('\n')}</code></pre>
                 )}
+                {step.dialogue && <Dialogue dialogue={step.dialogue} label={`${step.title}, explained`} />}
                 {step.links.length > 0 && (
                   <p className="text-sm mt-3 mb-0 flex flex-wrap gap-x-4 gap-y-1">
                     {step.links.map((link) => (
@@ -157,14 +159,14 @@ export default function JoinMePage() {
               It got the mechanical work right: the page, the component variant, the footer and sitemap
               entries, the tests, and the docs. A human still had to fix three things afterward: the core
               routing criterion it skipped, a relative canonical, and first-person copy on a page that
-              speaks in the third person. That&apos;s the honest state of autonomous delivery in 2026, and
-              it&apos;s why the spec, the gates, and the review are the product, not the model.
+              speaks in the third person. That is where autonomous delivery stands in 2026, and it is
+              why the spec, the gates, and the review are the product.
             </p>
           </div>
         </div>
       </section>
 
-      {/* 2 — Nonprofits */}
+      {/* 2. Nonprofits */}
       <section id="nonprofits" aria-labelledby="nonprofits-heading" className="container mx-auto px-4 py-10 scroll-mt-24">
         <div className="max-w-3xl mx-auto">
           <p className="text-xs font-mono uppercase tracking-wider text-[var(--color-accent-purple)] mb-2">02 · Nonprofits</p>
@@ -175,7 +177,7 @@ export default function JoinMePage() {
             Nonprofits run on small budgets, volunteer time, and the trust of donors and funders. Software
             has to be affordable to keep, understandable by the next volunteer, and able to say what it
             did when someone asks. Here is what vibey offers against those constraints. Each claim links to
-            its source, so you can check it instead of trusting it.
+            its source, so you can check it yourself.
           </p>
           <div className="space-y-4 mt-6">
             {nonprofitClaims.map((claim) => (
@@ -206,7 +208,7 @@ export default function JoinMePage() {
         </div>
       </section>
 
-      {/* 3 — Universities and academia */}
+      {/* 3. Universities and academia */}
       <section id="academia" aria-labelledby="academia-heading" className="container mx-auto px-4 py-10 scroll-mt-24">
         <div className="max-w-3xl mx-auto">
           <p className="text-xs font-mono uppercase tracking-wider text-[var(--color-accent-gold)] mb-2">03 · Universities and academia</p>
@@ -265,7 +267,7 @@ export default function JoinMePage() {
         </div>
       </section>
 
-      {/* 4 — Governments and military */}
+      {/* 4. Governments and military */}
       <section id="governments" aria-labelledby="governments-heading" className="container mx-auto px-4 py-10 scroll-mt-24">
         <div className="max-w-3xl mx-auto">
           <p className="text-xs font-mono uppercase tracking-wider text-[var(--color-accent-green)] mb-2">04 · Governments and military</p>
@@ -277,7 +279,7 @@ export default function JoinMePage() {
             artifact has to be attributable, and every automated decision has to be reconstructible after
             the fact. Work has to continue when a vendor or a network is denied, and no capability can
             depend on a supplier&apos;s continued goodwill. Here is what vibey offers against those
-            obligations. Each claim links to its source, so you can check it instead of trusting it.
+            obligations. Each claim links to its source, so you can check it yourself.
           </p>
           <div className="space-y-4 mt-6">
             {governmentClaims.map((claim) => (

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
 };
 
-// The vibey audiences, in priority order — each door opens its section of /join-me.
+// The vibey audiences, in priority order. Each door opens its section of /join-me.
 const ICONS: Record<(typeof audiences)[number]['id'], string> = { developers: 'fa-code-branch', nonprofits: 'fa-hand-holding-heart', academia: 'fa-graduation-cap', governments: 'fa-shield-halved' };
 const doors = audiences.map((audience) => ({
   icon: ICONS[audience.id],
@@ -78,7 +78,7 @@ export default function ContactPage() {
         <div className="text-center mb-8">
           <h2 className="text-2xl font-bold text-[var(--color-text-primary)] mb-2">Or Send Me a Message</h2>
           <p className="text-[var(--color-text-muted)]">
-            Tell me the problem, not the solution you have in mind.
+            Describe the problem you need solved.
           </p>
         </div>
 

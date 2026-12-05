@@ -23,19 +23,19 @@ const families: { family: OpenSourcePackage['family']; title: string; blurb: str
     family: 'loop',
     title: 'The *loop engines',
     blurb:
-      'One contract, one onion architecture, five vendors. Each runner drives a different coding agent without ever blocking on a human, and tells an exhausted rate-limit window apart from exhausted credits so a build can rotate to another engine instead of dying.',
+      'One contract, one onion architecture, five vendors. Each runner drives a different coding agent without ever blocking on a human, and tells an exhausted rate-limit window apart from exhausted credits so a build can rotate to another engine and keep going.',
   },
   {
     family: 'vibey',
     title: 'vibey and its tooling',
     blurb:
-      'The conductor that turns those runners into autonomous delivery — spec interview, design pass, unattended build, review, opt-in deploy — plus the release automation, the skills marketplace, and the Azure runtime layer that grew up around it.',
+      'The conductor that turns those runners into autonomous delivery: spec interview, design pass, unattended build, review, opt-in deploy. Around it grew the release automation, the skills marketplace, and the Azure runtime layer.',
   },
 ];
 
 const SITE_URL = 'https://vibewithadam.matthewsteinberger.com';
 
-// One distribution and one repository since vibey 1.0.0 (ADR-0037), so the
+// One distribution and one repository since ADR-0037, so the
 // structured data is one SoftwareSourceCode with each item in
 // src/data/open-source.ts as a part, linked to its source directory. Generated,
 // so it can never list something the page doesn't.
