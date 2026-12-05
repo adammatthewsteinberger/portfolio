@@ -7,7 +7,7 @@ import { CyberFrame, CyberTitle, OG_SIZE, loadOgFonts } from '@/app/_og/CyberFra
 // Routes with their own opengraph-image (blog, work) keep theirs.
 export const size = OG_SIZE;
 export const contentType = 'image/png';
-export const alt = 'Adam Matthew Steinberger — Staff Software Architect & AI Automation Engineer';
+export const alt = 'Adam Matthew Steinberger: Staff Software Architect & AI Automation Engineer';
 
 export default async function Image() {
   return new ImageResponse(

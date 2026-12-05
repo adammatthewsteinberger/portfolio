@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     },
   },
   // Set GOOGLE_SITE_VERIFICATION in the Netlify environment once a real
-  // Search Console token exists — do not put the GA4 measurement ID here.
+  // Search Console token exists. Do not put the GA4 measurement ID here.
   verification: process.env.GOOGLE_SITE_VERIFICATION
     ? { google: process.env.GOOGLE_SITE_VERIFICATION }
     : undefined,

@@ -218,7 +218,7 @@ describe('AskAdam', () => {
     fetchMock.mockResolvedValueOnce({
       ok: false,
       body: null,
-      json: async () => ({ message: 'Too many questions — take a short break and try again.' }),
+      json: async () => ({ message: 'Too many questions. Take a short break and try again.' }),
     });
     global.fetch = fetchMock;
     const user = userEvent.setup();
@@ -238,7 +238,7 @@ describe('AskAdam', () => {
     fetchMock.mockResolvedValueOnce({
       ok: false,
       body: null,
-      json: async () => ({ message: 'Out of coffee — send more, please! ☕ (Or join us at /join-me; we need all the brainpower we can get.)' }),
+      json: async () => ({ message: 'The coffee has run out. Send more, please ☕ (Or join us at /join-me; we can use every hand.)' }),
     });
     global.fetch = fetchMock;
     const user = userEvent.setup();
@@ -248,7 +248,7 @@ describe('AskAdam', () => {
     await user.click(screen.getByText(/can vibey run on local models/i));
 
     await waitFor(() => {
-      expect(screen.getByText(/out of coffee/i)).toBeInTheDocument();
+      expect(screen.getByText(/coffee has run out/i)).toBeInTheDocument();
     });
     expect(screen.getByRole('link', { name: '/join-me' })).toHaveAttribute('href', '/join-me');
   });
@@ -279,7 +279,7 @@ describe('AskAdam', () => {
     const fetchMock = vi.fn();
     fetchMock.mockResolvedValueOnce(mockEnabledStatusResponse());
     fetchMock.mockResolvedValueOnce(
-      mockStreamingResponse([{ type: 'error', message: 'Something went wrong answering that — try again in a moment.' }]),
+      mockStreamingResponse([{ type: 'error', message: 'Something went wrong answering that. Try again in a moment.' }]),
     );
     global.fetch = fetchMock;
     const user = userEvent.setup();

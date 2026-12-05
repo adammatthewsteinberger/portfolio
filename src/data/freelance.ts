@@ -1,5 +1,5 @@
 /**
- * Fixed-scope freelance work — the site's second track, behind the open-source
+ * Fixed-scope freelance work, the site's second track, behind the open-source
  * work and ahead of academia, governments, nonprofits, and hiring. /freelance renders it; the homepage, the header,
  * the site directory, llms.txt, and the "Ask about Adam" knowledge base read it.
  *
@@ -24,7 +24,7 @@ export interface Offer {
   title: string;
   /** Who it is for, in the client's own terms. */
   forWhom: string;
-  /** What arrives at the end. Nouns, not adjectives. */
+  /** What arrives at the end. Nouns, and no adjectives. */
   deliverables: string[];
   /** Work already delivered, copied from the résumé: numbers and nouns. */
   proof: string;
@@ -135,7 +135,7 @@ export const workingAgreement: Step[] = [
   },
   {
     title: 'Room to do it properly',
-    body: 'I take on no more than three engagements at a time, so yours gets steady attention rather than a slot between other meetings.',
+    body: 'I take on no more than three engagements at a time, so yours gets steady attention and no slot squeezed between other meetings.',
   },
   {
     title: 'AI-assisted, signed off by a person',
@@ -143,7 +143,7 @@ export const workingAgreement: Step[] = [
   },
 ];
 
-/** What a written brief covers — the questions a first call would otherwise ask. */
+/** What a written brief covers: the questions a first call would otherwise ask. */
 export const briefPrompts: string[] = [
   'What should exist when the work is done',
   'What you have now: the repository, the identity tenant, or the documents',
@@ -177,7 +177,7 @@ export function listedPlatforms(list: Platform[] = platforms): Platform[] {
   return list.filter((p): p is Platform & { profileUrl: string } => Boolean(p.profileUrl));
 }
 
-/** The answer to "Can we work through Upwork or Fiverr?" — true for whichever profiles are live. */
+/** The answer to "Can we work through Upwork or Fiverr?", true for whichever profiles are live. */
 export function platformAnswer(list: Platform[] = platforms): string {
   const live = listedPlatforms(list);
   const stay = 'If we meet on a platform, the whole engagement stays on that platform.';
@@ -208,7 +208,7 @@ export function freelanceFaq(list: Platform[] = platforms): Question[] {
     {
       question: 'Do you use AI to do the work?',
       answer:
-        'Yes, as a tool. AI coding agents work under strict gates: typed code, tests, and review. I review and sign off everything that ships, and I say so at the start rather than waiting to be asked.',
+        'Yes, as a tool. AI coding agents work under strict gates: typed code, tests, and review. I review and sign off everything that ships, and I say so at the start without waiting to be asked.',
     },
     {
       question: 'What happens to our code and data?',

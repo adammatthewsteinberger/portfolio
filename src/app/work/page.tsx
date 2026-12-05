@@ -6,12 +6,12 @@ import { OG_IMAGE } from '@/lib/seo';
 
 export const metadata: Metadata = {
   title: 'Work | Case Studies in AI, Azure & Automation',
-  description: 'Case studies in RAG systems, event-driven microservices, and AI automation — built by Adam Matthew Steinberger, Staff Software Architect & AI Automation Engineer.',
+  description: 'Case studies in RAG systems, event-driven microservices, and AI automation, built by Adam Matthew Steinberger, Staff Software Architect & AI Automation Engineer.',
   alternates: { canonical: '/work' },
   openGraph: {
     images: [OG_IMAGE],
     title: 'Work | Case Studies in AI, Azure & Automation | Adam Matthew Steinberger',
-    description: 'Case studies in RAG systems, event-driven microservices, and AI automation — built by Adam Matthew Steinberger, Staff Software Architect & AI Automation Engineer.',
+    description: 'Case studies in RAG systems, event-driven microservices, and AI automation, built by Adam Matthew Steinberger, Staff Software Architect & AI Automation Engineer.',
     url: 'https://vibewithadam.matthewsteinberger.com/work',
   },
 };
@@ -30,7 +30,7 @@ export default function WorkPage() {
       <section className="text-center pt-8 pb-16 container mx-auto px-4">
         <h1 className="text-4xl md:text-5xl font-bold text-[var(--color-text-primary)] mb-4">Work</h1>
         <p className="text-xl text-[var(--color-text-muted)] max-w-3xl mx-auto">
-          Case studies from 13+ years of shipping software — the past year at The Vizius Group first,
+          Case studies from 13+ years of shipping software. The past year at The Vizius Group comes first,
           then consulting engagements, Lima One Capital, and volunteer work. Every number is traceable.
         </p>
       </section>

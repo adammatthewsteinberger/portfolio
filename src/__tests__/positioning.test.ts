@@ -9,9 +9,9 @@ const read = (rel: string) => fs.readFileSync(path.join(process.cwd(), rel), 'ut
 // plain-terms/CEO lane — that copy lives in src/data/expertise.ts, where it
 // feeds the knowledge base only.
 describe('positioning', () => {
-  it('the homepage states the "Not just demos" thesis exactly once', () => {
+  it('the homepage states the production thesis exactly once', () => {
     const home = read('src/app/page.tsx');
-    expect(home.match(/Not just demos\./g)?.length).toBe(1);
+    expect(home.match(/Production systems that run on real data and survive real review\./g)?.length).toBe(1);
   });
 
   it('the engineering pages render no plain-terms lane', () => {

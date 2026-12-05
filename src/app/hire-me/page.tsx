@@ -9,7 +9,7 @@ const DESCRIPTION =
   'Staff Software Architect & AI Automation Engineer: AI platforms, auth and identity, and secretless, auditable deployments for regulated environments. US citizen, Albany, NY, Greenville, SC, or US remote.';
 
 export const metadata: Metadata = {
-  title: 'Hire Me — Staff Software Architect & AI Automation Engineer',
+  title: 'Hire Me: Staff Software Architect & AI Automation Engineer',
   description: `${availabilityHeading()}. ${DESCRIPTION}`,
   alternates: { canonical: '/hire-me' },
   openGraph: {
@@ -26,10 +26,10 @@ const facts: { label: string; value: string }[] = [
     value:
       'Staff+ Software Engineer (AI platform, auth and identity, regulated and public-sector deployments) · Forward Deployed AI Engineer · Staff Software Architect',
   },
-  { label: 'Location', value: 'Albany, NY or Greenville, SC — remote preferred; open to US remote anywhere' },
+  { label: 'Location', value: 'Albany, NY or Greenville, SC; remote preferred, open to US remote anywhere' },
   { label: 'Available', value: availabilityFact() },
   { label: 'Employment types', value: 'W2 full-time preferred; contract-to-hire considered' },
-  { label: 'Work authorization', value: 'US citizen — no sponsorship required' },
+  { label: 'Work authorization', value: 'US citizen; no sponsorship required' },
   {
     label: 'Specialties',
     value:
@@ -43,10 +43,10 @@ const facts: { label: string; value: string }[] = [
 ];
 
 const looking: string[] = [
-  'A role where AI platform, identity, or security architecture is the job, not a side quest',
+  'A role where AI platform, identity, or security architecture is the job itself',
   'Putting models into real operations, embedded with the people who run them, from discovery to production',
   'Regulated or public-sector work, where auditability and human sign-off are requirements from the first day',
-  'Hard, ambiguous problems, with room to design the solution and not only implement a ticket',
+  'Hard, open-ended problems, with room to design the solution and build it',
   'A team that writes things down: design docs, decision records, and reviews in the open',
   'Albany, NY-based, Greenville, SC-based, or US remote',
 ];
@@ -68,8 +68,7 @@ export default function HireMePage() {
           Hire Me
         </h1>
         <p className="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">
-          Everything a recruiter or hiring manager needs, in one place — no scrolling through a
-          blog to find it.
+          Everything a recruiter or hiring manager needs, on one page.
         </p>
       </section>
 
@@ -193,7 +192,7 @@ export default function HireMePage() {
             Want to talk?
           </h2>
           <p className="text-[var(--color-text-muted)] mb-8">
-            Tell me about the role — I&apos;ll get back to you within 24 hours. References
+            Tell me about the role. I&apos;ll get back to you within 24 hours. References
             available on request.
           </p>
           <ContactForm />
@@ -214,8 +213,8 @@ export default function HireMePage() {
         </p>
         <p className="text-sm text-[var(--color-text-muted)] mt-6">
           Prefer to contribute first?{' '}
-          <Link href="/join-me#developers" className="hover:underline">Help build vibey — how to get started</Link>.
-          {' '}Need one defined piece of work instead of a hire?{' '}
+          <Link href="/join-me#developers" className="hover:underline">Help build vibey: how to get started</Link>.
+          {' '}Need one defined piece of work done?{' '}
           <Link href="/freelance" className="hover:underline">See the fixed-scope packages</Link>.
         </p>
       </section>

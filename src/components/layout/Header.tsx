@@ -62,7 +62,7 @@ export default function Header({ preview = false }: HeaderProps = {}) {
               <a href={`https://${SITE_HOST}/`} className="underline" style={{ color: '#000000' }}>live site</a>
             </span>
             <span className="hidden sm:inline">
-              Preview build — the&nbsp;<code>develop</code>&nbsp;branch. The live site is&nbsp;
+              Preview build: the&nbsp;<code>develop</code>&nbsp;branch. The live site is&nbsp;
               <a href={`https://${SITE_HOST}/`} className="underline" style={{ color: '#000000' }}>{SITE_HOST}</a>.
             </span>
           </div>

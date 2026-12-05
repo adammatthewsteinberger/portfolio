@@ -17,7 +17,7 @@ describe('Header', () => {
     expect(document.querySelector('a[href="/hire-me"]')).not.toBeNull();
     expect(document.querySelector('a[href^="/for-executives"]')).toBeNull();
     // Desktop nav is present in the DOM even on narrow test viewports
-    // (hidden via a lg: class, not removed), so getAllByRole is used since
+    // (hidden via a lg: class but still present), so getAllByRole is used since
     // the mobile panel can also contain matching links once opened.
     expect(screen.getAllByRole('link', { name: 'Story' }).length).toBeGreaterThan(0);
     expect(screen.getAllByRole('link', { name: 'Expertise' }).length).toBeGreaterThan(0);
@@ -59,7 +59,7 @@ describe('Header', () => {
     expect(screen.getByRole('button', { name: 'Open menu' })).toBeInTheDocument();
   });
 
-  it('opens the mobile menu on click, and it contains the nav links, Hire Me, contact, and the contributors pill — never the retired pages', () => {
+  it('opens the mobile menu on click, and it contains the nav links, Hire Me, contact, and the contributors pill, and none of the retired pages', () => {
     render(<Header />);
 
     fireEvent.click(screen.getByRole('button', { name: 'Open menu' }));

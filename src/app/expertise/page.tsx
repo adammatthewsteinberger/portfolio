@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Metadata } from 'next';
+import Dialogue from '@/components/Dialogue';
 import { fullStack, specialtyGroups } from '@/data/expertise';
 import { projects } from '@/data/projects';
 import { OG_IMAGE } from '@/lib/seo';
@@ -28,7 +29,7 @@ export default function ExpertisePage() {
           Expertise
         </h1>
         <p className="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">
-          Six specialties and how I design. Each one in full, with the rule I actually apply and
+          Six specialties and how I design. Each one in full, with the rule I apply and
           the work where I applied it.
         </p>
       </section>
@@ -65,6 +66,7 @@ export default function ExpertisePage() {
                     <h3 className="text-lg font-bold text-[var(--color-text-primary)] mb-3">{pillar.title}</h3>
                     <p className="text-[var(--color-text-muted)] mb-3">{pillar.engineer}</p>
                     <p className="text-sm italic text-[var(--color-accent-blue)] mb-0">{pillar.rule}</p>
+                    {pillar.dialogue && <Dialogue dialogue={pillar.dialogue} label={`${pillar.title}, explained`} />}
                   </article>
                 ))}
               </div>

@@ -12,7 +12,7 @@ export function useBotDetection(): boolean {
 
   useEffect(() => {
     // navigator.userAgent isn't available during SSR render, so this has to
-    // run client-side after mount rather than as a lazy useState initializer.
+    // run client-side after mount, in place of a lazy useState initializer.
     const userAgent = navigator.userAgent.toLowerCase();
 
     const botPatterns = [

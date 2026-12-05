@@ -257,7 +257,7 @@ describe('CookieConsent', () => {
   });
 
   describe('accessibility', () => {
-    it('renders as a non-blocking bottom sheet, not a full-screen backdrop', () => {
+    it('renders as a non-blocking bottom sheet with no full-screen backdrop', () => {
       render(<CookieConsent />);
       // The banner sits in a pointer-events-none wrapper so the rest of the
       // page stays interactive; only its inner card captures clicks.

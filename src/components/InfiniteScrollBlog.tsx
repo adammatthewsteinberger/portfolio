@@ -10,7 +10,7 @@ interface InfiniteScrollBlogProps {
 }
 
 export default function InfiniteScrollBlog({ allPosts, postsPerPage = 6 }: InfiniteScrollBlogProps) {
-  // Lazy initializers rather than a mount effect: allPosts/postsPerPage are
+  // Lazy initializers in place of a mount effect: allPosts/postsPerPage are
   // plain props (no browser-only API involved), so the first batch can be
   // computed synchronously without risking an SSR/client mismatch.
   const [displayedPosts, setDisplayedPosts] = useState<BlogContent[]>(() =>

@@ -13,7 +13,7 @@ const DISMISSED_KEY = 'n2n-second-edition-nudge-dismissed';
  * A soft, dismissable nudge toward the "second edition in development" email
  * capture. Unlike the old ContentGateModal it never locks scroll, never
  * fires more than once per session, and never links to Amazon (the book
- * isn't for sale — see /books).
+ * is not for sale; see /books).
  */
 export default function SecondEditionNudge() {
   const [visible, setVisible] = useState(false);
@@ -57,7 +57,7 @@ export default function SecondEditionNudge() {
       </h3>
       <p className="text-sm text-[var(--color-text-muted)] mb-4">
         You&apos;re reading the first edition, free. The second edition adds real case studies
-        and named research. It isn&apos;t for sale yet — get notified when it ships.
+        and named research. It is not for sale yet. Get notified when it ships.
       </p>
       <div className="flex gap-2">
         <a

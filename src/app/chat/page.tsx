@@ -4,7 +4,7 @@ import { AskAdam } from '@/components/AskAdam';
 import { OG_IMAGE } from '@/lib/seo';
 
 // Canonical home of this page. vibewithadam.matthewsteinberger.com/chat 308s here and the
-// chat host's "/" is rewritten to this route — see next.config.ts.
+// chat host's "/" is rewritten to this route; see next.config.ts.
 const CHAT_URL = 'https://chatwithadam.matthewsteinberger.com/';
 
 export const metadata: Metadata = {
@@ -32,7 +32,7 @@ export default function ChatPage() {
         </h1>
         <p className="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">
           Ask about Adam&apos;s work, his open-source project vibey, or how to get involved. Answers
-          come only from what&apos;s actually on this site, and each session is capped at six questions.
+          come only from what&apos;s on this site, and each session is capped at six questions.
         </p>
       </section>
 

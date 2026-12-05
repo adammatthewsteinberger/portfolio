@@ -4,7 +4,7 @@ import { RAJDHANI_BOLD_B64, SHARE_TECH_MONO_B64 } from './fonts.generated';
 /**
  * Shared cyberpunk frame for the dynamic Open Graph images (blog posts, case
  * studies). Satori (next/og) supports only a subset of CSS, so this uses
- * gradients, borders and absolutely-positioned divs — no filters or SVG.
+ * gradients, borders and absolutely-positioned divs, with no filters or SVG.
  * The site-wide card (src/app/opengraph-image.tsx) uses the same frame.
  */
 export const OG_SIZE = { width: 1200, height: 630 };

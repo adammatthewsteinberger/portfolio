@@ -2,8 +2,8 @@
  * In-memory rate limiting and spend cap for the "Ask about Adam" bot.
  *
  * Cloudflare Workers can scale to multiple concurrent isolates, each with
- * its own memory, and cold starts reset it entirely — so these caps are a
- * best-effort backstop against a single hot isolate being hammered, not a
+ * its own memory, and cold starts reset it entirely, so these caps are a
+ * best-effort backstop against a single hot isolate being hammered. It gives no
  * hard guarantee across the whole deployment. Combined with the per-request
  * turn cap and honeypot check, that's an acceptable tradeoff for a low-value
  * chat widget without shared KV state.
@@ -73,7 +73,7 @@ export function recordOutputTokens(count: number): void {
 
 export function clientKeyFromHeaders(headers: Headers): string {
   // Cloudflare sets CF-Connecting-IP at the edge; clients cannot override it.
-  // Do not trust x-nf-client-connection-ip or the first XFF hop — both are
+  // Do not trust x-nf-client-connection-ip or the first XFF hop. Both are
   // client-spoofable on Workers and would let an attacker rotate rate-limit keys.
   const cfIp = headers.get('cf-connecting-ip')?.trim();
   if (cfIp) return cfIp;

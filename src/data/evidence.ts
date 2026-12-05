@@ -2,20 +2,20 @@
  * The proof, stated once.
  *
  * Two sets of facts, both copied from the résumé (Anthropic and Palantir
- * editions, September 2026) and nowhere else — see the content-integrity rule
+ * editions, September 2026) and nowhere else; see the content-integrity rule
  * in AGENTS.md. The homepage, /hire-me, and the RAG knowledge base all render
  * from here so a number can only drift in one place.
  *
  * - `vibeyGuarantees`: what vibey promises an engineer who runs it. Written for
- *   the open-source visitor first — the primary audience.
+ *   the open-source visitor first, the primary audience.
  * - `staffEvidence`: scope that reaches past one person's code. Written for the
- *   hiring reader — the second audience.
+ *   hiring reader, the second audience.
  */
 
 export interface Evidence {
-  /** Short label, read first. States the claim, not the topic. */
+  /** Short label, read first. A claim, stated whole. */
   claim: string;
-  /** The facts that prove it — numbers and nouns, no adjectives. */
+  /** The facts that prove it: numbers and nouns, no adjectives. */
   proof: string;
   /** Where to verify it on this site. */
   href: string;
@@ -62,7 +62,7 @@ export const staffEvidence: Evidence[] = [
     href: '/work/identity-governance-as-code',
   },
   {
-    claim: 'Built for review, not just for launch',
+    claim: 'Built to be reviewed',
     proof:
       'Workload-identity auth with no API keys in the path. HMAC-signed, hash-chained, write-once audit trail. SBOMs, keyless signing, and policy-as-code admission. Controls mapped to OWASP LLM Top 10 and NIST AI RMF.',
     href: '/work/ai-governance-gateway',
@@ -76,8 +76,7 @@ export const staffEvidence: Evidence[] = [
 ];
 
 /**
- * How Adam works with a customer or a new team. Four steps, in order —
- * the résumé's own wording.
+ * How Adam works with a customer or a new team. Four steps, in order, in the résumé's own wording.
  */
 export const method: string[] = ['Discovery', 'A documented solution', 'Decomposition into work', 'A mentored handoff'];
 

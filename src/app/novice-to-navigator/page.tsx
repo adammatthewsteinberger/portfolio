@@ -8,7 +8,7 @@ import { OG_IMAGE } from '@/lib/seo';
 export const metadata: Metadata = {
   title: 'Novice to Navigator: AI Chatbot Education Series',
   description:
-    'Master AI chatbot knowledge with this comprehensive 33-article series. Learn what AI chatbots are, how they work, and what to look for when hiring an expert. From complete beginner to confident decision-maker.',
+    'A 33-article series on AI chatbots. Learn what they are, how they work, and what to look for when hiring an expert. From complete beginner to confident decision-maker.',
   keywords:
     'AI chatbot education, AI learning series, chatbot tutorial, AI for beginners, GPT education, AI chatbot guide, custom AI solutions, Adam Matthew Steinberger, Greenville SC AI expert',
   authors: [{ name: 'Adam Matthew Steinberger' }],
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'Novice to Navigator: Master AI Chatbot Knowledge',
+    title: 'Novice to Navigator: Learn AI Chatbots for Business',
     description:
-      'A comprehensive 33-article series designed to take you from complete beginner to confident decision-maker in AI chatbot development.',
+      'A 33-article series that takes you from complete beginner to confident decision-maker in AI chatbot development.',
     url: 'https://vibewithadam.matthewsteinberger.com/novice-to-navigator',
     siteName: 'Adam Matthew Steinberger',
     locale: 'en_US',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     images: [OG_IMAGE],
     title: 'Novice to Navigator: AI Chatbot Education Series',
     description:
-      '33-article series taking you from beginner to expert in AI chatbot knowledge. Learn how to make confident business decisions.',
+      'A 33-article series that takes you from beginner to a confident business decision about AI chatbots.',
   },
 };
 
@@ -45,11 +45,11 @@ export default function NoviceToNavigator() {
           Novice to Navigator
         </h1>
         <p className="text-xl font-semibold text-[var(--color-text-muted)] mb-6">
-          Master AI Chatbot Knowledge to Make Confident Business Decisions
+          Learn AI Chatbots Well Enough to Make Confident Business Decisions
         </p>
         <div className="max-w-2xl mx-auto">
           <div className="bg-[var(--color-dark-card)] border border-[var(--color-accent-coral)]/30 rounded-xl p-6 shadow-lg text-[var(--color-text-muted)]">
-            A comprehensive 33-article series designed to take you from complete beginner to confident decision-maker. Learn what AI chatbots are, how they work, and what to look for when hiring an expert to build your custom solution. No technical background required.
+            A 33-article series that takes you from complete beginner to confident decision-maker. Learn what AI chatbots are, how they work, and what to look for when hiring an expert to build your custom solution. No technical background required.
           </div>
           <div className="mt-4 bg-[var(--color-accent-gold)]/10 border border-[var(--color-accent-gold)]/30 rounded-xl p-4 text-sm text-[var(--color-text-muted)] flex flex-wrap items-center justify-center gap-3">
             <span>
@@ -88,15 +88,15 @@ export default function NoviceToNavigator() {
               Your Learning Journey
             </h5>
             <p className="text-[var(--color-text-muted)] mb-6">
-              This series is designed using the Feynman Technique - explaining complex AI concepts in simple, understandable terms. Each section builds upon the previous one, ensuring you have the knowledge needed to make informed decisions about AI chatbot investments.
+              This series uses the Feynman Technique: complex AI concepts explained in simple, understandable terms. Each section builds on the previous one, so you have the knowledge to make informed decisions about AI chatbot investments.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
-                <h6 className="text-base font-bold text-[var(--color-accent-blue)] mb-2">33 Comprehensive Articles</h6>
+                <h6 className="text-base font-bold text-[var(--color-accent-blue)] mb-2">33 Articles</h6>
                 <p className="text-[var(--color-text-muted)]">From basic AI concepts to advanced business applications</p>
               </div>
               <div>
-                <h6 className="text-base font-bold text-[var(--color-accent-blue)] mb-2">7 Progressive Sections</h6>
+                <h6 className="text-base font-bold text-[var(--color-accent-blue)] mb-2">7 Sections</h6>
                 <p className="text-[var(--color-text-muted)]">Structured learning path from beginner to confident decision-maker</p>
               </div>
             </div>
@@ -138,11 +138,11 @@ export default function NoviceToNavigator() {
       {/* Call to Action */}
       <section className="container mx-auto px-4 py-16">
         <h4 className="text-2xl font-bold text-center mb-6 bg-gradient-to-r from-[var(--color-accent-green)] to-[var(--color-accent-green-light)] bg-clip-text text-transparent">
-          Ready to Start Your AI Journey?
+          Ready to Begin?
         </h4>
         <div className="text-center max-w-2xl mx-auto">
           <p className="text-[var(--color-text-muted)] mb-6">
-            Begin with the first article and work your way through the series. Each article builds on the previous one, ensuring you have a solid foundation for making informed AI decisions.
+            Begin with the first article and work through the series. Each article builds on the previous one, so you finish with a solid foundation for informed AI decisions.
           </p>
           <Link
             href="/novice-to-navigator/what-is-ai-really"
