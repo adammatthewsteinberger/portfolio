@@ -17,7 +17,7 @@ Someone the people *must* listen to.
 
 **Who could that be?**
 
-## Not Just Any Prophet
+## A Prophet Like Moses
 
 There were lots of prophets after Moses. Elijah. Isaiah. Jeremiah.
 
@@ -42,7 +42,7 @@ Moses mediated the old covenant. Yeshua established the new one.
 
 Moses spoke for G-d. Yeshua *is* the Word of G-d.
 
-**The parallels aren't coincidence. They're fulfillment.**
+**The parallels are fulfillment.**
 
 ## G-d Said, "Listen to Him"
 

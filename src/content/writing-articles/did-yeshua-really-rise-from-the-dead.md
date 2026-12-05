@@ -31,13 +31,13 @@ The Good News records Yeshua’s burial in Joseph of Arimathea’s tomb, which w
 - To over 500 at once (1 Corinthians 15:6).
 - To skeptics like James, His brother, and Saul (Paul), a persecutor turned apostle (Acts 9).
 
-These were not visions but physical encounters: eating, touching, speaking. The disciples, once fearful, became bold, dying for their testimony. Liars don’t die for a known falsehood.
+These were physical encounters: eating, touching, speaking. The disciples, once fearful, became bold, dying for their testimony. Liars don’t die for a known falsehood.
 
 ## Addressing Objections with Truth
 
 Some claim the disciples stole the body. Yet they faced torture and death for their message, and liars make poor martyrs. Others suggest a wrong tomb, but Joseph’s tomb was known, and authorities could have produced the body if it remained. Hallucinations don’t explain group sightings, physical interactions, or the empty tomb. A “spiritual” resurrection contradicts the disciples’ insistence on a bodily rising, Yeshua’s body was gone, and He stood among them (Luke 24:39).
 
-Even His enemies admitted the tomb was empty, claiming theft (Matthew 28:13), not a body’s presence. The evidence points unmistakably to resurrection.
+Even His enemies admitted the tomb was empty, claiming theft (Matthew 28:13). The evidence points unmistakably to resurrection.
 
 ## Why the Resurrection Matters
 

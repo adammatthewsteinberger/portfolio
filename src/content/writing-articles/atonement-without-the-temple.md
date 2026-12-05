@@ -17,7 +17,7 @@ Beloved, the question of atonement without the Temple stirs the heart of every s
 The Hebrew Scriptures declare that atonement requires blood: “For the life of the flesh is in the blood, and I have given it to you upon the altar to make atonement for your souls” (Leviticus 17:11). The Day of Atonement (Yom Kippur) centered on the High Priest’s offerings: sacrifices for the nation’s sins and the scapegoat bearing iniquity into the wilderness (Leviticus 16). Yet these were temporary, repeated yearly, pointing to a greater reality. The Tanakh foreshadows a final atonement:
 
 - **Isaiah 53:5-6**: The Suffering Servant is “pierced for our transgressions… the L-RD has laid on Him the iniquity of us all.”
-- **Psalm 40:6-8**: G-d desires not sacrifice but obedience, fulfilled by the One who says, “I have come to do Your will.”
+- **Psalm 40:6-8**: G-d takes no delight in sacrifice and desires obedience, fulfilled by the One who says, “I have come to do Your will.”
 - **Zechariah 12:10**: Israel will “look on Me, the One they have pierced,” mourning and receiving grace.
 
 These prophecies point to a Messiah who would bear sin once and for all, transcending the Temple’s rites.
@@ -49,7 +49,7 @@ Yeshua’s sacrifice transforms everything:
 
 Beloved, the Temple’s absence is no barrier to atonement because Yeshua has completed the work. He is the Suffering Servant, the Lamb, the Priest, and the Temple. With tender urgency, we invite you to trust Him. **Romans 10:9** promises, “If you confess with your mouth that Yeshua is L-RD and believe in your heart that G-d raised Him from the dead, you will be saved.”
 
-Open the Tanakh: read **Isaiah 53**, **Leviticus 16**, **Psalm 40**, **Zechariah 12**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua fulfills our Jewish heritage, embracing the One who completes G-d’s covenant. His blood, not our works, atones perfectly.
+Open the Tanakh: read **Isaiah 53**, **Leviticus 16**, **Psalm 40**, **Zechariah 12**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua fulfills our Jewish heritage, embracing the One who completes G-d’s covenant. His blood alone atones perfectly.
 
 ## Final Word: Yeshua, Our Eternal Atonement
 

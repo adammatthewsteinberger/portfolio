@@ -26,10 +26,10 @@ These passages point to a future where the righteous dwell with G-d, a hope fulf
 
 Dear friend, Yeshua is the fulfillment of G-d’s promise of heaven. The New Covenant declares:
 
-- **Salvation by Faith**: “By grace you have been saved through faith… it is the gift of G-d, not a result of works” (Ephesians 2:8-9). Trusting Yeshua’s atoning death and resurrection secures your place in heaven (John 3:16).
+- **Salvation by Faith**: “By grace you have been saved through faith… it is the gift of G-d” (Ephesians 2:8-9). Paul adds that works play no part in it. Trusting Yeshua’s atoning death and resurrection secures your place in heaven (John 3:16).
 - **A Prepared Place**: Yeshua assures, “I go to prepare a place for you… that where I am you may be also” (John 14:2-3). Heaven is intimate fellowship with G-d through Yeshua.
 - **Bodily Resurrection**: “The dead in Messiah will rise first… and so we will always be with the L-RD” (1 Thessalonians 4:16-17). Believers receive glorified bodies, like Yeshua’s resurrected body (1 Corinthians 15:42-44).
-- **New Creation**: Heaven is not a disembodied state but a renewed creation. “I saw a new heaven and a new earth… the dwelling place of G-d is with man” (Revelation 21:1, 3). The New Jerusalem, with the Tree of Life, reflects a restored Eden where G-d reigns (Revelation 22:1-2).
+- **New Creation**: Heaven is a renewed creation, and the body has its place in it. “I saw a new heaven and a new earth… the dwelling place of G-d is with man” (Revelation 21:1, 3). The New Jerusalem, with the Tree of Life, reflects a restored Eden where G-d reigns (Revelation 22:1-2).
 
 To “go to heaven” is to enter G-d’s presence immediately after death (Philippians 1:23) and ultimately to live forever in a glorified body on a redeemed earth, where “G-d Himself will be with them as their G-d” (Revelation 21:3).
 
@@ -37,7 +37,7 @@ To “go to heaven” is to enter G-d’s presence immediately after death (Phil
 
 With love, we acknowledge our Rabbinic Jewish brethren’s view of the afterlife. Rabbinic tradition speaks of Gan Eden (paradise) and Olam Ha-Ba (the World to Come), often blending a spiritual afterlife with a future Messianic Age. The Talmud teaches that the righteous enter Gan Eden after a period of purification in Gehinnom, a temporary cleansing. Maimonides affirmed resurrection and the soul’s immortality, emphasizing Torah observance and righteous deeds as the path to divine reward. Rabbinic Jewish views vary: Orthodoxy holds to literal resurrection, while Reform and Reconstructionist Judaism often see Olam Ha-Ba as symbolic, focusing on ethical living now.
 
-Yet, the Tanakh reveals human efforts cannot fully secure eternal life: “No man can ransom another… but G-d will redeem my soul from the power of Sheol” (Psalm 49:7-8, 15). Yeshua fulfills this need, offering eternal life not through works but through faith (Romans 3:28), completing the hope of Gan Eden with the reality of the New Jerusalem.
+Yet the Tanakh reveals human efforts cannot fully secure eternal life: “No man can ransom another… but G-d will redeem my soul from the power of Sheol” (Psalm 49:7-8, 15). Yeshua fulfills this need, offering eternal life through faith (Romans 3:28), completing the hope of Gan Eden with the reality of the New Jerusalem.
 
 ## What Going to Heaven Means
 
@@ -50,7 +50,7 @@ Through Yeshua, going to heaven means:
 
 ## The Call: Trust Yeshua for Heaven
 
-Beloved, going to heaven is not earned by works but received through faith in Yeshua, who said, “I am the resurrection and the life. Whoever believes in Me, though he die, yet shall he live” (John 11:25). With tender urgency, we invite you to trust Him. **Romans 10:9** promises, “If you confess with your mouth that Yeshua is L-RD and believe in your heart that G-d raised Him from the dead, you will be saved.”
+Beloved, going to heaven is received through faith in Yeshua, and works cannot earn it. He said, “I am the resurrection and the life. Whoever believes in Me, though he die, yet shall he live” (John 11:25). With tender urgency, we invite you to trust Him. **Romans 10:9** promises, “If you confess with your mouth that Yeshua is L-RD and believe in your heart that G-d raised Him from the dead, you will be saved.”
 
 Open the Tanakh, read **Daniel 12**, **Isaiah 26**, **Psalm 16**, **Isaiah 53**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua fulfills our Jewish heritage, embracing the One who opens heaven’s gates. His sacrifice secures your eternal home.
 
