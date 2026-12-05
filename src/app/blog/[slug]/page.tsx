@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { getBlogPostBySlug, getAllBlogSlugs } from '@/lib/blogUtils';
 import ReactMarkdown from 'react-markdown';
+import ListenToThis from '@/components/ListenToThis';
 import remarkGfm from 'remark-gfm';
 import rehypeHighlight from 'rehype-highlight';
 import MultipleCTAs from '@/components/MultipleCTAs';
@@ -139,6 +140,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               </div>
             </div>
           </div>
+
+          <ListenToThis collection="blog" slug={slug} />
 
           {/* Tags */}
           {post.tags && post.tags.length > 0 && (

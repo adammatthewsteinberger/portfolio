@@ -22,6 +22,11 @@
 # production
 /build
 
+# tts: virtualenv and generated audio (uploaded to R2, never committed)
+/scripts/tts/.venv/
+/scripts/tts/out/
+__pycache__/
+
 # misc
 .DS_Store
 *.pem
