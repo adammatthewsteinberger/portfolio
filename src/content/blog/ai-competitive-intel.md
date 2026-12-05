@@ -10,53 +10,53 @@ featured: false
 ---
 
 ## TL;DR
-- AI transforms competitive intelligence (CI) by **monitoring, analyzing, and summarizing signals**.  
-- Benefits: faster insights, broader monitoring, data-driven strategy.  
-- Risks: hallucinations, misinterpretation, ethics of surveillance.  
-- 2025 = CI teams powered by **AI copilots + agents**.  
+- AI changes competitive intelligence (CI) by **monitoring, analyzing, and summarizing signals**.
+- Benefits: faster insights, broader monitoring, data-driven strategy.
+- Risks: hallucinations, misinterpretation, ethics of surveillance.
+- 2025 brings CI teams powered by **AI copilots and agents**.
 
 ---
 
 ## Why This Matters Now
 
-- Perplexity + custom GPTs being used for **CI automation**.  
-- Startups offering AI-driven market monitoring.  
-- Enterprises want **faster, cheaper intelligence** vs traditional analyst teams.  
+- Perplexity and custom GPTs are being used for **CI automation**.
+- Startups are offering AI-driven market monitoring.
+- Enterprises want **faster, cheaper intelligence** than traditional analyst teams provide.
 
 ---
 
 ## Business Applications
 
-- **Market Monitoring**: Track competitor launches in real time.  
-- **Pricing Insights**: Detect shifts in product positioning.  
-- **Strategic Summaries**: Generate briefs for executives.  
+- **Market Monitoring**: Track competitor launches in real time.
+- **Pricing Insights**: Detect shifts in product positioning.
+- **Strategic Summaries**: Generate briefs for executives.
 
 ---
 
 ## Mini Case Story: Retail CI Copilot
 
-A retailer deployed an AI CI copilot.  
-- Flagged competitor price drops instantly.  
-- Adjusted promotions same-day → revenue impact.  
+A retailer deployed an AI CI copilot.
+- It flagged competitor price drops instantly.
+- The retailer adjusted promotions the same day, with an effect on revenue.
 
 ---
 
 ## The Debate: Insight or Illusion?
 
-- **Pro**: Speed + breadth unmatched.  
-- **Con**: Risk of over-trusting AI “hallucinated” insights.  
-- **Prediction**: Human-AI hybrid CI teams will become standard by 2026.  
+- **Pro**: Speed and breadth are unmatched.
+- **Con**: Risk of over-trusting "hallucinated" AI insights.
+- **Prediction**: Human-AI hybrid CI teams will become standard by 2026.
 
 ---
 
 ## Action Plan
 
-1. Deploy AI monitoring tools for **competitor + industry feeds**.  
-2. Pair AI summaries with human analyst validation.  
-3. Train execs to interpret AI CI outputs carefully.  
+1. Deploy AI monitoring tools for **competitor and industry feeds**.
+2. Pair AI summaries with human analyst validation.
+3. Train executives to interpret AI CI outputs with care.
 
 ---
 
 ## Path Forward
 
-AI won’t replace analysts—it will make them **10x faster**. Companies that adopt now will outmaneuver competitors.  
+AI will make analysts **10x faster**, and the analysts stay at the desk. Companies that adopt now will outmaneuver competitors.

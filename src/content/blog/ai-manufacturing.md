@@ -10,25 +10,25 @@ featured: false
 ---
 
 ## TL;DR
-- AI boosts manufacturing through **predictive maintenance, robotics, and quality assurance**.  
+- AI lifts manufacturing through **predictive maintenance, robotics, and quality assurance**.  
 - Benefits: reduced downtime, improved safety, higher efficiency.  
 - Risks: integration costs, workforce disruption, data silos.  
-- Factories must adopt AI **step-by-step with ROI tracking**.  
+- Factories adopt AI best **step by step with ROI tracking**.  
 
 ---
 
 ## Why the Buzz Now?
 
-- Supply chain shocks pushing resilience.  
-- AI tools in robotics and machine vision maturing.  
-- Manufacturers seeking productivity gains.  
+- Supply chain shocks are pushing resilience.  
+- AI tools in robotics and machine vision are maturing.  
+- Manufacturers are seeking productivity gains.  
 
 ---
 
 ## Business Applications
 
 - **Predictive Maintenance**: Monitor machines for failure.  
-- **Robotics + Automation**: Smarter assembly lines.  
+- **Robotics + Automation**: More capable assembly lines.  
 - **Quality Control**: AI vision detects defects.  
 
 ---
@@ -36,7 +36,7 @@ featured: false
 ## Case Study: Predictive Maintenance
 
 An auto manufacturer deployed AI maintenance.  
-- Downtime reduced 30%.  
+- Downtime fell 30%.  
 - Maintenance costs dropped 20%.  
 
 ---
@@ -58,11 +58,11 @@ An auto manufacturer deployed AI maintenance.
 ## Action Plan
 
 1. Pilot AI on **one production line**.  
-2. Collect machine + sensor data.  
+2. Collect machine and sensor data.  
 3. Scale after proving ROI.  
 
 ---
 
 ## Path Forward
 
-Factories will be **AI-driven smart factories**. Leaders must adopt now or risk falling behind global competitors.  
+Factories will become **AI-driven factories**. Leaders who adopt now keep pace with global competitors.  
