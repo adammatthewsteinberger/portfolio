@@ -1,7 +1,7 @@
 ---
-title: vibey — Ledger-Mediated Orchestration
+title: "vibey: Ledger-Mediated Orchestration"
 subtitle: Autonomous Software Delivery Across a Pool of Coding Agents, With Nothing Lost When One Dies
-description: An open-source, queue-based conductor that carries a change from spec interview through design, build, and review across Claude Code, OpenAI Codex, and local models (GPT-OSS on Ollama, Qwen), local engines first — every decision a row in an append-only PostgreSQL ledger, every handoff checked, a human called only at recorded approval gates
+description: An open-source, queue-based conductor that carries a change from spec interview through design, build, and review across Claude Code, OpenAI Codex, and local models (GPT-OSS on Ollama, Qwen), local engines first. Every decision is a row in an append-only PostgreSQL ledger, every handoff is checked, and a human is called only at recorded approval gates
 category: AI Solutions
 heroTitle: vibey
 heroSubtitle: Many Agents, One Ledger, No Lost Work
@@ -18,25 +18,25 @@ technologies:
   - kopf
   - GitHub Actions
   - PyPI
-duration: August 2026 – present, creator and maintainer (MIT)
+duration: August 2026 to present, creator and maintainer (MIT)
 status: ongoing
-challenge: A coding agent is a worker that can vanish mid-task — a rate-limit window closes, credits run out, a process crashes, a vendor has a bad afternoon. Chain several agents together and the failure multiplies. Most orchestration keeps its state in the agent's conversation, so when the agent dies, the plan, the findings, and the half-finished handoff die with it. The work is repeated, or worse, silently skipped. And a pipeline tied to one vendor stops when that vendor stops.
-solution: vibey moves the state out of the agent and into a ledger. Every decision, finding, and handoff is a row in an append-only PostgreSQL table where UPDATE and DELETE are no-ops. Workers claim jobs under SKIP LOCKED leases; if a worker dies, its lease lapses and another worker picks the job up from the last recorded row. A change moves through spec interview, design, unattended build, and review, rotating across the *loop engines — the local gptossloop and qwenloop first, then the paid claudeloop and codexloop only when no local engine can take the job — as slots and vendors run out. The design interview and the decomposition of a design into build work run on a local model by default. Before one vendor's work is handed to another, it must pass a model-free no-loss check; if it fails, the job retries, escalates, or parks for a human. The human is called only at recorded approval gates.
-results: Chaos test — 500 jobs across 8 workers with 20% dropped mid-job — finished with no job lost and none run twice. The project began in August 2026 and is recorded in 86 architecture decision records. This site is a dogfooding target — the chat subdomain shipped as vibey's first project cycle, 23 of 23 jobs green across two engines in about fifty minutes, with a review gate before merge.
-techStack: Python 3.12 conductor and CLI; PostgreSQL as the single source of truth (append-only ledger, row-level locking, SKIP LOCKED job leases); one runner package per coding-agent vendor behind a shared contract; vibey-gh for release automation; vibey-skills as a plugin marketplace of practitioner references; a Helm chart with KEDA autoscaling and a kopf operator for cluster installs.
-architecture: The ledger is the only place state lives, which makes every other component disposable. A worker is a loop that claims a lease, runs one step through an engine, and writes the result as a new row — it holds nothing a crash could lose. Vendor independence falls out of the same design; an engine is an adapter with a run directory, an exit code for graceful wind-down, a completion marker, and a verdict fence, so adding a vendor is one package, not a rewrite. The no-loss check is deliberately model-free — a deterministic comparison, not another model's opinion — because the thing checking a handoff should not fail in the same way as the things being handed off.
-lessons: The model is not the product; the gates are. On this site's first cycle the agents did the mechanical work well and still skipped a core routing criterion, used a relative canonical, and wrote in the wrong person on one page — all caught at review. Autonomous delivery in 2026 is only as good as the spec it starts from and the checks it has to pass. The project holds itself to the same rule. It was built with AI coding agents under its own CI gates, with 100% branch-coverage floors on the conductor, every runner, and the release tool.
+challenge: "A coding agent is a worker that can vanish mid-task. A rate-limit window closes, credits run out, a process crashes, a vendor has a bad afternoon. Chain several agents together and the failures multiply. Most orchestration keeps its state in the agent's conversation, so when the agent dies, the plan, the findings, and the half-finished handoff die with it. The work is repeated or silently skipped. A pipeline tied to one vendor also stops when that vendor stops."
+solution: "vibey moves the state out of the agent and into a ledger. Every decision, finding, and handoff is a row in an append-only PostgreSQL table where UPDATE and DELETE are no-ops. Workers claim jobs under SKIP LOCKED leases. If a worker dies, its lease lapses and another worker picks the job up from the last recorded row. A change moves through spec interview, design, unattended build, and review, rotating across the *loop engines as slots and vendors run out: the local gptossloop and qwenloop first, then the paid claudeloop and codexloop only when no local engine can take the job. The design interview and the decomposition of a design into build work run on a local model by default. Before one vendor's work is handed to another, it must pass a model-free no-loss check. If the check fails, the job retries, escalates, or parks for a human. The human is called only at recorded approval gates."
+results: "A chaos test of 500 jobs across 8 workers, with 20% dropped mid-job, finished with no job lost and none run twice. The project began in August 2026 and is recorded in 86 architecture decision records. This site is a dogfooding target: the chat subdomain shipped as vibey's first project cycle, 23 of 23 jobs green across two engines in about fifty minutes, with a review gate before merge."
+techStack: "Python 3.12 conductor and CLI. PostgreSQL as the single source of truth (append-only ledger, row-level locking, SKIP LOCKED job leases). One runner package per coding-agent vendor behind a shared contract. vibey-gh for release automation. vibey-skills as a plugin marketplace of practitioner references. A Helm chart with KEDA autoscaling and a kopf operator for cluster installs."
+architecture: "The ledger is the only place state lives, so every other component can be thrown away. A worker is a loop that claims a lease, runs one step through an engine, and writes the result as a new row. It holds nothing a crash could lose. Vendor independence follows from the same design. An engine is an adapter with a run directory, an exit code for graceful wind-down, a completion marker, and a verdict fence, so adding a vendor takes one package. The no-loss check is a deterministic comparison with no model in it, because the thing checking a handoff should never fail in the same way as the things being handed off."
+lessons: "The gates are the product. On this site's first cycle the agents did the mechanical work well and still skipped a core routing criterion, used a relative canonical, and wrote in the wrong person on one page. Review caught all three. Autonomous delivery in 2026 is only as good as the spec it starts from and the checks it has to pass. The project holds itself to the same rule. It was built with AI coding agents under its own CI gates, with 100% branch-coverage floors on the conductor, every runner, and the release tool."
 ---
 
-# vibey — Ledger-Mediated Orchestration
+# vibey: Ledger-Mediated Orchestration
 
 ## The problem, in one sentence
 
 A coding agent can die at any moment, and most pipelines keep their memory inside the agent.
 
-## What vibey does instead
+## What vibey does
 
-vibey keeps its memory in PostgreSQL. The agent is a worker; the ledger is the record. When a worker dies, the next one reads the ledger and carries on from the last row.
+vibey keeps its memory in PostgreSQL. The agent is a worker and the ledger is the record. When a worker dies, the next one reads the ledger and carries on from the last row.
 
 The phases a change moves through, in order:
 
@@ -56,7 +56,7 @@ The phases a change moves through, in order:
 | No runaway spend | A per-cycle budget brake and, in hybrid mode, a daily paid-engine cap, both counted from the ledger |
 | A human decides the things that matter | Recorded approval gates for design, review, and budget |
 
-The chaos test is the proof: 500 jobs, 8 workers, 20% of workers dropped mid-job. No job was lost. No job ran twice.
+The chaos test is the proof: 500 jobs, 8 workers, 20% of workers dropped mid-job. No job was lost, and no job ran twice.
 
 ## Run it
 
@@ -74,7 +74,7 @@ One install carries every `*loop` engine and the tools. The PyPI distribution is
 
 ## Local first, paid by choice
 
-The engine pool has a declared policy. `gptossloop` is the sovereign default and is on unless you switch it off; `qwenloop` is its opt-in Qwen twin; and `claudeloop-local` is `claudeloop` on a local backend profile. The Cursor and Antigravity runners were retired (ADR-0078), so the paid engines are `claudeloop` and `codexloop`. In singleton mode a local engine is preferred first. In hybrid mode, local engines fill their declared slots, and a paid engine takes a build job only once every eligible local slot is occupied, the job has waited, and the project's daily paid cap has not been reached. Each overflow, each wait, and each measurement is an append-only event on the ledger, so you can read back why a paid engine ran.
+The engine pool has a declared policy. `gptossloop` is the sovereign default and stays on unless you switch it off. `qwenloop` is its opt-in Qwen twin. `claudeloop-local` is `claudeloop` on a local backend profile. The Cursor and Antigravity runners were retired (ADR-0078), so the paid engines are `claudeloop` and `codexloop`. In singleton mode a local engine is preferred first. In hybrid mode, local engines fill their declared slots, and a paid engine takes a build job only once every eligible local slot is occupied, the job has waited, and the project's daily paid cap has not been reached. Each overflow, each wait, and each measurement is an append-only event on the ledger, so you can read back why a paid engine ran.
 
 ## The apps
 
@@ -89,7 +89,7 @@ The most useful contributions right now:
 - **A chaos scenario the test does not cover yet.** If you can make it lose or repeat a job, that is the most valuable issue you can open.
 - **A doc that lied to you.** If you had to read the source to find out, the doc was wrong.
 
-The repository carries a CONTRIBUTING guide, a code of conduct, and a security policy. Pull requests go against `develop`; the full contributor path is on [Join Me](/join-me#developers).
+The repository carries a CONTRIBUTING guide, a code of conduct, and a security policy. Pull requests go against `develop`. The full contributor path is on [Join Me](/join-me#developers).
 
 ## The write-up
 
