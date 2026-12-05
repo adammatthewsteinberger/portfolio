@@ -1,6 +1,6 @@
 ---
 title: "AI Safety and Alignment: From Theory to Enterprise Risk"
-description: "AI safety is no longer just a research problem—it’s an enterprise risk management issue. Learn what alignment means for business."
+description: "AI safety has moved from the research lab to the risk register. Here is what alignment means for business."
 category: "AI Governance"
 author: "Adam Matthew Steinberger"
 publishedDate: "2025-09-04"
@@ -12,17 +12,37 @@ featured: false
 ## TL;DR
 - AI safety and alignment are now **enterprise governance challenges**.  
 - Misaligned AI can cause financial, reputational, and compliance damage.  
-- Enterprises must embed **alignment checks** into workflows.  
+- Enterprises must build **alignment checks** into their workflows.  
 - Benefits: reduced risk, better trust, compliance readiness.  
-- Challenge: balancing innovation speed with safety rigor.  
+- Challenge: balancing the speed of innovation with the rigor of safety.  
 
 ---
 
 ## Why the Buzz Now?
 
-- AI incidents (biased outputs, unsafe recommendations) are hitting headlines.  
+- AI incidents (biased outputs, unsafe recommendations) are reaching the headlines.  
 - Regulators are demanding **risk frameworks**.  
-- Enterprises can’t afford governance failures in high-stakes industries.  
+- Enterprises in high-stakes industries cannot afford governance failures.  
+
+---
+
+## What Alignment Means
+
+Alignment is a word from the research lab. Here is the plain meaning, in conversation.
+
+**Feynman:** Daniel, you tell a new employee, "Get that report done by Friday." On Thursday night he copies last year's numbers into it. Did he do what you asked?
+
+**Daniel:** He did what I said. He did not do what I meant.
+
+**Feynman:** Good. Alignment is the work of closing that distance, so that an AI system does what its owners intend. Now say it back to me, and tell me where a business would feel it.
+
+**Daniel:** Anywhere the AI acts without someone reading each answer. A finance tool recommending a trade, or a healthcare tool giving advice. If it follows the wording of its goal and misses the intent, the damage lands on the business.
+
+**Feynman:** And how would you catch the gap before the damage?
+
+**Daniel:** Put checks inside the workflow. Have people try to break the system on purpose, and have a board review what it does.
+
+**Feynman:** Yes. Alignment means the machine does what you meant, and the checks are how you find out.
 
 ---
 
@@ -37,8 +57,8 @@ featured: false
 ## Case Study: Healthcare AI Safety
 
 A hospital built an **alignment review board**.  
-- Reduced unsafe AI incidents by 70%.  
-- Improved regulator confidence.  
+- Unsafe AI incidents fell by 70%.  
+- Regulator confidence improved.  
 
 ---
 
@@ -65,4 +85,4 @@ A hospital built an **alignment review board**.
 
 ## Path Forward
 
-AI alignment is becoming a **C-suite concern**. Enterprises must integrate it into governance now—not after incidents occur.  
+AI alignment is becoming a **C-suite concern**. Enterprises should build it into governance now, before incidents occur.  

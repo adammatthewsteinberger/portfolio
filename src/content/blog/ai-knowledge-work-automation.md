@@ -1,6 +1,6 @@
 ---
 title: "AI and Knowledge Work Automation: The White-Collar Shift"
-description: "AI is reshaping law, consulting, and finance. Learn what tasks it can automate, what it can’t, and how to prepare your workforce."
+description: "AI is reshaping law, consulting, and finance. Learn which tasks it can automate, which it leaves to people, and how to prepare your workforce."
 category: "AI in Business"
 author: "Adam Matthew Steinberger"
 publishedDate: "2025-09-04"
@@ -13,15 +13,15 @@ featured: false
 - AI is automating **white-collar tasks**: legal research, consulting analysis, finance reporting.  
 - Benefits: faster turnaround, cost savings, better client service.  
 - Risks: over-automation, quality issues, regulatory risk.  
-- AI won’t replace professionals—it will **reshape their roles**.  
-- Success = **augmentation, not elimination**.  
+- AI will **reshape the roles** of professionals, and professionals stay.  
+- Success comes from **augmentation**.  
 
 ---
 
 ## Why the Buzz Now?
 
 - Long-context models can now handle research-heavy tasks.  
-- RAG 2.0 ensures accuracy in professional domains.  
+- RAG 2.0 supports accuracy in professional domains.  
 - Firms are under pressure to reduce costs and scale services.  
 
 ---
@@ -38,7 +38,7 @@ featured: false
 
 A law firm used AI to draft case memos.  
 - Turnaround time dropped 50%.  
-- Lawyers focused on strategy, not grunt work.  
+- Lawyers spent their time on strategy and left the grunt work to the tool.  
 
 ---
 
@@ -59,11 +59,11 @@ A law firm used AI to draft case memos.
 ## Action Plan
 
 1. Identify repetitive, research-heavy tasks.  
-2. Deploy AI for **drafting, not final outputs**.  
+2. Deploy AI for **drafting**, and keep final outputs with people.  
 3. Train staff on AI-human collaboration.  
 
 ---
 
 ## Path Forward
 
-AI will reshape white-collar work as profoundly as spreadsheets reshaped finance.  
+AI will reshape white-collar work the way spreadsheets reshaped finance.
