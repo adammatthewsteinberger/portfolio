@@ -14,7 +14,7 @@ featured: false
 - Benefits: volume, diversity, privacy.  
 - Risks: compounding biases, lack of ground truth.  
 - Enterprises can use synthetic data to **fill gaps in real datasets**.  
-- Strategy: mix synthetic + real data with strong validation.  
+- Strategy: mix synthetic and real data with strong validation.  
 
 ---
 
@@ -65,4 +65,4 @@ A bank used synthetic transactions to train fraud models.
 
 ## Path Forward
 
-Synthetic data will be a **pillar of enterprise AI**, but only when paired with careful governance.  
+Synthetic data will be a **pillar of enterprise AI** when it is paired with careful governance.  

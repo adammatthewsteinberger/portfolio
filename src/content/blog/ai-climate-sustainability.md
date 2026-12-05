@@ -10,59 +10,59 @@ featured: false
 ---
 
 ## TL;DR
-- AI helps fight climate change through **modeling, tracking, and optimization**.  
-- Benefits: efficiency, compliance, positive brand impact.  
-- Risks: high compute emissions, greenwashing, data accuracy.  
-- Enterprises must balance **AI’s carbon cost with sustainability benefits**.  
+- AI helps fight climate change through **modeling, tracking, and optimization**.
+- Benefits: efficiency, compliance, positive brand impact.
+- Risks: high compute emissions, greenwashing, data accuracy.
+- Enterprises must weigh **AI's carbon cost against its sustainability benefits**.
 
 ---
 
 ## Why the Buzz Now?
 
-- Climate risk is a top board concern.  
-- AI used for carbon tracking + energy optimization.  
-- Debate: **AI compute vs. emissions tradeoff**.  
+- Climate risk is a top board concern.
+- AI is used for carbon tracking and energy optimization.
+- The debate: the **tradeoff between AI compute and emissions**.
 
 ---
 
 ## Business Applications
 
-- **Climate Modeling**: AI accelerates forecasts.  
-- **Carbon Tracking**: Automated ESG reporting.  
-- **Energy Optimization**: Smarter grid + building management.  
+- **Climate Modeling**: AI accelerates forecasts.
+- **Carbon Tracking**: Automated ESG reporting.
+- **Energy Optimization**: Better grid and building management.
 
 ---
 
 ## Case Study: Energy Optimization
 
-A utility firm used AI for energy grid balancing.  
-- Reduced peak demand by 12%.  
-- Improved sustainability metrics.  
+A utility firm used AI for energy grid balancing.
+- It reduced peak demand by 12%.
+- It improved sustainability metrics.
 
 ---
 
 ## Pros and Cons
 
-**Pros**  
-- Helps sustainability goals  
-- Improves efficiency  
-- Regulatory alignment  
+**Pros**
+- Helps sustainability goals
+- Improves efficiency
+- Regulatory alignment
 
-**Cons**  
-- AI compute emissions  
-- Data integrity risk  
-- Potential for greenwashing  
+**Cons**
+- AI compute emissions
+- Data integrity risk
+- Potential for greenwashing
 
 ---
 
 ## Action Plan
 
-1. Track AI workloads’ **carbon impact**.  
-2. Deploy AI for carbon reporting + optimization.  
-3. Align with ESG frameworks.  
+1. Track the **carbon impact** of AI workloads.
+2. Deploy AI for carbon reporting and optimization.
+3. Align with ESG frameworks.
 
 ---
 
 ## Path Forward
 
-AI can both **help and harm sustainability goals**. Enterprises must deploy it responsibly to maximize green impact.  
+AI can both **help and harm sustainability goals**. Enterprises must deploy it responsibly to raise its green impact.

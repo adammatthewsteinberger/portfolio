@@ -1,6 +1,6 @@
 ---
 title: "AI for Nonprofits and Social Good: Scaling Impact with Technology"
-description: "AI is being used in humanitarian aid, education, and healthcare outreach. Learn how nonprofits can responsibly harness AI for impact."
+description: "AI is at work in humanitarian aid, education, and healthcare outreach. Learn how nonprofits can use AI responsibly for impact."
 category: "AI for Good"
 author: "Adam Matthew Steinberger"
 publishedDate: "2025-09-04"
@@ -13,23 +13,23 @@ featured: false
 - AI can scale nonprofit impact in **aid, education, and healthcare**.  
 - Benefits: efficiency, reach, cost-effectiveness.  
 - Risks: equity issues, bias, donor skepticism.  
-- Nonprofits must adopt AI with **ethics + inclusivity in mind**.  
+- Nonprofits adopt AI best with **ethics and inclusivity in mind**.  
 
 ---
 
 ## Why the Buzz Now?
 
-- NGOs adopting AI for disaster relief + aid distribution.  
-- AI tutors expanding education access.  
-- AI healthcare triage tools reaching underserved areas.  
+- NGOs are adopting AI for disaster relief and aid distribution.  
+- AI tutors are expanding education access.  
+- AI healthcare triage tools are reaching underserved areas.  
 
 ---
 
 ## Business Applications
 
-- **Humanitarian Aid**: Optimize distribution + logistics.  
+- **Humanitarian Aid**: Optimize distribution and logistics.  
 - **Education**: AI tutors scale access globally.  
-- **Healthcare**: Diagnostics + triage in low-resource areas.  
+- **Healthcare**: Diagnostics and triage in low-resource areas.  
 
 ---
 
@@ -57,7 +57,7 @@ An NGO deployed AI for aid logistics.
 
 ## Action Plan
 
-1. Pilot AI in **aid logistics + education**.  
+1. Pilot AI in **aid logistics and education**.  
 2. Communicate transparently with donors.  
 3. Partner with ethical AI providers.  
 
@@ -65,4 +65,4 @@ An NGO deployed AI for aid logistics.
 
 ## Path Forward
 
-AI offers nonprofits a force multiplier—but only with **responsibility + inclusivity** will it deliver lasting impact.  
+AI gives nonprofits a force multiplier. Lasting impact comes with **responsibility and inclusivity**.  

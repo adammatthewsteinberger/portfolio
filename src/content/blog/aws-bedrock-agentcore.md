@@ -14,15 +14,15 @@ featured: false
 - Provides **MCP support**, security, and compliance out of the box.  
 - Designed for enterprises already committed to AWS cloud.  
 - Pros: seamless AWS integration. Cons: vendor lock-in.  
-- For AWS-native teams, it’s the fastest way to deploy agents at scale.  
+- For AWS-native teams, it is the fastest way to deploy agents at scale.  
 
 ---
 
 ## Why the Buzz Now?
 
 - Announced as part of AWS’s Bedrock expansion.  
-- Provides managed agent orchestration without custom infra.  
-- Direct competitor to Microsoft AutoGen and LangGraph.  
+- Provides managed agent orchestration with no custom infrastructure.  
+- A direct competitor to Microsoft AutoGen and LangGraph.  
 
 ---
 
@@ -37,8 +37,8 @@ featured: false
 ## Case Study: Retail Rollout
 
 A retailer used AgentCore to build product-support agents.  
-- Reduced customer support tickets by 35%.  
-- Integrated easily with existing AWS stack.  
+- Customer support tickets fell by 35%.  
+- It integrated easily with the existing AWS stack.  
 
 ---
 
@@ -47,7 +47,7 @@ A retailer used AgentCore to build product-support agents.
 **Pros**  
 - Seamless AWS ecosystem integration  
 - MCP support  
-- Security + compliance built-in  
+- Security and compliance built in  
 
 **Cons**  
 - Vendor lock-in with AWS  
@@ -57,9 +57,9 @@ A retailer used AgentCore to build product-support agents.
 
 ## Action Plan
 
-1. For AWS-heavy orgs, test AgentCore in **customer support workflows**.  
-2. Balance speed vs. flexibility—lock-in risks may be worth it.  
-3. Consider hybrid orchestration (AgentCore + LangGraph).  
+1. For AWS-heavy organizations, test AgentCore in **customer support workflows**.  
+2. Weigh speed against flexibility; the lock-in risk may be worth it.  
+3. Consider hybrid orchestration (AgentCore plus LangGraph).  
 
 ---
 
