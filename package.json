@@ -23,6 +23,8 @@
     "test:e2e:headed": "playwright test --headed",
     "generate-ebook": "tsx scripts/generate-ebook.ts",
     "build-kb": "tsx scripts/build-kb.ts",
+    "audio:generate": "uv run --project scripts/tts python scripts/tts/generate.py",
+    "audio:upload": "bash scripts/tts/upload.sh",
     "prepare": "husky",
     "worktree:deps": "node scripts/ensure-node-modules.mjs",
     "preview": "npm run build-kb && opennextjs-cloudflare build && opennextjs-cloudflare preview",

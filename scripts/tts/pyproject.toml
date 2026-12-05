@@ -5,6 +5,7 @@ description = "Kokoro text-to-speech for the writing section of the site"
 requires-python = ">=3.12,<3.13"
 dependencies = [
   "mlx-audio",
+  "misaki[en]",
   "pyyaml",
   "numpy",
   "soundfile",

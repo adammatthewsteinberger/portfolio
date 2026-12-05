@@ -156,6 +156,23 @@ Husky runs `lint-staged` + `npm run typecheck` on pre-commit, and `npm run test`
 - **Expertise has one source**: `src/data/expertise.ts` drives the homepage specialties, `/expertise`, and the RAG KB chunks. Each pillar carries `engineer` + `rule` (rendered on the engineering pages) and `plain` (fed to the knowledge base only — never rendered on the pages; `src/__tests__/positioning.test.ts` checks).
 - **Tests are colocated** in `__tests__/` directories next to the code they cover, and coverage must stay at 100% — see `vitest.config.ts` for the exact include/exclude globs (roughly: `src/lib`, `src/data`, `src/components`, `src/hooks`; `src/app/**` route handlers and pages are intentionally excluded from the coverage requirement, matching how `/api/ask/route.ts` and the OG image routes are handled)
 
+## Audio (Kokoro, hosted on R2)
+
+Every blog post, Novice to Navigator article and essay has a narrated version. The pipeline lives in `scripts/tts/` (a uv project pinned to Python 3.12) and nothing in it runs at build time.
+
+- `extract.py` turns Markdown into speakable text: title and description first, code dropped, tables read row by row, links read as their text, dialogue speaker names kept.
+- `generate.py` synthesizes with Kokoro-82M (MLX, voice `am_michael`), joins the clips, and encodes MP3 at 64 kbps mono into `scripts/tts/out/` (gitignored). It records `{url, sha256, durationSec, bytes}` per item in `src/data/audio-manifest.json`, keyed `collection/slug`. An item is regenerated only when the hash of its spoken text changes.
+- `upload.sh` puts the files in the `portfolio-audio` R2 bucket (needs `npx wrangler login`), served from `https://listenwithadam.matthewsteinberger.com`.
+- `src/lib/audio.ts` and `src/components/ListenToThis.tsx` read the manifest. A page shows its player only when the manifest has an entry, so an item with no audio shows nothing.
+
+```sh
+npm run audio:generate                       # everything whose text changed
+npm run audio:generate -- --only blog/some-slug --dry-run
+npm run audio:upload                         # upload what is new
+```
+
+**Regenerate after any copy edit** to a blog post, article or essay, then upload, then commit the manifest. Commit the manifest only after the upload, because the player links straight to R2. Generation runs at about real time on an M-series Mac, so a full run is a background job.
+
 ## Deployment (Cloudflare Workers)
 
 The site runs on Cloudflare Workers through the OpenNext adapter — free plan: 100k requests/day, unlimited static bandwidth, no "site paused" mode. Netlify was dropped on 2026-08-28 after its free tier suspended the site.
