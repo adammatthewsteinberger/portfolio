@@ -266,7 +266,7 @@ describe('useConsent', () => {
       act(() => {
         result.current.acceptAll();
       });
-      // No gtag yet: the update is queued for retry, not lost.
+      // No gtag yet: the update is queued for retry and kept.
       expect(result.current.consent.ad_storage).toBe('granted');
 
       const gtagMock = vi.fn();
@@ -285,7 +285,7 @@ describe('useConsent', () => {
       vi.useRealTimers();
     });
 
-    it('gives up after the retry budget is exhausted rather than retrying forever', () => {
+    it('gives up after the retry budget is exhausted and never retries forever', () => {
       vi.useFakeTimers();
       // @ts-expect-error - intentionally unset for this test
       delete window.gtag;

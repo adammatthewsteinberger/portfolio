@@ -116,12 +116,12 @@ describe('rateLimit', () => {
         'x-nf-client-connection-ip': '1.2.3.4',
         'x-forwarded-for': '5.6.7.8, 9.9.9.9',
       });
-      // Without CF-Connecting-IP, trust the last XFF hop (what CF appends), not Netlify.
+      // Without CF-Connecting-IP, trust the last XFF hop (what CF appends) and ignore Netlify.
       expect(clientKeyFromHeaders(headers)).toBe('9.9.9.9');
       expect(clientKeyFromHeaders(headers)).not.toBe('1.2.3.4');
     });
 
-    it('uses the last x-forwarded-for hop, not the first (client-controlled)', async () => {
+    it('uses the last x-forwarded-for hop (the first is client-controlled)', async () => {
       const { clientKeyFromHeaders } = await import('../rateLimit');
       const headers = new Headers({ 'x-forwarded-for': '5.6.7.8, 9.9.9.9' });
       expect(clientKeyFromHeaders(headers)).toBe('9.9.9.9');
@@ -137,7 +137,7 @@ describe('rateLimit', () => {
       const { clientKeyFromHeaders } = await import('../rateLimit');
       // Headers strips only HTTP whitespace, so a no-break space survives into the
       // first hop, where String#trim empties it: the scan reaches the start of the
-      // header with nothing usable and must end there rather than loop.
+      // header with nothing usable and must end there and never loop.
       const headers = new Headers({ 'x-forwarded-for': '\u00a0, ' });
       expect(headers.get('x-forwarded-for')).toBe('\u00a0,');
       expect(clientKeyFromHeaders(headers)).toBe('unknown');

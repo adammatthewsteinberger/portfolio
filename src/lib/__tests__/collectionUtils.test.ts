@@ -78,7 +78,7 @@ describe('collectionUtils', () => {
       expect(getCollectionEntry(DIR, 'unquoted')?.publishedDate).toBe('2025-10-29');
     });
 
-    it('leaves the date empty rather than inventing one when the source has none', () => {
+    it('leaves the date empty and invents none when the source has none', () => {
       mockExistsSync.mockReturnValue(true);
       mockReadFileSync.mockReturnValue(doc(['title: No Date']));
 

@@ -29,7 +29,7 @@ export default async function BlogPage() {
         </h2>
         <div className="max-w-2xl mx-auto">
           <div className="bg-[var(--color-dark-card)] border border-[var(--color-accent-coral)]/30 rounded-xl p-6 shadow-lg text-[var(--color-text-muted)]">
-            Stay updated with the latest developments in AI technology, chatbot implementation strategies, and business applications. Learn from real-world experiences building custom AI solutions.
+            Notes on AI technology, chatbot implementation, and business applications, drawn from building custom AI solutions.
           </div>
         </div>
       </section>
@@ -75,8 +75,8 @@ export default async function BlogPage() {
           <div className="max-w-2xl mx-auto">
             <div className="bg-[var(--color-dark-card)] border border-[var(--color-accent-purple)]/30 rounded-xl p-8 text-center">
               <h4 className="text-xl font-bold text-[var(--color-text-primary)] mb-3">Blog Coming Soon</h4>
-              <p className="text-[var(--color-text-muted)] mb-3">I&apos;m working on creating valuable content about AI development, chatbot implementation, and business technology insights.</p>
-              <p className="text-[var(--color-text-muted)]">Check back soon for the latest articles and industry insights!</p>
+              <p className="text-[var(--color-text-muted)] mb-3">I&apos;m writing about AI development, chatbot implementation, and business technology.</p>
+              <p className="text-[var(--color-text-muted)]">Check back soon for new articles.</p>
             </div>
           </div>
         )}

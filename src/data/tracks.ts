@@ -2,12 +2,12 @@
  * The site's six tracks, in priority order. The homepage's "Who This Is For"
  * cards and the knowledge base follow this list.
  *
- * 1. Open-source developers — help build vibey (the primary audience).
- * 2. Freelance clients — fixed-scope projects (src/data/freelance.ts).
- * 3. Universities and academia — the paper, the book, the citation file.
- * 4. Governments and military — vibey's checkable guarantees.
- * 5. Nonprofits — what vibey offers small, mission-driven teams.
- * 6. Industry — hiring teams for Staff+ and forward-deployed roles (/hire-me).
+ * 1. Open-source developers: help build vibey (the primary audience).
+ * 2. Freelance clients: fixed-scope projects (src/data/freelance.ts).
+ * 3. Universities and academia: the paper, the book, the citation file.
+ * 4. Governments and military: vibey's checkable guarantees.
+ * 5. Nonprofits: what vibey offers small, mission-driven teams.
+ * 6. Industry: hiring teams for Staff+ and forward-deployed roles (/hire-me).
  *
  * Open-source developers, academia, governments, and nonprofits live on /join-me
  * (src/data/audiences.ts); freelance and industry have pages of their own.

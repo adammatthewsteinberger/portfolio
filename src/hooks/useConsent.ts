@@ -49,10 +49,10 @@ export function useConsent() {
     return true;
   };
 
-  // A hoisted function declaration (rather than a const arrow function) so it
+  // A hoisted function declaration (a const arrow function would not do) so it
   // can be referenced from the mount effect above regardless of source order.
   // This hook is 'use client'-only and every call site is inside an effect
-  // or event handler, so `window` is always defined here — no SSR guard
+  // or event handler, so `window` is always defined here, so no SSR guard
   // needed (see the equivalent note in src/lib/analytics.ts).
   function updateGtagConsent(newConsent: ConsentState, attempt = 0) {
     // Ensure gtag is available. Cap retries at ~5s total (25 * 200ms) so a
@@ -78,7 +78,7 @@ export function useConsent() {
   useEffect(() => {
     /* eslint-disable react-hooks/set-state-in-effect -- localStorage isn't
        available during SSR render, so this state can only be hydrated
-       client-side after mount, not via a lazy useState initializer. */
+       client-side after mount, in place of a lazy useState initializer. */
     // Load saved consent preferences
     const savedConsent = localStorage.getItem(CONSENT_STORAGE_KEY);
 

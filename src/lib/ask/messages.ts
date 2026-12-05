@@ -1,13 +1,13 @@
 /**
  * Visitor-facing messages for the "Ask about Adam" bot's failure modes.
  *
- * Running out of API credit is not an error the visitor caused, so it gets a
+ * Running out of API credit is no fault of the visitor, so it gets a
  * light line and an invitation instead of "something went wrong".
  */
 export const OUT_OF_COFFEE =
-  'Out of coffee — send more, please! ☕ (Or join us at /join-me; we need all the brainpower we can get.)';
+  'The coffee has run out. Send more, please ☕ (Or join us at /join-me; we can use every hand.)';
 
-export const GENERIC_FAILURE = 'Something went wrong answering that — try again in a moment.';
+export const GENERIC_FAILURE = 'Something went wrong answering that. Try again in a moment.';
 
 /**
  * True when an Anthropic API error means the account has no credit left.

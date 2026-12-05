@@ -21,7 +21,7 @@ describe('the developer path', () => {
       'Run the gates',
       'Pick an issue',
       'Branch from develop and commit conventionally',
-      'Open a pull request into develop, never main',
+      'Open a pull request into develop',
     ]);
     const commands = getStartedSteps.flatMap((s) => s.commands);
     expect(commands).toContain('git clone https://github.com/the-vibey-project/vibey.git && cd vibey');
@@ -95,5 +95,16 @@ describe('claims', () => {
     expect(VIBEY.paperPdf).toBe('https://the-vibey-project.github.io/vibey/main/paper.pdf');
     expect(VIBEY.bookPdf).toBe('https://the-vibey-project.github.io/vibey/main/book.pdf');
     expect(VIBEY.goodFirstIssues).toBe('https://github.com/the-vibey-project/vibey/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22');
+  });
+
+  it('teaches each get-started step with a Feynman and Daniel dialogue of 6 to 10 turns', () => {
+    for (const step of getStartedSteps) {
+      const turns = step.dialogue ?? [];
+      expect(turns.length).toBeGreaterThanOrEqual(6);
+      expect(turns.length).toBeLessThanOrEqual(10);
+      expect(turns[0].speaker).toBe('Feynman');
+      expect(turns[turns.length - 1].speaker).toBe('Feynman');
+      turns.forEach((turn, i) => expect(turn.speaker).toBe(i % 2 === 0 ? 'Feynman' : 'Daniel'));
+    }
   });
 });

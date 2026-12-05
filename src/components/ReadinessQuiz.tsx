@@ -19,11 +19,11 @@ const pillars: Pillar[] = [
   {
     name: 'Organizational',
     factors: [
-      { id: 'org-leadership', label: 'Leadership Commitment', question: 'Does leadership actively support this project, not just tolerate it?' },
+      { id: 'org-leadership', label: 'Leadership Commitment', question: 'Does leadership actively support this project?' },
       { id: 'org-use-case', label: 'Clear Use Case', question: 'Can you state, in one sentence, the specific problem the chatbot solves?' },
       { id: 'org-budget', label: 'Budgeting', question: 'Is there a realistic budget set aside for build, launch, and ongoing maintenance?' },
       { id: 'org-skills', label: 'Internal Skills', question: 'Does someone internally understand the system well enough to maintain it long-term?' },
-      { id: 'org-buyin', label: 'User Buy-In', question: 'Have the people who will actually use this been consulted, not just told?' },
+      { id: 'org-buyin', label: 'User Buy-In', question: 'Have the people who will use this been consulted?' },
     ],
   },
   {
@@ -101,7 +101,7 @@ export function ReadinessQuiz() {
           Your Readiness Score: {overallPct}%
         </h3>
         <p className="text-[var(--color-text-muted)] mb-6">
-          Your weakest area is <strong className="text-[var(--color-text-primary)]">{weakest.name}</strong> at {weakest.pct}%. That&apos;s where a chatbot deployment is most likely to fail — not the technology.
+          Your weakest area is <strong className="text-[var(--color-text-primary)]">{weakest.name}</strong> at {weakest.pct}%. That&apos;s where a chatbot deployment is most likely to fail.
         </p>
         <div className="space-y-3 mb-8 text-left">
           {pillarScores.map((p) => (

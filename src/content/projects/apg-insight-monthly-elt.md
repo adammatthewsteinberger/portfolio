@@ -1,9 +1,9 @@
 ---
-title: APG Insight — Topic Discovery for a Nonprofit AI Chat
+title: "APG Insight: Topic Discovery for a Nonprofit AI Chat"
 subtitle: Finding What a Month of Messages Was About, Then Publishing Only What Ten People Stand Behind
-description: Volunteer architecture for a nonprofit AI chat platform — a monthly pipeline (Python, dbt, PostgreSQL, DuckDB) that discovers topics by clustering multilingual embeddings, has a local open-weight model judge and name each one, goes three levels deep into subtopics, scores tone with a teacher and student model, and answers a visitor's question from the data under a ten-person rule
+description: "Volunteer architecture for a nonprofit AI chat platform: a monthly pipeline (Python, dbt, PostgreSQL, DuckDB) that discovers topics by clustering multilingual embeddings, has a local open-weight model judge and name each one, goes three levels deep into subtopics, scores tone with a teacher and student model, and answers a visitor's question from the data under a ten-person rule"
 category: AI Solutions
-heroTitle: APG Insight — Topic Discovery for a Nonprofit AI Chat
+heroTitle: "APG Insight: Topic Discovery for a Nonprofit AI Chat"
 heroSubtitle: Topics Discovered by Machine Learning, Named by a Local Model, Published Only When Ten People Stand Behind Them
 technologies:
   - Python
@@ -20,7 +20,7 @@ technologies:
   - Kustomize
   - KEDA
   - Redis
-duration: Volunteer, 2026 – present
+duration: Volunteer, 2026 to present
 status: ongoing
 challenge: The ministry wanted to know what the people using its AI chat actually talk about, month by month. There is no list of subjects to count against and the chat is multilingual, so the subjects have to be found in the data and stay recognisable from one month to the next. The source is a very large export of private conversations whose authors were promised their data would never be sold or shared. The pipeline had to find the topics itself, run unattended one month at a time, and publish something the public can read without exposing a message, a name or a small group.
 solution: Each monthly run reads only the requested month, either from PostgreSQL or by streaming a local SQL dump that is never restored, and drops anything the platform marked redacted or automated. Multilingual sentence embeddings of a stratified sample are clustered into 40 micro-topics and merged into 12 categories, none larger than a fifth of the sample. A local open-weight model (Qwen3-4B) reads each category's top words and five sample messages, judges whether it is a real subject, and writes its headline. Every message then joins its nearest category and up to two more it sits close to, and a message no subject claims goes to a non-topical bucket. Large, stable categories are split again into named subtopics up to three levels deep. An optional tone stage scores messages from Hostile to Friendly, with the local model as the teacher on a sample and a trained classifier as the student for the rest. dbt publishes versioned marts, and a separate public layer feeds a read-only portal API and a Next.js site.
@@ -30,11 +30,11 @@ architecture: The pipeline is a modular monolith with onion boundaries, enforced
 lessons: Slow queries only show at full size. A dbt step that ran 4 hours 20 minutes without finishing on the first real month hid behind a 25,000-message slice with no flagged message; the fix was a join in place of a subquery membership test, it now builds in about a minute, and a test fails if the shape returns. A model's headline is a claim about the data, so every one is checked against what people actually typed before it is public. Writing every decision down as an ADR, including the ones that record "measured, left as it is", is what keeps a month-by-month pipeline honest. The source repository is private, and nothing here is a claim about a deployed system.
 ---
 
-# APG Insight — Topic Discovery for a Nonprofit AI Chat
+# APG Insight: Topic Discovery for a Nonprofit AI Chat
 
 ## Project Overview
 
-Volunteer architecture for a nonprofit AI chat platform. APG Insight works out what people talk about in the chat, month by month, with no list of subjects written in advance. It assigns every eligible message to versioned, data-derived categories and publishes monthly marts, a one-page report and a public portal. The source repository is private; this page describes the design, not the data.
+Volunteer architecture for a nonprofit AI chat platform. APG Insight works out what people talk about in the chat, month by month, with no list of subjects written in advance. It assigns every eligible message to versioned, data-derived categories and publishes monthly marts, a one-page report and a public portal. The source repository is private; this page describes the design and holds no data.
 
 ## The Challenge
 
@@ -51,7 +51,7 @@ A stratified sample of distinct texts is embedded with a multilingual model and 
 Every distinct text joins its nearest category and up to two more it sits inside the calibrated radius of. A message no subject claims goes to a reserved non-topical bucket, and a low-confidence one stays unknown. The result is frozen as an immutable, versioned category set, and each category keeps its key across runs because its centroid is matched to the previous run's.
 
 ### Depth, tone and conversations
-Every run splits each large, stable category into named subtopics, up to three levels deep, naming a child by the words particular to it. An optional tone stage scores messages from Hostile to Friendly on two axes, toward the ministry and about each category's subject. A local model scores a sample as the teacher, a classifier trained on its scores labels the rest as the student, and the student is checked out of fold. A category the student cannot judge is withheld, not guessed at. dbt traces conversations from message structure, so topic and tone also roll up per conversation.
+Every run splits each large, stable category into named subtopics, up to three levels deep, naming a child by the words particular to it. An optional tone stage scores messages from Hostile to Friendly on two axes, toward the ministry and about each category's subject. A local model scores a sample as the teacher, a classifier trained on its scores labels the rest as the student, and the student is checked out of fold. A category the student cannot judge is withheld and never guessed at. dbt traces conversations from message structure, so topic and tone also roll up per conversation.
 
 ### Two source modes, one contract
 Database mode reads PostgreSQL and loads assignments idempotently. SQL-dump mode parses the file locally in a single streaming pass, spills to disk under memory pressure, builds the marts in an isolated DuckDB and exports a review file, without ever contacting or restoring the source.

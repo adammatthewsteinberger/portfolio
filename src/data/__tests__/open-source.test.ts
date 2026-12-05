@@ -95,11 +95,11 @@ describe('no package counts in site copy', () => {
   });
 });
 
-// Since vibey 1.0.0 the family is one repository and one PyPI distribution;
+// Since ADR-0037 the family is one repository and one PyPI distribution;
 // the old per-package repositories and PyPI projects 404. None may come back.
-// The distribution is `vibey-engine` — pypi.org/project/vibey/ 404s too, even
+// The distribution is `vibey-engine`: pypi.org/project/vibey/ 404s too, even
 // though the command it installs is still `vibey` (hence the lookahead).
-// vibey 4.0.0 (ADR-0078) deleted the Cursor and Antigravity runners, and 4.x
+// ADR-0078 deleted the Cursor and Antigravity runners, and the engine
 // refuses a config that still names them. Copy that offers them as current
 // engines, or a quickstart that passes them to `--engines`, is wrong.
 describe('no retired engines named as current', () => {

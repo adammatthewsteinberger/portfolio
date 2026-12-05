@@ -1,8 +1,8 @@
 /**
  * Curated, hand-written source text for the "Ask about Adam" RAG bot's
- * knowledge base. Kept separate from the page components (which are JSX,
- * not plain text) so the bot only ever answers from facts a human wrote
- * and reviewed here — never from scraped/rendered markup.
+ * knowledge base. Kept separate from the page components, which are JSX,
+ * so the bot only ever answers from facts a human wrote and reviewed
+ * here, and from no scraped or rendered markup.
  *
  * scripts/build-kb.ts combines this with dynamically-loaded project and
  * blog content to produce src/generated/kb.json.
@@ -10,6 +10,7 @@
 
 import { availabilityHeading } from '@/lib/availability';
 import { VIBEY, academiaItems, audiences, type AudienceId, getStartedSteps, governmentClaims, helpWanted, nonprofitClaims } from './audiences';
+import { teachingText } from './dialogue';
 import { essaysSection } from './essays';
 import { writingArticlesSection } from './writingArticles';
 import { booksSummary } from './books';
@@ -40,7 +41,7 @@ export function expertiseChunks(): KBSource[] {
       url: `/expertise#${pillar.id}`,
       title: `Expertise: ${pillar.title}`,
       section: pillar.title,
-      text: `${pillar.title}. In plain terms: ${pillar.plain} For engineers: ${pillar.engineer} Rule: ${pillar.rule}`,
+      text: `${pillar.title}. In plain terms: ${pillar.plain} For engineers: ${pillar.engineer} Rule: ${pillar.rule}${teachingText(pillar.dialogue)}`,
     })),
   ]);
 }
@@ -50,7 +51,7 @@ const plain = (text: string) => text.replaceAll('`', '');
 
 /**
  * One chunk per /join-me section, generated from src/data/audiences.ts so the
- * bot and the page never drift — and so the bot never answers from a hiring
+ * bot and the page never drift, and the bot never answers from a hiring
  * page that no longer exists.
  */
 export function joinMeChunks(): KBSource[] {
@@ -65,8 +66,8 @@ export function joinMeChunks(): KBSource[] {
       url: '/join-me',
       title: 'Join Me',
       section: 'Who the site is for',
-      text: `Adam is looking for developers to help build vibey, his free and open-source conductor for autonomous software delivery (${VIBEY.repo}, MIT licensed, installed with uv tool install vibey-engine — the PyPI distribution is vibey-engine, the command it installs is vibey). The /join-me page has these sections, in this order: ${audiences
-        .map((a) => `${a.title} (${a.href}) — ${a.summary}`)
+      text: `Adam is looking for developers to help build vibey, his free and open-source conductor for autonomous software delivery (${VIBEY.repo}, MIT licensed, installed with uv tool install vibey-engine; the PyPI distribution is vibey-engine and the command it installs is vibey). The /join-me page has these sections, in this order: ${audiences
+        .map((a) => `${a.title} (${a.href}): ${a.summary}`)
         .join(' ')} Volunteers in Albany, Greenville, or anywhere in the US (remote) are welcome and encouraged to get involved at any time. Contact: adam@matthewsteinberger.com.`,
     },
     {
@@ -75,8 +76,8 @@ export function joinMeChunks(): KBSource[] {
       title: 'Join Me',
       section: 'Developers: how to get started',
       text: `How to get started contributing to vibey: ${getStartedSteps
-        .map((step, i) => `${i + 1}. ${step.title}. ${plain(step.body)}${step.commands.length ? ` Commands: ${step.commands.join('; ')}.` : ''}`)
-        .join(' ')} Where help matters most: ${helpWanted.map((h) => `${h.title} — ${h.body}`).join(' ')}`,
+        .map((step, i) => `${i + 1}. ${step.title}. ${plain(step.body)}${step.commands.length ? ` Commands: ${step.commands.join('; ')}.` : ''}${teachingText(step.dialogue)}`)
+        .join(' ')} Where help matters most: ${helpWanted.map((h) => `${h.title}: ${h.body}`).join(' ')}`,
     },
     {
       id: 'join-me-nonprofits',
@@ -111,7 +112,7 @@ export function joinMeChunks(): KBSource[] {
 /**
  * One chunk per /freelance package, plus how an engagement runs and the
  * buyer questions, generated from src/data/freelance.ts so the bot quotes the
- * same scope, proof, and terms the page shows — and never a price.
+ * same scope, proof, and terms the page shows, and quotes no price.
  */
 export function freelanceChunks(): KBSource[] {
   return [
@@ -151,7 +152,7 @@ export const kbSources: KBSource[] = [
     section: 'At a glance',
     text: `Adam Matthew Steinberger is a Staff Software Architect & AI Automation Engineer. Availability: ${availabilityHeading()}.
 Target roles: Staff+ Software Engineer (AI platform, auth and identity, regulated and public-sector deployments), Forward Deployed AI Engineer, Staff Software Architect.
-Location: Albany, New York or Greenville, South Carolina — remote preferred; open to US remote anywhere.
+Location: Albany, New York or Greenville, South Carolina; remote preferred; open to US remote anywhere.
 Employment types: W2 full-time preferred; contract-to-hire considered.
 Work authorization: US citizen, no sponsorship required.
 Specialties: identity and access (Entra ID, Okta core/IGA/Workflows, SAML 2.0, OIDC, workload identity federation); AI platforms (multi-vendor LLM gateways, agent orchestration and sandboxing, RAG, MCP); security and compliance (secretless delivery, SBOM and keyless signing, policy-as-code admission, STRIDE, SOC 2 readiness, OWASP LLM Top 10, NIST AI RMF); platform (private AKS, Terraform, Helm, GitOps); Python, TypeScript, C#/.NET.
@@ -162,31 +163,41 @@ Verify him: ask about him at chatwithadam.matthewsteinberger.com, read the packa
     url: '/hire-me',
     title: 'Hire Me',
     section: "What Adam is looking for",
-    text: `What Adam is looking for: a role where AI platform, identity, or security architecture is the job, not a side quest; putting models into real operations, embedded with the people who run them, from discovery to production; regulated or public-sector work, where auditability and human sign-off are requirements from the first day; ownership of hard, ambiguous problems with room to design the solution, not just implement a ticket; a team that writes things down — design docs, decision records, and reviews in the open; Albany, NY-based, Greenville, SC-based, or US remote work.
-What Adam is not looking for: pure front-end or design roles with no backend/architecture component; on-call-heavy support rotations with no engineering ownership attached; roles requiring daily in-person presence in an office outside the Albany and Greenville areas.`,
+    text: `What Adam is looking for: a role where AI platform, identity, or security architecture is the job; putting models into real operations, embedded with the people who run them, from discovery to production; regulated or public-sector work, where auditability and human sign-off are requirements from the first day; ownership of hard, ambiguous problems with room to design the solution; a team that writes things down (design docs, decision records, and reviews in the open); Albany, NY-based, Greenville, SC-based, or US remote work.
+Roles that do not fit: pure front-end or design roles with no backend/architecture component; on-call-heavy support rotations with no engineering ownership attached; roles requiring daily in-person presence in an office outside the Albany and Greenville areas.`,
   },
   {
     id: 'story-bio',
     url: '/story',
     title: 'My Story',
     section: 'Who Adam is',
-    text: `Adam Matthew Steinberger is a Staff Software Architect and AI Automation Engineer based in Albany, New York, and Greenville, South Carolina. He builds AI systems that actually work inside enterprise environments — production-grade platforms that handle real data, real security requirements, and real organizational complexity, not just demos. He has 13+ years of professional software engineering experience. His view after those years: the hardest part is never the technology, it is designing so the people who inherit the system get a product that just works — architecture before code, juniors trained in parallel, handoffs that hold.
-Adam describes himself as a deep thinker and a purpose-driven craftsman. He documents everything for the same reason a RAG pipeline cites its sources: a design before the code, a decision record for every choice that matters, and a short written recap after every conversation. His method on every engagement: ${method.join(', then ').toLowerCase()}. He works remote-first from Albany, NY and Greenville, SC. He primarily develops free and open-source software and is always open for a connection or a coffee; volunteers in Albany, Greenville, or anywhere in the US (remote) are welcome to get involved.
+    text: `Adam Matthew Steinberger is a Staff Software Architect and AI Automation Engineer based in Albany, New York, and Greenville, South Carolina. He builds AI systems that run inside enterprise environments: production platforms that handle real data, real security requirements, and real organizational complexity. He has 13+ years of professional software engineering experience. After those years, the hard part of the work is the design: a system shaped so that the people who inherit it receive a product that just works. That means architecture before code, juniors trained in parallel, and handoffs that hold.
+His method on every engagement: ${method.join(', then ').toLowerCase()}.
+What a team gets from Adam: decisions written down where the next engineer will find them, with the reasons and the sources, for the same reason a RAG pipeline cites its sources; one hard problem carried through to a lasting fix, with long stretches of focused time given to it; architecture settled before code, and juniors trained alongside, so the system ends up in the hands of someone who can own it; remote work from Albany, New York and Greenville, South Carolina, with a written record that carries the work across any distance; free and open-source software built in public, and an open door for a connection or a coffee. Volunteers in Albany, Greenville, or anywhere in the US (remote) are welcome to get involved.
 Before Vizius: four consulting engagements in six months through Adam Matthew Steinberger LLC (a self-hosted RAG chatbot, a cloud RAG chatbot, a production push-notification system, and a codebase review with a refactor roadmap), and two years moving Lima One Capital's integration layer from Mulesoft to NestJS microservices.`,
+  },
+  {
+    id: 'story-thinking',
+    url: '/story',
+    title: 'My Story',
+    section: 'How Adam thinks about systems',
+    text: `How Adam thinks about systems. He begins by taking the disguise off the problem: a request for a chatbot is usually a question about where a company keeps what it knows, and a request for automation is usually a question about which steps in a long manual process anyone still understands. He keeps asking why until the answer fits in one sentence. Then he holds the whole system in mind at once: the data, the people who touch it, the vendor behind the model, and the failure that has not happened yet. Most outages live in the seams between those parts, so he draws the seams first, and a design document comes before code. He notices the row that does not match: the one document that contradicts the other nine hundred is usually the one that matters, so he follows that row until he knows why it differs. The documentation is a deliverable, written as the work happens.
+When he automates a process, he looks for the few steps that carry the weight and gives the rest to the machine. A model earns its place by passing checks he writes for it, he runs those checks on a local model before trusting any vendor's claim, and a person approves every step that matters. He learns a domain to the bottom: insurance, toll billing, lab calibration, identity governance, and payroll each arrived unfamiliar, and each time he stayed until he could draw the whole of it from memory and explain it to a junior engineer.
+His plain test is that an idea he cannot explain to a newcomer in ordinary words is an idea he has not yet understood. That is why the teaching on this site, in the Novice to Navigator series and in the guide for people who want to help build vibey, is written as a conversation between Professor Feynman and a student named Daniel.`,
   },
   {
     id: 'story-vizius',
     url: '/story',
     title: 'My Story',
     section: 'The Vizius Group engagement',
-    text: `Adam spent a year as Senior Azure & AI Development Engineer at The Vizius Group, a cybersecurity firm in Greenville, SC (September 2025 to August 2026). Availability: ${availabilityHeading()}. At Vizius he was sole architect of an AI governance gateway (five model vendors — Azure AI, Anthropic, OpenAI/Codex, Cursor, Grok, Gemini — behind one policy-enforced OpenAI-compatible API with per-project USD cost caps, multi-unit rate limiting, an HMAC-signed hash-chained audit trail, and Entra ID / workload identity auth with no API keys; three product teams were migrated onto it and their credentials retired), co-lead of a 20-microservice AI payroll automation platform (~420k lines, four human-approved phases, 585 test modules, Terraform/Helm/GitOps on private AKS; architecture production-ready at day 45, junior developer trained in parallel now owns it), lead of a technical report generation platform (event-driven ingestion, multi-vendor instrument parsers, standards-aware deterministic analysis plus LLM review, SAML 2.0 + Entra SSO, SOC 2 readiness assessment and threat model), sole author of two identity-governance-as-code control planes for a SOX-regulated enterprise (a kopf Kubernetes operator with fully secretless multi-tenant auth and LLM-drafted PRs; an IdP governance platform managing 40 resource kinds through six addressing patterns with human-gated destructive drift and point-in-time reversion; plus a versioned sync API for 114+ directory groups), sole author of a multi-system ticket relay (N-way version vectors, echo suppression, conflict policy engine, 653 tests at 93% coverage, import-linter-enforced pure domain, property/mutation/chaos tested), and lead of a multi-tenant observability portal (three data planes with freshness tags on every payload). He authored the shared Python platform library vibey-bootstrap (formerly azure-bootstrap; three major versions on PyPI, adopted by 17+ repos), implemented secretless DevSecOps (OIDC workload identity federation across 20 CI workflows in 9 repos; SAST, SCA, IaC scanning, secret detection, SBOM, Cosign keyless signing, Kyverno/OPA admission), and did security self-reviews that closed an auth bypass, path traversal, SSRF, timing-unsafe comparison, an injection flaw, and an over-scoped CI credential. Non-code work: five formal architecture document sets (~180 pages, including a 43-page design / 10-page executive summary / one-sheet package and a STRIDE threat model), identity-governance advisory for ~5,700 workforce identities (20-page market survey, 11-page platform decision report, 14-page API/SDK/MCP coverage assessment across eight platforms, GxP-classified functional specifications, SOX-to-IAM risk mapping), the Security-First Scrum framework (framework, two training manuals, four AI-agent rulesets), an evidence-based delivery velocity playbook, a ~110,000-word technical reference library later published as vibey-skills, mentoring junior developers across three projects, and the firm's LinkedIn thought-leadership program (audit, 28-week playbook, a narrative white paper on export-control compliance and cloud enclave architecture that he produced and wrote from recorded expert interviews, and a six-post distribution series). Client identities, credentials, endpoints, and commercial terms are not disclosed.`,
+    text: `Adam spent a year as Senior Azure & AI Development Engineer at The Vizius Group, a cybersecurity firm in Greenville, SC (September 2025 to August 2026). Availability: ${availabilityHeading()}. At Vizius he was sole architect of an AI governance gateway (five model vendors (Azure AI, Anthropic, OpenAI/Codex, Cursor, Grok, Gemini) behind one policy-enforced OpenAI-compatible API with per-project USD cost caps, multi-unit rate limiting, an HMAC-signed hash-chained audit trail, and Entra ID / workload identity auth with no API keys; three product teams were migrated onto it and their credentials retired), co-lead of a 20-microservice AI payroll automation platform (~420k lines, four human-approved phases, 585 test modules, Terraform/Helm/GitOps on private AKS; architecture production-ready at day 45, junior developer trained in parallel now owns it), lead of a technical report generation platform (event-driven ingestion, multi-vendor instrument parsers, standards-aware deterministic analysis plus LLM review, SAML 2.0 + Entra SSO, SOC 2 readiness assessment and threat model), sole author of two identity-governance-as-code control planes for a SOX-regulated enterprise (a kopf Kubernetes operator with fully secretless multi-tenant auth and LLM-drafted PRs; an IdP governance platform managing 40 resource kinds through six addressing patterns with human-gated destructive drift and point-in-time reversion; plus a versioned sync API for 114+ directory groups), sole author of a multi-system ticket relay (N-way version vectors, echo suppression, conflict policy engine, 653 tests at 93% coverage, import-linter-enforced pure domain, property/mutation/chaos tested), and lead of a multi-tenant observability portal (three data planes with freshness tags on every payload). He authored the shared Python platform library vibey-bootstrap (formerly azure-bootstrap; three major versions on PyPI, adopted by 17+ repos), implemented secretless DevSecOps (OIDC workload identity federation across 20 CI workflows in 9 repos; SAST, SCA, IaC scanning, secret detection, SBOM, Cosign keyless signing, Kyverno/OPA admission), and did security self-reviews that closed an auth bypass, path traversal, SSRF, timing-unsafe comparison, an injection flaw, and an over-scoped CI credential. Non-code work: five formal architecture document sets (~180 pages, including a 43-page design / 10-page executive summary / one-sheet package and a STRIDE threat model), identity-governance advisory for ~5,700 workforce identities (20-page market survey, 11-page platform decision report, 14-page API/SDK/MCP coverage assessment across eight platforms, GxP-classified functional specifications, SOX-to-IAM risk mapping), the Security-First Scrum framework (framework, two training manuals, four AI-agent rulesets), an evidence-based delivery velocity playbook, a ~110,000-word technical reference library later published as vibey-skills, mentoring junior developers across three projects, and the firm's LinkedIn thought-leadership program (audit, 28-week playbook, a narrative white paper on export-control compliance and cloud enclave architecture that he produced and wrote from recorded expert interviews, and a six-post distribution series). Client identities, credentials, endpoints, and commercial terms are not disclosed.`,
   },
   {
     id: 'volunteer-project-excite',
     url: '/work/project-excite-relay',
     title: 'Project Excite (volunteer)',
     section: 'Volunteer work',
-    text: `Since April 2026 Adam has volunteered (unpaid, concurrent with full-time work) as software architect for a nonprofit AI apologetics chat platform — a Next.js seeker-facing app plus a Laravel/Filament backend hub. His main contribution is Project Excite, an adapter-based relay microservice that hands a seeker from the AI to a live volunteer on Chatwoot or EchoGlobal: an abstract adapter interface with a concrete adapter per platform, an explicit session state machine with idempotent multi-trigger teardown, a Redis-backed session manager, HMAC-verified inbound webhooks, QStash-queued delivery, Pusher real-time events, and a shared in-session @agent assistant. He wrote three technical executive summaries (April 2026) and a unified relay schema reference (June 2026) before implementation, then shipped across split PR stacks (schema, relay lib, relay HTTP, backend proxy, client UI, Filament admin monitoring) with Drizzle migrations, Sanctum-token relay sessions, and encrypted credential casts; he also hardened the seeker app (XSS via DOMPurify, CORS allowlist, Sentry PII off, chat-completions rate limiting) and repaired CI/PHPUnit. About 68 commits so far. Separately, in 2026 he authored business plans and software architecture documents for two SaaS concepts of his own — a mobile-first social platform (React Native, FastAPI, Azure Container Apps, PostgreSQL) and a decentralized confidential-AI protocol — which he does not name publicly.`,
+    text: `Since April 2026 Adam has volunteered (unpaid, concurrent with full-time work) as software architect for a nonprofit AI apologetics chat platform: a Next.js seeker-facing app plus a Laravel/Filament backend hub. His main contribution is Project Excite, an adapter-based relay microservice that hands a seeker from the AI to a live volunteer on Chatwoot or EchoGlobal: an abstract adapter interface with a concrete adapter per platform, an explicit session state machine with idempotent multi-trigger teardown, a Redis-backed session manager, HMAC-verified inbound webhooks, QStash-queued delivery, Pusher real-time events, and a shared in-session @agent assistant. He wrote three technical executive summaries (April 2026) and a unified relay schema reference (June 2026) before implementation, then shipped across split PR stacks (schema, relay lib, relay HTTP, backend proxy, client UI, Filament admin monitoring) with Drizzle migrations, Sanctum-token relay sessions, and encrypted credential casts; he also hardened the seeker app (XSS via DOMPurify, CORS allowlist, Sentry PII off, chat-completions rate limiting) and repaired CI/PHPUnit. About 68 commits so far. Separately, in 2026 he authored business plans and software architecture documents for two SaaS concepts of his own: a mobile-first social platform (React Native, FastAPI, Azure Container Apps, PostgreSQL) and a decentralized confidential-AI protocol, neither of which he names publicly.`,
   },
   {
     id: 'volunteer-apg-insight',
@@ -201,7 +212,7 @@ Before Vizius: four consulting engagements in six months through Adam Matthew St
     url: '/story',
     title: 'My Story',
     section: 'Career timeline',
-    text: `Career timeline: B.A. Computer Science, Skidmore College (2012). Town & Country Computer Services, junior engineer, insurance software (2013-2015). New York State Insurance Fund — migrated VB6 to C# MVC, mentored junior devs (2015-2019). Bestpass — toll billing systems, introduced automated testing to a legacy codebase (2019-2020). Akmazio — led Agile delivery for a mobile networking platform (2020-2021). Certified ScrumMaster (2021). LeaseTrack — Python + AWS Textract for insurance document parsing (2021-2022). Transcat — .NET Web APIs and React for lab equipment calibration (2022-2023). Lima One Capital, Greenville SC — NestJS/gRPC microservices suite, replaced legacy Mulesoft (2023-2025). Adam Matthew Steinberger LLC — self-hosted RAG, cloud RAG, production push notifications (March-August 2025). The Vizius Group — Senior Azure & AI Development Engineer (September 2025-August 2026). vibey 1.0.0 released on PyPI, the conductor and the whole *loop family in one MIT-licensed distribution (September 2026). engineering-influence 1.0 released on PyPI, an MIT-licensed pipeline that writes a book on a local model and builds the files KDP asks for (November 2026). The Apologist Project — volunteer software architect (April 2026-present). Availability: ${availabilityHeading()}.`,
+    text: `Career timeline: B.A. Computer Science, Skidmore College (2012). Town & Country Computer Services, junior engineer, insurance software (2013-2015). New York State Insurance Fund: migrated VB6 to C# MVC, mentored junior devs (2015-2019). Bestpass: toll billing systems, introduced automated testing to a legacy codebase (2019-2020). Akmazio: led Agile delivery for a mobile networking platform (2020-2021). Certified ScrumMaster (2021). LeaseTrack: Python + AWS Textract for insurance document parsing (2021-2022). Transcat: .NET Web APIs and React for lab equipment calibration (2022-2023). Lima One Capital, Greenville SC: NestJS/gRPC microservices suite, replaced legacy Mulesoft (2023-2025). Adam Matthew Steinberger LLC: self-hosted RAG, cloud RAG, production push notifications (March-August 2025). The Vizius Group: Senior Azure & AI Development Engineer (September 2025-August 2026). vibey released on PyPI: the conductor and the whole *loop family in one MIT-licensed distribution (September 2026). engineering-influence released on PyPI, an MIT-licensed pipeline that writes a book on a local model and builds the files KDP asks for (November 2026). The Apologist Project: volunteer software architect (April 2026-present). Availability: ${availabilityHeading()}.`,
   },
   {
     id: 'evidence-staff',
@@ -213,14 +224,14 @@ Before Vizius: four consulting engagements in six months through Adam Matthew St
   {
     id: 'vibey-conductor',
     url: '/work/vibey-conductor',
-    title: 'vibey — Ledger-Mediated Orchestration',
+    title: 'vibey: Ledger-Mediated Orchestration',
     section: 'What vibey guarantees',
-    text: `vibey is Adam's open-source (MIT, PyPI, vibey-engine 4.2.0) conductor for autonomous software delivery across a pool of coding agents. ${evidenceText(vibeyGuarantees)} Development so far: 25 tagged releases between August and October 2026, the latest vibey-engine 4.2.0 on 7 October 2026, and 86 architecture decision records. The design is written up in the paper "Ledger-Mediated Orchestration: Vendor-Independent Autonomous Software Delivery over a Pool of Coding Agents" (not refereed), published at ${VIBEY.paperHtml}. Contributors are welcome; start at /join-me#developers.`,
+    text: `vibey is Adam's open-source (MIT, PyPI, vibey-engine) conductor for autonomous software delivery across a pool of coding agents. ${evidenceText(vibeyGuarantees)} Development began in August 2026 and is recorded in 86 architecture decision records. The design is written up in the paper "Ledger-Mediated Orchestration: Vendor-Independent Autonomous Software Delivery over a Pool of Coding Agents" (not refereed), published at ${VIBEY.paperHtml}. Contributors are welcome; start at /join-me#developers.`,
   },
   {
     id: 'engineering-influence',
     url: '/work/engineering-influence',
-    title: 'engineering-influence — Books Written and Packaged for KDP',
+    title: 'engineering-influence: Books Written and Packaged for KDP',
     section: 'Book pipeline',
     text: `engineering-influence is Adam's open-source (MIT, PyPI) pipeline that turns an idea into the files Amazon KDP asks for: an interior PDF, an EPUB, covers, a listing with seven keywords, and a quality report. It reached 1.0 and its first stable release on PyPI on 30 November 2026, four weeks after the first commit. A non-fiction run writes a brief, positioning, research from live pages, an outline and the listing text, then drafts each chapter in order, edits it in three passes (structure, lines, copy), fact-checks it, and builds it. A novel adds a story bible that every chapter is checked against, a beat sheet and a continuity pass. By default the writing model is GPT-OSS 20B running locally through Ollama, so it costs nothing per word and the manuscript stays on the machine; hosted models work by profile with a spending cap, and a budget planner reserves the cost of finishing the book before it spends on revisions. A run that stops or crashes resumes at the next stage without paying for a finished one twice. It has a Python SDK, a REST API, an MCP server, signed webhooks and a Claude Code skill. The checks are built so a model cannot talk past them: a factual claim counts only when the code finds the model's quoted words in a page it fetched, and a Bible quotation is compared with six public-domain translations that ship with the product. It enforces 100% line and branch coverage and has 18 architecture decision records. It has been run end to end on the local model for a full-length non-fiction book of about 143,000 words and a 30-chapter novel of about 133,000 words, each taking about a day on one laptop; both runs needed fixes, which is why the checks exist (the Scripture check flagged dozens of misquoted verses, and a model answer limit that stopped the novel is now 16,384 tokens). Limits, stated plainly: a person reads the book before it is published, the checks catch a broken file and not a dull chapter, and nothing is uploaded to KDP for you because KDP has no publishing API. The interior, EPUB and cover files for the books on the Books page are built with this toolchain. Source: https://github.com/adammatthewsteinberger/engineering-influence and https://pypi.org/project/engineering-influence/.`,
   },
@@ -237,14 +248,14 @@ Before Vizius: four consulting engagements in six months through Adam Matthew St
     url: '/open-source',
     title: 'Open Source',
     section: 'Packages',
-    text: `Adam's open-source work is MIT licensed, lives in one repository (https://github.com/the-vibey-project/vibey), and the engine family ships as one PyPI distribution, vibey-engine: uv tool install vibey-engine installs the vibey command (the conductor), every *loop engine, and the tools (current release 4.2.0). The old per-package repositories and PyPI projects no longer exist. The apps ship separately as krypton-app. The *loop family — claudeloop and codexloop (paid, for Claude Code and OpenAI Codex), and gptossloop and qwenloop (local) — are onion-architected autonomous session runners; they never block on a human and tell an exhausted rate-limit window apart from exhausted credits. gptossloop runs GPT-OSS 20B through Ollama, is on by default, and is the sovereign provider for the design interview and for decomposing a design into build work; qwenloop is the opt-in Qwen twin (qwen3:14b); claudeloop-local is claudeloop on a local backend profile. Local engines are preferred first, and a paid engine runs only when no local one can; in hybrid mode (ADR-0079) a paid engine takes overflow only after a wait and under a daily spend cap counted from the ledger. The Cursor and Antigravity runners were retired in 4.0.0 (ADR-0078), and a configuration that still names them is refused. vibey is a queue-based, six-phase conductor for autonomous software delivery built on those runners (PostgreSQL row-level locking); vibey-gh is stdlib-only release automation for GitHub repositories (provenance, merge train, dual-channel releases, documentation maintenance); vibey-skills is a Claude Code plugin marketplace of evidence-grounded practitioner references (more than a hundred plugins and several hundred skills); krypton is the family of apps for talking to vibey — krypton desktop for Linux and macOS on Apple silicon, the krypton app for Android, iOS and the web, and krypton for VS Code, also on Open VSX; vibey-bootstrap (formerly azure-bootstrap) is the Azure Functions cross-cutting layer used across 17+ repos. The site lists the packages by name and does not state a count.`,
+    text: `Adam's open-source work is MIT licensed, lives in one repository (https://github.com/the-vibey-project/vibey), and the engine family ships as one PyPI distribution, vibey-engine: uv tool install vibey-engine installs the vibey command (the conductor), every *loop engine, and the tools. The old per-package repositories and PyPI projects no longer exist. The apps ship separately as krypton-app. The *loop family (claudeloop and codexloop, paid, for Claude Code and OpenAI Codex; gptossloop and qwenloop, local) are onion-architected autonomous session runners; they never block on a human and tell an exhausted rate-limit window apart from exhausted credits. gptossloop runs GPT-OSS 20B through Ollama, is on by default, and is the sovereign provider for the design interview and for decomposing a design into build work; qwenloop is the opt-in Qwen twin (qwen3:14b); claudeloop-local is claudeloop on a local backend profile. Local engines are preferred first, and a paid engine runs only when no local one can; in hybrid mode (ADR-0079) a paid engine takes overflow only after a wait and under a daily spend cap counted from the ledger. The Cursor and Antigravity runners were retired (ADR-0078), and a configuration that still names them is refused. vibey is a queue-based, six-phase conductor for autonomous software delivery built on those runners (PostgreSQL row-level locking); vibey-gh is stdlib-only release automation for GitHub repositories (provenance, merge train, dual-channel releases, documentation maintenance); vibey-skills is a Claude Code plugin marketplace of evidence-grounded practitioner references (more than a hundred plugins and several hundred skills); krypton is the family of apps for talking to vibey: krypton desktop for Linux and macOS on Apple silicon, the krypton app for Android, iOS and the web, and krypton for VS Code, also on Open VSX; vibey-bootstrap (formerly azure-bootstrap) is the Azure Functions cross-cutting layer used across 17+ repos. The site lists the packages by name and does not state a count.`,
   },
   {
     id: 'books',
     url: '/books',
     title: 'Books',
     section: 'Books on Amazon',
-    text: `${booksSummary()} Each format has its own Amazon link on the books page; the site states no prices, ratings or review counts. Novice to Navigator, the free 33-article series on AI chatbots for business, is a web series at /novice-to-navigator, not one of these books.`,
+    text: `${booksSummary()} Each format has its own Amazon link on the books page; the site states no prices, ratings or review counts. Novice to Navigator, the free 33-article series on AI chatbots for business, is a separate web series at /novice-to-navigator and stays apart from these books.`,
   },
   {
     id: 'essays',
@@ -265,7 +276,7 @@ Before Vizius: four consulting engagements in six months through Adam Matthew St
     url: '/novice-to-navigator/readiness',
     title: 'Chatbot Readiness Quiz',
     section: 'Interactive quiz',
-    text: `Adam built an interactive Chatbot Readiness Quiz — a 15-factor, four-pillar self-assessment (Organizational, Technical, Security & Compliance, Operational) that scores an organization's actual readiness to deploy a custom AI chatbot, based on the "Four Pillars of Chatbot Readiness" framework from his Novice to Navigator book.`,
+    text: `Adam built an interactive Chatbot Readiness Quiz, a 15-factor, four-pillar self-assessment (Organizational, Technical, Security & Compliance, Operational) that scores an organization's readiness to deploy a custom AI chatbot, based on the "Four Pillars of Chatbot Readiness" framework from his Novice to Navigator book.`,
   },
   ...joinMeChunks(),
   ...freelanceChunks(),

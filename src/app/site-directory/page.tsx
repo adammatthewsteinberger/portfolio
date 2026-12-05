@@ -9,7 +9,7 @@ import { WRITING_ARTICLES_PATH, writingArticlesSection } from '@/data/writingArt
 export const metadata: Metadata = {
   title: 'Site Directory',
   description:
-    'Complete site directory — every page on Adam Matthew Steinberger\'s site, from Join Me (for developers, nonprofits, universities, and governments and military) to the open-source projects, case studies, and writing.',
+    'Complete site directory: every page on Adam Matthew Steinberger\'s site, from Join Me (for developers, nonprofits, universities, and governments and military) to the open-source projects, case studies, and writing.',
   alternates: {
     canonical: '/site-directory',
   },
@@ -25,14 +25,14 @@ const pages = [
   { icon: 'fa-home', color: 'gold', title: 'Home', description: 'The whole pitch in one scroll.', href: '/', cta: 'Visit Home' },
   { icon: 'fa-hands-helping', color: 'blue', title: 'Join Me', description: 'Help build vibey: how developers get started, what it offers nonprofits, the research paper and book for universities, and what it offers governments and the military.', href: '/join-me', cta: 'Get Started' },
   { icon: 'fa-user', color: 'purple', title: 'My Story', description: 'Background, career timeline, and how I approach architecture work.', href: '/story', cta: 'Read My Story' },
-  { icon: 'fa-layer-group', color: 'blue', title: 'Expertise', description: 'The ten technical pillars — AI/ML, RAG, architecture, Azure, and more.', href: '/expertise', cta: 'See Expertise' },
+  { icon: 'fa-layer-group', color: 'blue', title: 'Expertise', description: 'The ten technical pillars: AI/ML, RAG, architecture, Azure, and more.', href: '/expertise', cta: 'See Expertise' },
   { icon: 'fa-diagram-project', color: 'green', title: 'Work', description: 'Case studies from thirteen-plus years of shipping software.', href: '/work', cta: 'Browse Work' },
-  { icon: 'fa-code-branch', color: 'purple', title: 'Open Source', description: 'The *loop engines, vibey, vibey-gh, vibey-bootstrap, and vibey-skills — one MIT-licensed repository, one PyPI distribution.', href: '/open-source', cta: 'See Open Source' },
+  { icon: 'fa-code-branch', color: 'purple', title: 'Open Source', description: 'The *loop engines, vibey, vibey-gh, vibey-bootstrap, and vibey-skills. One MIT-licensed repository, one PyPI distribution.', href: '/open-source', cta: 'See Open Source' },
   { icon: 'fa-comments', color: 'green', title: 'Ask about Adam', description: 'A small RAG chat that answers questions about Adam\'s work and vibey from this site\'s own content.', href: '/chat', cta: 'Ask a Question' },
   { icon: 'fa-pen-nib', color: 'coral', title: 'Writing', description: 'Blog, the free Novice to Navigator article series, and his books.', href: '/writing', cta: 'Start Reading' },
   { icon: 'fa-pen-nib', color: 'purple', title: essaysSection.title, description: essaysSection.description, href: ESSAYS_PATH, cta: 'Read the Essays' },
   { icon: 'fa-book-open', color: 'purple', title: writingArticlesSection.title, description: writingArticlesSection.description, href: WRITING_ARTICLES_PATH, cta: 'Read the Articles' },
-  { icon: 'fa-newspaper', color: 'coral', title: 'Blog', description: 'AI, automation, and architecture — including what\'s buzzing right now.', href: '/blog', cta: 'Read the Blog' },
+  { icon: 'fa-newspaper', color: 'coral', title: 'Blog', description: 'AI, automation, and architecture, including what\'s buzzing right now.', href: '/blog', cta: 'Read the Blog' },
   { icon: 'fa-graduation-cap', color: 'gold', title: 'Novice to Navigator', description: 'A free 33-article series on AI chatbots for business.', href: '/novice-to-navigator', cta: 'Start Learning' },
   { icon: 'fa-book', color: 'gold', title: 'Books', description: 'His books on Amazon, including the Living Waters Space Trilogy.', href: '/books', cta: 'See Books' },
   { icon: 'fa-file-signature', color: 'blue', title: 'Freelance', description: 'Fixed-scope packages: codebase and security reviews, RAG chatbots, LLM gateways, identity governance, and AI security readiness.', href: '/freelance', cta: 'See the Packages' },
@@ -42,7 +42,7 @@ const pages = [
 ];
 
 // Tailwind can't resolve template-literal class names at build time, so the
-// per-color classes are spelled out in full here rather than interpolated.
+// per-color classes are spelled out in full here, with no interpolation.
 const colorClasses: Record<string, { border: string; text: string }> = {
   gold: { border: 'border-[var(--color-accent-gold)]/30', text: 'text-[var(--color-accent-gold)]' },
   blue: { border: 'border-[var(--color-accent-blue)]/30', text: 'text-[var(--color-accent-blue)]' },

@@ -20,7 +20,7 @@ export function GET() {
   }));
 
   const xml = buildRss({
-    title: 'Adam Matthew Steinberger — מאמרים',
+    title: 'Adam Matthew Steinberger: מאמרים',
     description: writingArticlesHe.description,
     link: `${DOMAIN}${WRITING_ARTICLES_HE_PATH}`,
     selfLink: `${DOMAIN}${WRITING_ARTICLES_HE_FEED_PATH}`,

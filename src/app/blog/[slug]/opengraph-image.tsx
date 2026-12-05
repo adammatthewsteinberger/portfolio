@@ -3,7 +3,7 @@ import { getBlogPostBySlug } from '@/lib/blogUtils';
 import { CyberFrame, CyberTitle, OG_SIZE, loadOgFonts } from '@/app/_og/CyberFrame';
 
 // Uses fs-backed content utilities (getBlogPostBySlug/getProjectBySlug), so
-// this stays on the default Node.js runtime rather than edge.
+// this stays on the default Node.js runtime and does not run on edge.
 export const size = OG_SIZE;
 export const contentType = 'image/png';
 

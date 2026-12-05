@@ -4,7 +4,7 @@
  * Adam is available from 1 September 2026. Every pill, heading, and fact row on
  * the site derives its wording from here so the flip from "September 2026" to
  * "now" happens in one place. The site is statically built, so the value is
- * frozen at build time — redeploy after 2026-09-01 for the new wording to show.
+ * frozen at build time, so redeploy after 2026-09-01 for the new wording to show.
  */
 export const AVAILABLE_FROM = new Date('2026-09-01T00:00:00-04:00');
 
