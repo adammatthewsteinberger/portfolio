@@ -16,3 +16,18 @@ updates:
     ignore:
       - dependency-name: actions/checkout
       - dependency-name: actions/setup-python
+  # npm. Version updates stay off (limit 0): this entry exists to carry the ignore
+  # rule below, which Dependabot also applies to the security updates it opens.
+  #
+  # next 16.4 breaks the OpenNext Cloudflare Worker (see the pin in package.json and
+  # #144), so Dependabot must not propose it. Remove the rule once the OpenNext
+  # adapter is confirmed to run on a newer next, by building and smoke-testing the
+  # Worker on that version first.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    ignore:
+      - dependency-name: next
+        versions: [">=16.4.0"]
