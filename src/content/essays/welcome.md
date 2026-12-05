@@ -6,15 +6,15 @@ tags: ["introduction", "personal", "autism", "christianity"]
 image: "/images/essays/mars-expedition.webp"
 ---
 
-Hello and welcome to **The Autistic Apologist**! I'm [Adam Matthew](https://www.instagram.com/realadammatthew), and I'm excited to share this space with you.
+Hello, and welcome to **The Autistic Apologist**. I'm [Adam Matthew](https://www.instagram.com/realadammatthew), and I'm glad to share this space with you.
 
 ## About These Essays
 
-This collection is a personal project where I explore the intersections of faith, neurodiversity, science, and technology. As both an autistic individual and a Christian apologist, I bring a unique perspective to discussions about theology, philosophy, and the world around us.
+This collection is a personal project where I explore the places where faith, neurodiversity, science and technology meet. I am an autistic individual and a Christian apologist, and I bring that perspective to theology, philosophy and the world around us.
 
 ## What to Expect
 
-You'll find essays covering a wide range of topics:
+You will find essays on a wide range of topics:
 
 - **Autism and Neurodiversity**: Personal experiences and insights from an autistic perspective
 - **Christian Apologetics**: Defending and explaining the Christian faith
@@ -24,7 +24,7 @@ You'll find essays covering a wide range of topics:
 
 ## My Special Interests
 
-One of the characteristics of autism is having intense special interests. Mine include:
+Intense special interests are one of the characteristics of autism. Mine include:
 
 - Mars and space exploration
 - Physics and cosmology
@@ -32,14 +32,14 @@ One of the characteristics of autism is having intense special interests. Mine i
 - Software development
 - Science fiction
 
-You'll likely see these topics woven throughout my essays, as they inform how I view the world and approach bigger questions.
+You will see these topics woven through my essays, since they shape how I view the world and approach bigger questions.
 
 ## Join the Journey
 
-Whether you're here for the theology, the science, the autism advocacy, or just curious about how these topics intersect, I hope you'll find something valuable. Feel free to explore, read, and engage with the content.
+Whether you came for the theology, the science, the autism advocacy, or simple curiosity about how these topics meet, I hope you find something of value. Explore, read, and engage with the content.
 
-Thank you for being here!
+Thank you for being here.
 
 *Soli Deo Gloria*
 
-— Adam
+Adam

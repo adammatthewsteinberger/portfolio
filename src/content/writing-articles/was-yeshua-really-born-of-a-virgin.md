@@ -45,7 +45,7 @@ We honor your questions about the virgin birth and answer with Scripture and gra
 
 The virgin birth is essential to Yeshua’s identity and mission:
 
-1. **G-d’s Work Alone**: No human father means salvation is entirely G-d’s gift, not human effort.
+1. **G-d’s Work Alone**: No human father means salvation is entirely G-d’s gift, and human effort adds nothing to it.
 2. **Fully G-d, Fully Man**: Born of Mary, Yeshua is human; conceived by the Ruach, He is divine, bridging G-d and humanity.
 3. **Sinless Savior**: Free from Adam’s sinful nature, Yeshua is the holy Son of G-d (Luke 1:35).
 4. **Immanuel Fulfilled**: The virgin birth brings G-d near, as promised, Yeshua is “G-d with us.”

@@ -1,100 +1,100 @@
 ---
 title: "The Cosmic Microwave Background and General Revelation"
-description: "What the universe's oldest light teaches about God's universal self-disclosure"
+description: "What the oldest light in the universe teaches about God's universal self-disclosure"
 publishedDate: "2025-10-29"
 tags: ["cosmology", "general-revelation", "physics", "creation", "science"]
 ---
 
-The cosmic microwave background (CMB) is radiation that fills the universe—detectable in every direction, carrying information about the cosmos. While secular cosmologists interpret this as leftover radiation from a supposed "Big Bang" billions of years ago, a young-earth creationist framework offers a better explanation: the CMB represents evidence of God's recent supernatural creation event thousands of years ago, when He spoke light into existence and stretched out the heavens during the creation week.
+The cosmic microwave background (CMB) is radiation that fills the universe. It can be detected in every direction, and it carries information about the cosmos. Secular cosmologists read it as leftover radiation from a "Big Bang" billions of years ago. A young-earth creationist framework gives a better explanation: the CMB is evidence of God's recent supernatural creation, thousands of years ago, when he spoke light into existence and stretched out the heavens during the creation week.
 
-The CMB is universal—it fills all space, is detectable everywhere, and reveals fundamental truths about reality to anyone who looks. This makes it a helpful analogy for general revelation—God's self-disclosure through creation, visible to all people, revealing truth about the Creator.
+The CMB is universal. It fills all space, can be detected everywhere, and reveals fundamental truths about reality to anyone who looks. That makes it a helpful picture of general revelation, God's self-disclosure through creation, visible to all people and revealing truth about the Creator.
 
 ## What the CMB Reveals
 
 The cosmic microwave background shows:
 - The universe had a beginning (consistent with Genesis 1:1)
 - God stretched out the heavens during creation (as Scripture repeatedly states: Job 9:8, Psalm 104:2, Isaiah 40:22)
-- Matter distribution reflects God's design from the beginning
-- The universe's structure points to intelligent creation
+- The distribution of matter reflects God's design from the beginning
+- The structure of the universe points to intelligent creation
 
-The CMB was accidentally discovered in 1964, and its existence confirms that the universe had a definite beginning—exactly as Scripture declares. While old-earth cosmologists force the data into a billions-of-years framework requiring unproven inflation theories, the CMB fits naturally within a young-earth creation model where God supernaturally created and stretched out the heavens approximately 6,000 years ago.
+The CMB was discovered by accident in 1964, and its existence confirms that the universe had a definite beginning, exactly as Scripture declares. Old-earth cosmologists fit the data into a billions-of-years framework that depends on unproven inflation theories. The CMB fits naturally within a young-earth creation model in which God supernaturally created and stretched out the heavens approximately 6,000 years ago.
 
 ## General Revelation's Pattern
 
-Romans 1:20 says "God's invisible qualities—his eternal power and divine nature—have been clearly seen, being understood from what has been made."
+Paul writes in Romans 1:20 that God's invisible qualities, his eternal power and divine nature, have been clearly seen and understood from what has been made.
 
 Like the CMB, general revelation is:
 - Universal (everyone can observe creation)
 - Informative (it reveals truth about God)
-- Accessible (doesn't require special revelation initially)
-- Evidential (creation provides reasons to believe)
+- Accessible (it needs no special revelation at the start)
+- Evidential (creation gives reasons to believe)
 
-The CMB doesn't tell you everything about cosmology—you need additional observations and theory. Similarly, general revelation doesn't communicate everything about God—you need special revelation (Scripture, Christ) for salvation truth. But both provide genuine knowledge accessible to all.
+The CMB tells you little about cosmology without further observation and theory. General revelation likewise leaves much about God untold, and you need special revelation (Scripture, Christ) for the truth of salvation. Both give genuine knowledge to all.
 
 ## The Autistic Observation
 
-As an autistic person, I appreciate that the CMB is objective, measurable, and universal. It's not culturally relative or socially constructed. Anyone with appropriate instruments detects the same signal.
+As an autistic person I appreciate that the CMB is objective, measurable and universal. Culture does not make it relative and society does not construct it. Anyone with the right instruments detects the same signal.
 
-General revelation works similarly. God's existence isn't provable only within certain cultural frameworks or to people with particular social conditioning. The evidence is there for anyone willing to observe honestly.
+General revelation works in a similar way. God's existence can be shown outside any one cultural framework, and it needs no particular social conditioning to see. The evidence is there for anyone willing to observe honestly.
 
-My tendency toward empirical thinking makes general revelation particularly compelling. I don't have to rely solely on subjective religious experience—I can examine creation's structure, notice fine-tuning, recognize design, and infer a Designer.
+My empirical habit of thought makes general revelation especially compelling. I do not have to rely on subjective religious experience alone. I can examine the structure of creation, notice fine-tuning, recognize design, and infer a Designer.
 
 ## Noise and Signal
 
-Detecting the CMB requires distinguishing signal from noise. Earth's atmosphere emits microwave radiation. Electronics generate interference. You must filter noise to detect the actual signal.
+Detecting the CMB requires separating signal from noise. Earth's atmosphere emits microwave radiation. Electronics generate interference. You must filter out the noise to find the actual signal.
 
-Similarly, perceiving general revelation requires filtering cultural noise, personal biases, and willful suppression. Paul says people "suppress the truth" (Romans 1:18)—not that evidence is absent but that people actively resist acknowledging it.
+Perceiving general revelation likewise requires filtering out cultural noise, personal bias and willful suppression. Paul says people "suppress the truth" (Romans 1:18). The evidence is present, and people actively resist acknowledging it.
 
-The signal is there. The question is whether we're willing to detect it honestly or whether we allow noise to drown it out.
+The signal is there. The question is whether we will detect it honestly or let noise drown it out.
 
 ## Temperature and Uniformity
 
-The CMB has almost perfectly uniform temperature—2.725 Kelvin everywhere. This uniformity was initially puzzling to secular cosmologists (why should opposite sides of the universe have identical temperatures?) and led them to invent speculative "inflation" theories. However, for young-earth creationists, this uniformity is exactly what we'd expect from a supernatural creation event where God spoke the entire universe into existence simultaneously during creation week. The uniformity reflects the Creator's design, not billions of years of impossible thermal equilibration.
+The CMB has an almost perfectly uniform temperature, 2.725 Kelvin everywhere. Secular cosmologists found this puzzling at first (why should opposite sides of the universe have identical temperatures?), and it led them to propose "inflation" theories. For young-earth creationists the uniformity is what we would expect from a supernatural creation event in which God spoke the entire universe into existence at once during creation week. The uniformity reflects the Creator's design and owes nothing to billions of years of thermal equilibration.
 
-General revelation similarly shows remarkable uniformity—humans across cultures recognize moral law, sense divine reality, seek ultimate meaning. This universality suggests common source rather than independent invention.
+General revelation also shows remarkable uniformity. Humans across cultures recognize moral law, sense divine reality and seek ultimate meaning. This universality suggests a common source and independent invention does not explain it.
 
 ## Fluctuations and Variation
 
-Despite overall uniformity, the CMB has tiny temperature fluctuations—about one part in 100,000. These fluctuations reflect God's intentional design in the initial creation—building in precisely the right variations to allow galaxy formation. This fine-tuning points to intelligent design, not random quantum fluctuations over billions of years.
+Despite the overall uniformity, the CMB has tiny temperature fluctuations of about one part in 100,000. These fluctuations reflect God's intentional design in the initial creation, with just the right variations built in to allow galaxies to form. This fine-tuning points to intelligent design, and random quantum fluctuations over billions of years explain it poorly.
 
-General revelation also shows variation—different cultures develop different theological frameworks, different people emphasize different aspects of natural theology. But underlying commonalities persist: awareness of transcendence, moral law, human significance.
+General revelation shows variation too. Different cultures develop different theological frameworks, and different people emphasize different aspects of natural theology. Underlying commonalities persist: awareness of transcendence, moral law and human significance.
 
-The variations don't invalidate the common signal—they show how universal truths get interpreted through particular cultural lenses.
+The variations leave the common signal valid. They show how universal truths get interpreted through particular cultural lenses.
 
 ## Polarization
 
-The CMB is polarized—the light has directional properties revealing information about the universe's structure, consistent with God's supernatural stretching out of the heavens during creation week.
+The CMB is polarized. Its light has directional properties that reveal information about the structure of the universe, consistent with God's supernatural stretching out of the heavens during creation week.
 
-General revelation similarly has directional properties—it points toward certain conclusions. The fine-tuning of physical constants, the existence of consciousness, the universality of moral intuition—these point toward God more than away from Him.
+General revelation has directional properties as well, and it points toward certain conclusions. The fine-tuning of physical constants, the existence of consciousness and the universality of moral intuition point toward God more than away from him.
 
-Not everyone follows where the evidence points. But the directionality is there.
+Not everyone follows where the evidence points. The direction is there all the same.
 
 ## American Postmodern Resistance
 
-American postmodern culture often claims truth is socially constructed, evidence is culturally relative, and objective knowledge is impossible.
+American postmodern culture often claims that truth is socially constructed, that evidence is culturally relative, and that objective knowledge is impossible.
 
-The CMB challenges this. It's objective reality independent of human interpretation. Different observers with different cultural backgrounds detect the same signal. The universe's structure doesn't change based on our social constructions.
+The CMB challenges this. It is an objective reality independent of human interpretation. Observers from different cultural backgrounds detect the same signal. The structure of the universe does not change with our social constructions.
 
-Similarly, God's existence doesn't depend on our beliefs. General revelation reveals real truth about real Creator, regardless of whether we accept it.
+God's existence likewise does not depend on our beliefs. General revelation reveals real truth about a real Creator, whether we accept it or refuse it.
 
 ## Limitations
 
-The CMB tells us a lot but not everything. Secular interpretations cannot explain what supposedly caused their "Big Bang," why physical laws have the values they do, or why the universe is fine-tuned for life. Young-earth creationism provides clear answers: God created it all supernaturally during creation week, designing the laws of physics with intention and purpose.
+The CMB tells us a great deal and leaves much untold. Secular interpretations cannot explain what supposedly caused their "Big Bang," why physical laws have the values they do, or why the universe is fine-tuned for life. Young-earth creationism gives a clear answer: God created it all supernaturally during creation week and designed the laws of physics with intention and purpose.
 
-General revelation similarly has limits. It reveals God's existence, power, and divine nature. But it doesn't communicate the gospel, reveal God's triune nature, or provide salvation knowledge. Those require special revelation.
+General revelation has limits too. It reveals God's existence, power and divine nature. It does not communicate the gospel, reveal God's triune nature or provide knowledge of salvation. Those require special revelation.
 
-The CMB points toward questions that need Scripture to answer. General revelation points toward God but requires Scripture and Christ for complete answers.
+The CMB raises questions that need Scripture to answer. General revelation points toward God and needs Scripture and Christ for complete answers.
 
 ## Conclusion
 
-The cosmic microwave background is universal radiation revealing fundamental truths about the universe's origin and structure. It's accessible to anyone with appropriate instruments and provides genuine knowledge about reality.
+The cosmic microwave background is universal radiation that reveals fundamental truths about the origin and structure of the universe. Anyone with the right instruments can reach it, and it gives genuine knowledge about reality.
 
-General revelation is universal evidence revealing fundamental truths about God's existence and character. It's accessible to anyone willing to observe honestly and provides genuine knowledge about the Creator.
+General revelation is universal evidence that reveals fundamental truths about God's existence and character. Anyone willing to observe honestly can reach it, and it gives genuine knowledge about the Creator.
 
-My autistic appreciation for objective evidence finds both the CMB and general revelation intellectually satisfying. They're not subjective, not culturally constructed, not dependent on particular interpretive communities. They're real signals revealing real truths.
+My autistic appreciation for objective evidence finds both the CMB and general revelation intellectually satisfying. Neither is subjective, culturally constructed or dependent on a particular interpretive community. They are real signals that reveal real truths.
 
-The CMB doesn't tell you everything about cosmology. General revelation doesn't tell you everything about God. But both provide genuine starting points—evidence that rewards careful observation and honest inference.
+The CMB cannot tell you everything about cosmology, and general revelation cannot tell you everything about God. Both give genuine starting points, evidence that rewards careful observation and honest inference.
 
-One day, we won't need either CMB observations or general revelation. We'll see God directly, understand reality completely, know fully. But until then, the universe God created continues broadcasting evidence of its Creator—like the CMB, filling all space, accessible to all observers, revealing truth to those willing to detect the signal through the noise.
+One day we will need neither CMB observations nor general revelation. We will see God directly, understand reality completely and know fully. Until then, the universe God created keeps broadcasting evidence of its Creator. Like the CMB, it fills all space, it is open to all observers, and it reveals truth to those willing to detect the signal through the noise.
 
-The heavens declare God's glory. The CMB is part of that declaration—light from God's recent supernatural creation, testifying to creation's reality, pointing toward the Creator who spoke it all into existence approximately 6,000 years ago during creation week.
+The heavens declare God's glory. The CMB is part of that declaration: light from God's recent supernatural creation, testifying to the reality of creation and pointing toward the Creator who spoke it all into existence approximately 6,000 years ago during creation week.

@@ -42,7 +42,7 @@ These prophecies converge on one _Messiah_: _Yeshua_, who alone fulfills them al
 
 ## Yeshua in History: The First-Century Fulfillment
 
-In the first century, under Roman oppression, Israel longed for the _Messiah_. Into this world came _Yeshua of Nazareth_, a Jewish rabbi whose life, miracles, death, and resurrection are recorded in Jewish and Roman sources (Josephus, Tacitus, the Talmud) and the Gospels. He declared, “I have not come to abolish the Torah or the Prophets but to fulfill them” (**Matthew 5:17**). _Yeshua_ is the culmination of Israel’s hope.
+In the first century, under Roman oppression, Israel longed for the _Messiah_. Into this world came _Yeshua of Nazareth_, a Jewish rabbi whose life, miracles, death, and resurrection are recorded in Jewish and Roman sources (Josephus, Tacitus, the Talmud) and the Gospels. He declared that He came to fulfill the Torah and the Prophets and to abolish neither (**Matthew 5:17**). _Yeshua_ is the culmination of Israel’s hope.
 
 ## The Good News: A Jewish Testimony to Yeshua
 
@@ -77,7 +77,7 @@ John proclaims _Yeshua_’s divine identity:
 
 ## The Tree: The Atonement Foretold
 
-The tree is no defeat but the fulfillment of prophecy. Isaiah saw the _Messiah_’s suffering:
+The tree is a victory and the fulfillment of prophecy. Isaiah saw the _Messiah_’s suffering:
 
 > “He was pierced for our transgressions, He was crushed for our iniquities... by His wounds we are healed.” (**Isaiah 53:5**)
 
@@ -101,9 +101,9 @@ _Yeshua_ seals this covenant, pouring out His Ruach on **Shavuot** (Pentecost, *
 
 _Yeshua_’s earliest followers were Jewish: **Peter (Shimon)**, **James (Yaakov)**, **John (Yochanan)**, and **Paul (Shaul)**, a Parush. They saw _Yeshua_ as the fulfillment of the Tanakh:
 
-> “We have found the One Moses wrote about in the Law, and about whom the prophets also wrote—_Yeshua_ of Nazareth.” (**John 1:45**)
+> “We have found the One Moses wrote about in the Law, and about whom the prophets also wrote.” They named him _Yeshua_ of Nazareth. (**John 1:45**)
 
-Believing in _Yeshua_ was not leaving Judaism but embracing its promised hope.
+Believing in _Yeshua_ was embracing the promised hope of Judaism.
 
 ## The Call: Trust Yeshua, the Messiah
 

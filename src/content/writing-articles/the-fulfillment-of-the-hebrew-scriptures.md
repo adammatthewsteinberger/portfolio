@@ -1,5 +1,5 @@
 ---
-title: "Are There Ways That Yeshua Fulfills, Rather Than Replaces, The Hebrew Scriptures?"
+title: "Are There Ways That Yeshua Fulfills The Hebrew Scriptures?"
 description: "Proclaiming Our King Yeshua as the Messiah Foretold"
 publishedDate: "2025-06-23"
 tags: ["jewish-outreach", "encountering-messiah", "hebrew-scriptures"]
@@ -12,9 +12,9 @@ _"Rejoice greatly, Daughter Zion! Shout in triumph, Daughter Jerusalem! Look, yo
 
 From the Torah of Moses to the visions of the prophets, the Hebrew Scriptures proclaim the hope of the Messiah, the Anointed One who redeems Israel and restores the world to G-d. With unwavering confidence and tender love, I declare that Yeshua of Nazareth is this Messiah, fulfilling the promises of the Tanakh with divine precision. Let us explore together how Yeshua brings the Scriptures to their glorious fulfillment, inviting you to embrace the truth of G-d’s Word in Him.
 
-## Fulfillment, Not Replacement
+## Yeshua Fulfills the Scriptures
 
-Yeshua does not abolish the Law and the Prophets; He brings them to their perfect completion. He Himself declared, “Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfill them” (Matthew 5:17). In Hebrew thought, fulfillment is a seed blossoming into its full flower. The Torah, sacrifices, festivals, and prophetic promises form G-d’s covenant story with Israel, and Yeshua is its radiant culmination. Through Him, every word of Scripture shines with divine purpose, revealing G-d’s unchanging love for His people.
+Yeshua brings the Law and the Prophets to their perfect completion. He Himself declared, “Do not think that I have come to abolish the Law or the Prophets,” and said that He came to fulfill them (Matthew 5:17). In Hebrew thought, fulfillment is a seed blossoming into its full flower. The Torah, sacrifices, festivals, and prophetic promises form G-d’s covenant story with Israel, and Yeshua is its radiant culmination. Through Him, every word of Scripture shines with divine purpose, revealing G-d’s unchanging love for His people.
 
 ## Prophetic Promises Fulfilled in Yeshua
 
@@ -35,11 +35,11 @@ Our sacred calendar and sacrifices point directly to Yeshua:
 - **Firstfruits**: The first sheaf offered to G-d prefigures Yeshua’s resurrection on the day of Firstfruits, as “the firstfruits of those who have fallen asleep” (1 Corinthians 15:20).
 - **Yom Kippur (Day of Atonement)**: The high priest’s annual atonement foreshadowed Yeshua, our great High Priest, who entered the heavenly sanctuary with His own blood, securing eternal forgiveness (Hebrews 9:11-12).
 
-These holy observances are not abolished but fulfilled in Yeshua, revealing Him as the heart of G-d’s redemptive plan.
+These holy observances are fulfilled in Yeshua, revealing Him as the heart of G-d’s redemptive plan.
 
 ## The New Covenant Through Yeshua
 
-Jeremiah 31:31-34 promised a _brit chadashah_ (New Covenant), where G-d would write His Torah on hearts and forgive sins forever. Yeshua inaugurated this covenant through His atoning death, declaring, “This cup is the new covenant in My blood” (Luke 22:20). Through His sacrifice and the gift of the Ruach HaKodesh, Yeshua transforms hearts, enabling us to live out G-d’s Torah in love and obedience. This covenant does not replace Israel but restores her, opening salvation to all who trust in Him.
+Jeremiah 31:31-34 promised a _brit chadashah_ (New Covenant), where G-d would write His Torah on hearts and forgive sins forever. Yeshua inaugurated this covenant through His atoning death, declaring, “This cup is the new covenant in My blood” (Luke 22:20). Through His sacrifice and the gift of the Ruach HaKodesh, Yeshua transforms hearts, enabling us to live out G-d’s Torah in love and obedience. This covenant restores Israel, opening salvation to all who trust in Him.
 
 ## Addressing Rabbinic Jewish Objections
 

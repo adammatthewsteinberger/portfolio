@@ -27,7 +27,7 @@ Shabbat, a core commandment among the 613 mitzvot, involves refraining from work
 
 Dear friend, the New Covenant reveals Yeshua as the Messiah who fulfills the Torah’s Sabbath:
 
-- **Fulfilling the Law**: “I have not come to abolish the Law or the Prophets but to fulfill them” (Matthew 5:17). Yeshua’s life and sacrifice complete the Sabbath’s purpose.
+- **Fulfilling the Law**: Of the Law and the Prophets, Yeshua says He came “to fulfill them” (Matthew 5:17). Yeshua’s life and sacrifice complete the Sabbath’s purpose.
 - **True Sabbath Rest**: “There remains a Sabbath rest for the people of G-d” (Hebrews 4:9-10). Faith in Yeshua offers spiritual rest, fulfilling the Sabbath’s intent.
 - **Freedom in Faith**: “Let no one pass judgment on you… with regard to a festival or a new moon or a Sabbath” (Colossians 2:16-17). The Jerusalem Council (Acts 15:28-29) did not impose Sabbath observance on believers, suggesting freedom from strict Torah laws.
 - **L-RD of the Sabbath**: “The Son of Man is L-RD of the Sabbath” (Matthew 12:8). Yeshua’s healings on the Sabbath (John 5:8-10) show His authority to define its purpose: rest and restoration.
@@ -36,13 +36,13 @@ Many Messianic Jews observe Shabbat on Friday evening to Saturday, with services
 
 ## The Rabbinic Jewish Perspective: Shabbat as Covenant Core
 
-With love, we acknowledge the Rabbinic Jewish perspective, where Shabbat is a cornerstone of covenant life. Rabbinic Judaism (Orthodox, Conservative and Reform) views Shabbat as a divine commandment, central to Jewish identity, even more significant than Yom Kippur due to its inclusion in the Ten Commandments. Orthodox Jews strictly observe halachic prohibitions (e.g., no work, no electricity), while Reform Jews may keep it symbolically. Rabbinic Judaism rejects Messianic Judaism as non-Jewish due to its belief in Yeshua’s divinity, viewing their Shabbat observance as part of a Christian framework rather than authentic Jewish practice.
+With love, we acknowledge the Rabbinic Jewish perspective, where Shabbat is a cornerstone of covenant life. Rabbinic Judaism (Orthodox, Conservative and Reform) views Shabbat as a divine commandment, central to Jewish identity, even more significant than Yom Kippur due to its inclusion in the Ten Commandments. Orthodox Jews strictly observe halachic prohibitions (e.g., no work, no electricity), while Reform Jews may keep it symbolically. Rabbinic Judaism rejects Messianic Judaism as non-Jewish due to its belief in Yeshua’s divinity, viewing their Shabbat observance as part of a Christian framework and judging it to be an inauthentic form of Jewish practice.
 
 Messianic Jews who keep Shabbat often do so to maintain Jewish identity, holding services like those of the Southern Baptist Messianic Fellowship, but may not follow all halachic rules due to practical challenges or theological freedom. The Tanakh’s promise of a new covenant (Jeremiah 31:31-33) and a Suffering Servant (Isaiah 53) points to Yeshua, whose rest fulfills the Sabbath’s deeper call to holiness.
 
 ## What Happens When You Trust Yeshua?
 
-When you trust Yeshua as the Messiah, you enter His rest, with Shabbat as a choice, not an obligation:
+When you trust Yeshua as the Messiah, you enter His rest, with Shabbat left as a free choice:
 
 - **Forgiveness of Sins**: “The blood of Yeshua His Son cleanses us from all sin” (1 John 1:7). Yeshua’s sacrifice fulfills the Torah’s atonement, aligning with the Sabbath’s rest (Leviticus 23:3).
 - **Covenant Heir**: “If you belong to Messiah, you are Abraham’s seed, heirs according to the promise” (Galatians 3:29). Your faith connects you to G-d’s covenant.

@@ -5,63 +5,63 @@ publishedDate: "2025-10-29"
 tags: ["autism", "worship", "church", "neurodiversity", "sensory-processing"]
 ---
 
-The worship band is loud—really loud. Flashing lights pulse in sync with the drums. Everyone around me has their hands raised, eyes closed, bodies swaying. The worship leader encourages us to "let go" and "get lost in worship."
+The worship band is loud. Flashing lights pulse in time with the drums. Everyone around me has hands raised, eyes closed, bodies swaying. The worship leader encourages us to "let go" and "get lost in worship."
 
-I'm standing completely still, hands at my sides, every muscle tense, desperately trying not to have a meltdown.
+I stand still, hands at my sides, every muscle tense, trying to hold off a meltdown.
 
-This is what worship looks like in many contemporary evangelical churches. And for many autistic people, it's not worshipful—it's torture.
+This is what worship looks like in many contemporary evangelical churches. For many autistic people it brings torture, and little of worship.
 
 ## The Contemporary Worship Template
 
-Modern evangelical worship has converged on a particular template: concert-level sound systems, emotional musical styles, dim lighting with spotlights or strobes, extended singing sets, spontaneous elements, physically expressive congregational response.
+Modern evangelical worship has converged on a particular template: concert-level sound systems, emotional musical styles, dim lighting with spotlights or strobes, extended singing sets, spontaneous elements, and a physically expressive congregational response.
 
-This template works well for many neurotypical people. It creates emotional engagement, community feeling, sensory intensity that facilitates transcendent experience.
+This template works well for many neurotypical people. It creates emotional engagement, a feeling of community, and a sensory intensity that helps them reach a transcendent experience.
 
-But for many autistic people, this same template creates sensory overload, anxiety, pain, and exclusion.
+For many autistic people, the same template creates sensory overload, anxiety, pain and exclusion.
 
 ## Sensory Assault
 
-Start with the volume. Many worship services exceed 100 decibels—loud enough to cause hearing damage with prolonged exposure. For autistic people with auditory sensitivity, this isn't just uncomfortable; it's physically painful.
+Start with the volume. Many worship services exceed 100 decibels, loud enough to cause hearing damage with prolonged exposure. For autistic people with auditory sensitivity, that volume is physically painful, on top of being uncomfortable.
 
-I've left church services with my ears ringing, my nervous system in full fight-or-flight, unable to process conversation for hours afterward. This isn't because I'm weak or insufficiently spiritual. It's because my auditory processing doesn't include the automatic volume regulation that neurotypical brains employ.
+I have left church services with my ears ringing and my nervous system in full fight-or-flight, unable to process conversation for hours afterward. The cause lies in my wiring, and weakness or a shortage of spirituality has no part in it. My auditory processing lacks the automatic volume regulation that neurotypical brains employ.
 
-Add flashing lights, and you compound the problem. Strobe effects that create "atmosphere" for some people trigger migraines, seizures, or sensory overload for others. The same lights that make worship feel dynamic to neurotypical attendees make it literally unbearable for some neurodivergent ones.
+Add flashing lights and the problem compounds. Strobe effects that create "atmosphere" for some people trigger migraines, seizures or sensory overload for others. The same lights that make worship feel dynamic to neurotypical attendees make it unbearable for some neurodivergent ones.
 
 ## The Extroversion Assumption
 
-Contemporary worship also assumes extroverted expression. Raising hands, swaying, maybe dancing, spontaneous verbal responses—these are framed as normal worship expression. Stillness gets interpreted as disengagement.
+Contemporary worship also assumes extroverted expression. Raising hands, swaying, perhaps dancing, and spontaneous verbal responses are framed as normal worship expression. Stillness gets interpreted as disengagement.
 
-But introverted and autistic worship often looks different. I worship through focused attention, careful listening to lyrics, intellectual engagement with theological content. My body is still because my mind is active. I don't close my eyes because I process better with visual input.
+Introverted and autistic worship often looks different. I worship through focused attention, careful listening to lyrics, and intellectual engagement with theological content. My body is still because my mind is active. I keep my eyes open because I process better with visual input.
 
-None of this means I'm not worshiping. It means I worship differently.
+None of this means I am failing to worship. It means I worship differently.
 
-Yet in many churches, my worship style reads as non-participation. Worship leaders exhort the congregation to be more expressive, more demonstrative, more emotionally open. The implicit message: if you're not worshiping our way, you're not really worshiping.
+Yet in many churches my worship style reads as non-participation. Worship leaders exhort the congregation to be more expressive, more demonstrative, more emotionally open. The implicit message: if you worship in any way but ours, you are not really worshiping.
 
 ## Spontaneity and Predictability
 
-Many contemporary services prize spontaneity—unexpected transitions, extended worship sets that run over time, spontaneous prayers or testimonies. This creates a sense of being "led by the Spirit" rather than following a script.
+Many contemporary services prize spontaneity: unexpected transitions, extended worship sets that run over time, spontaneous prayers or testimonies. This creates a sense of being "led by the Spirit" in place of following a script.
 
-For autistic people who need predictability, this is anxiety-inducing. I need to know how long the service will last, what will happen when, what's expected of me. Surprises aren't delightful—they're destabilizing.
+For autistic people who need predictability, this brings anxiety. I need to know how long the service will last, what will happen when, and what is expected of me. Surprises destabilize me.
 
-This doesn't mean the Spirit can't lead spontaneously. But churches can accommodate both spontaneity and predictability by communicating clearly about what's happening and what's optional.
+None of this denies that the Spirit can lead spontaneously. Churches can make room for both spontaneity and predictability by communicating clearly about what is happening and what is optional.
 
 ## The Emotional Expectation
 
-Contemporary worship often emphasizes emotional experience—feeling God's presence, being moved, having a transcendent encounter. These are framed as normative worship outcomes.
+Contemporary worship often emphasizes emotional experience: feeling God's presence, being moved, having a transcendent encounter. These are framed as the normal outcomes of worship.
 
-But autistic emotional processing often differs from neurotypical patterns. I might experience worship primarily cognitively or aesthetically rather than emotionally. Or my emotional response might be delayed—I process the experience intellectually during the service, and emotions come hours or days later.
+Autistic emotional processing often differs from neurotypical patterns. I might experience worship primarily as thought or as beauty, with little feeling in the moment. Or my emotional response might be delayed. I process the experience intellectually during the service, and the emotions come hours or days later.
 
-Neither pattern is less valid worship. But both get marginalized in cultures that equate genuine worship with immediate emotional response.
+Both patterns are valid worship. Both get marginalized in cultures that equate genuine worship with immediate emotional response.
 
 ## Historical and Cross-Cultural Perspective
 
-Here's the thing: contemporary evangelical worship style isn't universal Christianity—it's a particular cultural expression from a specific time and place.
+Contemporary evangelical worship style is a particular cultural expression from a specific time and place, and it is only one form of Christianity.
 
-Visit an Orthodox liturgy, a traditional Anglican evensong, a Quaker silent meeting, or a Taizé service, and you'll encounter radically different worship aesthetics. Quieter, more structured, more contemplative, less emotionally demonstrative.
+Visit an Orthodox liturgy, a traditional Anglican evensong, a Quaker silent meeting, or a Taizé service, and you will find very different worship aesthetics. They are quieter, more structured, more contemplative and less emotionally demonstrative.
 
-These traditions sustained Christian worship for centuries. They worked for people whose neurology didn't fit the contemporary template. They still work today.
+These traditions sustained Christian worship for centuries. They worked for people whose neurology did not fit the contemporary template. They still work today.
 
-The contemporary worship style has strengths, but treating it as the only valid approach impoverishes the church and excludes believers whose neurology requires different sensory and emotional environments.
+The contemporary worship style has strengths. Treating it as the only valid approach impoverishes the church and excludes believers whose neurology requires different sensory and emotional environments.
 
 ## Accommodation as Hospitality
 
@@ -73,25 +73,25 @@ Some churches are beginning to accommodate neurodivergent worshipers:
 - Avoiding strobe or flashing lights
 - Explicitly affirming diverse worship expressions
 - Offering fidget tools or noise-canceling headphones
-- Making participation optional rather than mandatory
+- Making participation optional
 
-These aren't special favors—they're basic hospitality. If we believe God calls all people to worship, we should create environments where all people can actually do so.
+These are basic hospitality, and they ask for no special favors. If we believe God calls all people to worship, we should create environments where all people can do so.
 
 ## The Theology of Accommodation
 
-Paul writes about becoming "all things to all people" (1 Corinthians 9:22). This includes accommodating different sensory needs, emotional styles, and neurological patterns.
+Paul writes about becoming "all things to all people" (1 Corinthians 9:22). This includes accommodating different sensory needs, emotional styles and neurological patterns.
 
-The body of Christ includes diverse members with diverse needs. A church that only accommodates one neurotype is like a body that only values one organ. We need the whole body, which means making space for neurological diversity.
+The body of Christ includes diverse members with diverse needs. A church that accommodates one neurotype resembles a body that values one organ. We need the whole body, which means making space for neurological diversity.
 
-This isn't compromising the gospel—it's embodying it. The incarnation is God's ultimate accommodation to human limitation. Churches that refuse to accommodate neurodivergent needs miss the incarnational pattern.
+This embodies the gospel and leaves it whole. The incarnation is God's ultimate accommodation to human limitation. Churches that refuse to accommodate neurodivergent needs miss the incarnational pattern.
 
 ## Autistic Worship Gifts
 
-Here's what often gets missed: autistic people bring unique gifts to worship.
+Autistic people bring gifts of their own to worship, and these often go unseen.
 
-Our attention to detail means we notice theological precision in lyrics that others miss. Our pattern recognition helps us see connections between Scripture, theology, and liturgy. Our intense focus enables sustained contemplative attention. Our honesty makes us uncomfortable with emotional manipulation masquerading as worship.
+Our attention to detail means we notice theological precision in lyrics that others miss. Our pattern recognition helps us see connections between Scripture, theology and liturgy. Our intense focus enables sustained contemplative attention. Our honesty makes us uncomfortable with emotional manipulation dressed up as worship.
 
-When churches accommodate autistic worshipers, they don't just include people who would otherwise be excluded—they access gifts that enrich everyone's worship.
+When churches accommodate autistic worshipers, they include people who would otherwise be excluded and they receive gifts that enrich everyone's worship.
 
 ## Practical Suggestions
 
@@ -107,26 +107,26 @@ For church leaders:
 
 For autistic worshipers:
 
-1. **Find communities that fit**: Not all churches follow the same template
+1. **Find communities that fit**: Churches follow different templates
 2. **Communicate needs**: Let leaders know what would help
-3. **Permit yourself to adapt**: Wear earplugs, step out when needed, stimm if helpful
+3. **Permit yourself to adapt**: Wear earplugs, step out when needed, stim if helpful
 4. **Remember worship is valid**: Your way of worshiping counts, even if it looks different
 5. **Seek historical resources**: Explore liturgical and contemplative traditions
 
 ## Conclusion
 
-God created neurological diversity. Autistic brains aren't defective neurotypical brains—they're different designs with different strengths and needs.
+God created neurological diversity. Autistic brains are different designs with different strengths and needs, and they are no defective copies of neurotypical brains.
 
-Worship culture that accommodates only one neurotype doesn't reflect the diversity of the body of Christ. It creates church as a monoculture when it should be an ecosystem.
+Worship culture that accommodates only one neurotype fails to reflect the diversity of the body of Christ. It makes the church a monoculture when it should be an ecosystem.
 
-The contemporary worship template works for many people. But it's not the only valid approach, and treating it as such excludes believers God calls to worship.
+The contemporary worship template works for many people. Other approaches are valid too, and treating one template as the whole excludes believers God calls to worship.
 
-We need quieter services, more structured liturgies, contemplative spaces, sensory-friendly environments. We need to stop equating one worship style with genuine spirituality.
+We need quieter services, more structured liturgies, contemplative spaces and sensory-friendly environments. We need to stop equating one worship style with genuine spirituality.
 
 The body of Christ is diverse. Our worship should be too.
 
-When I find a worship environment that fits my neurology—maybe a quiet liturgical service, or a contemplative prayer meeting, or even just a church that keeps the volume reasonable—I can actually worship. My attention focuses on God rather than managing sensory overload. My mind engages theologically rather than defending against anxiety. My spirit connects with God's presence rather than desperately trying to survive the environment.
+When I find a worship environment that fits my neurology (a quiet liturgical service, a contemplative prayer meeting, or even a church that keeps the volume reasonable), I can worship. My attention focuses on God and leaves sensory overload behind. My mind engages theologically and has no need to defend against anxiety. My spirit connects with God's presence and stops struggling to survive the environment.
 
-That's what worship should be. And every believer, regardless of neurology, deserves environments where worship is actually possible.
+That is what worship should be. Every believer, whatever their neurology, deserves an environment where worship is possible.
 
-One size doesn't fit all. And that's not a problem to solve—it's diversity to celebrate.
+One size does not fit all. That diversity is something to celebrate.

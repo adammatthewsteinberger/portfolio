@@ -1,6 +1,6 @@
 ---
-title: "The Gospel Didn't Start in Matthew. It Started in Genesis."
-description: "The Gospel message begins in Genesis, not Matthew. Discover the Good News hidden in the Torah."
+title: "The Gospel Started in Genesis"
+description: "The Gospel message begins in Genesis. Discover the Good News hidden in the Torah."
 publishedDate: "2025-05-17"
 tags: ["jewish-outreach", "teaching", "good-news", "tanakh", "yeshua", "torah", "sacrifice"]
 ---
@@ -9,7 +9,7 @@ tags: ["jewish-outreach", "teaching", "good-news", "tanakh", "yeshua", "torah", 
 
 **The first sacrifice. The first covering. The first hint of the Gospel.**
 
-The Good News didn't show up in the New Testament.
+The Good News came long before the New Testament.
 
 It was planted in Genesis. Watered through the Torah. And bloomed in Yeshua.
 
@@ -45,12 +45,12 @@ He would offer His own Son.
 
 **That's the Gospel. Word for word. In the Hebrew Bible.**
 
-## The Good News Isn't Foreign
+## The Good News Is at Home in the Tanakh
 
-It's not a Greek idea. It's not a Gentile invention.
+No Greek idea or Gentile invention stands behind it.
 
 It's **Jewish.** Rooted in the Torah. Prophesied in the Tanakh. Fulfilled in Yeshua.
 
-The Gospel didn't start in Matthew.
+The Gospel came long before Matthew.
 
 **It started in Genesis, and it's been unfolding ever since.**

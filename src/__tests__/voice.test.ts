@@ -43,7 +43,11 @@ const collections: Record<string, { files: string[]; enabled: boolean }> = {
   blog: { files: walk(path.join(root, 'src/content/blog'), /\.md$/).map(rel), enabled: true },
   articles: { files: walk(path.join(root, 'src/content/articles'), /\.md$/).map(rel), enabled: true },
   projects: { files: walk(path.join(root, 'src/content/projects'), /\.md$/).map(rel), enabled: true },
-  essays: { files: walk(path.join(root, 'src/content/essays'), /\.md$/).map(rel), enabled: false },
+  essays: { files: walk(path.join(root, 'src/content/essays'), /\.md$/).map(rel), enabled: true },
+  // The ministry articles (Humbleberger) and their Hebrew twins. The English files are rewritten to the
+  // register; the Hebrew twins only need to avoid the dash, since the contrast patterns are English.
+  writingArticles: { files: walk(path.join(root, 'src/content/writing-articles'), /\.md$/).map(rel).filter((f) => !f.includes('/he/')), enabled: true },
+  writingArticlesHe: { files: walk(path.join(root, 'src/content/writing-articles/he'), /\.md$/).map(rel), enabled: true },
 };
 
 const DASH = /[—–]/;
@@ -137,6 +141,8 @@ describe('house voice on the Markdown collections', () => {
     expect(collections.articles.files.length).toBe(33);
     expect(collections.projects.files.length).toBeGreaterThan(15);
     expect(collections.essays.files.length).toBeGreaterThan(90);
+    expect(collections.writingArticles.files.length).toBe(64);
+    expect(collections.writingArticlesHe.files.length).toBe(64);
   });
 
   for (const [name, { files, enabled }] of Object.entries(collections)) {
