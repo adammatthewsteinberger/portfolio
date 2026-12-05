@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import { VIBEY_DISTRIBUTION, openSourcePackages, type OpenSourcePackage } from '@/data/open-source';
+import { BOOK_PIPELINE, VIBEY_DISTRIBUTION, openSourcePackages, type OpenSourcePackage } from '@/data/open-source';
 import { DistributionNote, PackageLinks } from '@/components/PackageLinks';
 import { OG_IMAGE } from '@/lib/seo';
 
@@ -103,6 +103,31 @@ export default function OpenSourcePage() {
           </div>
         </section>
       ))}
+
+      <section className="container mx-auto px-4 py-8">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-2xl font-bold text-[var(--color-text-primary)] mb-2">Also open source</h2>
+          <p className="text-[var(--color-text-muted)] mb-6">
+            A second MIT-licensed project with its own repository, built on the same conductor.
+          </p>
+          <div className="bg-[var(--color-dark-card)] border border-[var(--color-dark-border)] rounded-xl p-6">
+            <h3 className="text-xl font-bold text-[var(--color-text-primary)] mb-1">{BOOK_PIPELINE.name}</h3>
+            <p className="text-[var(--color-accent-blue)] font-medium text-sm mb-3">{BOOK_PIPELINE.tagline}</p>
+            <p className="text-[var(--color-text-muted)] mb-4">{BOOK_PIPELINE.description}</p>
+            <div className="flex flex-wrap gap-3 text-sm font-medium">
+              <a href={BOOK_PIPELINE.repo} target="_blank" rel="noopener noreferrer" className="text-[var(--color-accent-blue)] hover:underline">
+                Source
+              </a>
+              <a href={BOOK_PIPELINE.pypi} target="_blank" rel="noopener noreferrer" className="text-[var(--color-accent-blue)] hover:underline">
+                PyPI
+              </a>
+              <Link href={BOOK_PIPELINE.caseStudy} className="text-[var(--color-accent-blue)] hover:underline">
+                Case study
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section className="container mx-auto px-4 py-12 text-center">
         <p className="text-[var(--color-text-muted)] max-w-2xl mx-auto">

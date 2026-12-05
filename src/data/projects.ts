@@ -29,6 +29,20 @@ export const projects: Project[] = [
     status: 'ongoing',
     featured: true,
   },
+  {
+    slug: 'engineering-influence',
+    title: 'engineering-influence — Books Written and Packaged for KDP',
+    description: 'Open-source pipeline (MIT, PyPI) that writes a complete non-fiction book or novel in ordered stages on a free local model and builds the PDF, EPUB, covers, listing and quality report KDP asks for — resumable after a crash, with a spending cap, a Scripture check and a fact check, and a person who reads the book before it is published',
+    category: 'AI Solutions',
+    categoryDescription: 'Enterprise AI implementations and automation systems',
+    order: 20,
+    heroTitle: 'engineering-influence',
+    heroSubtitle: 'One Command, a Book You Can Read, and a Report on What Passed',
+    technologies: ['Python 3.12', 'Ollama', 'GPT-OSS 20B', 'LuaLaTeX', 'tex4ebook', 'epubcheck', 'SearXNG', 'RabbitMQ', 'PostgreSQL', 'FastAPI', 'MCP', 'Helm'],
+    duration: 'November 2026 – present, creator and maintainer (MIT)',
+    status: 'ongoing',
+    featured: true,
+  },
   // Vizius platforms (2026)
   {
     slug: 'ai-governance-gateway',

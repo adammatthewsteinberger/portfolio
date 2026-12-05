@@ -12,7 +12,7 @@ import {
 } from '@/data/books';
 
 const DESCRIPTION =
-  'Books by Adam Steinberger on Amazon: the Living Waters Space Trilogy, The Case for Catholicism, Engineering Influence, and more, each linked by format.';
+  'Books by Adam Steinberger on Amazon: the Living Waters Space Trilogy, The Case for Catholicism, Engineering Influence, The Water Run, and more, each linked by format.';
 
 export const metadata: Metadata = {
   title: 'Books',
@@ -111,6 +111,14 @@ export default function BooksPage() {
               ))}
             </div>
           </div>
+
+          <p className="text-[var(--color-text-muted)] text-sm text-center">
+            The interior, EPUB and cover files for these titles are built with{' '}
+            <Link href="/work/engineering-influence" className="text-[var(--color-accent-blue)] hover:underline">
+              engineering-influence
+            </Link>
+            , an open-source pipeline I wrote for the job.
+          </p>
 
           <p className="text-[var(--color-text-muted)] text-sm text-center">
             Looking for the free series on AI chatbots for business? It is on the web:{' '}

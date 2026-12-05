@@ -125,6 +125,24 @@ export const books: Book[] = [
       { format: 'Hardcover', asin: 'B0HPWMD479' },
     ],
   },
+  {
+    title: 'Made for the Outdoors',
+    subtitle: 'Why God Designed Us to Move',
+    editions: [
+      { format: 'Kindle', asin: 'B0HBKFW1NK' },
+      { format: 'Paperback', asin: 'B0HT85L9CX' },
+      { format: 'Hardcover', asin: 'B0HT7YB8KY' },
+    ],
+  },
+  {
+    title: 'The Water Run',
+    subtitle: 'A Mars Frontier Adventure',
+    editions: [
+      { format: 'Kindle', asin: 'B0HF71VHSB' },
+      { format: 'Paperback', asin: 'B0HTB251JV' },
+      { format: 'Hardcover', asin: 'B0HTB3QCQD' },
+    ],
+  },
 ];
 
 /** Books in the Living Waters trilogy, in reading order. */
