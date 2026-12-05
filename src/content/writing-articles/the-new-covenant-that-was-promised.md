@@ -5,7 +5,7 @@ publishedDate: "2025-06-23"
 tags: ["jewish-outreach", "encountering-messiah", "hebrew-scriptures"]
 ---
 
-_"\"Look, the days are coming\"—this is the L-RD’s declaration—\"when I will make a new covenant with the house of Israel and with the house of Judah. This one will not be like the covenant I made with their ancestors on the day I took them by the hand to lead them out of the land of Egypt—my covenant that they broke even though I am their master\"—the L-RD’s declaration. \"Instead, this is the covenant I will make with the house of Israel after those days\"—the L-RD’s declaration. \"I will put my teaching within them and write it on their hearts. I will be their G-d, and they will be my people. No longer will one teach his neighbor or his brother, saying, 'Know the L-RD,' for they will all know me, from the least to the greatest of them\"—this is the L-RD’s declaration. \"For I will forgive their iniquity and never again remember their sin."_
+_"Look, the days are coming… when I will make a new covenant with the house of Israel and with the house of Judah. This one will not be like the covenant I made with their ancestors on the day I took them by the hand to lead them out of the land of Egypt… my covenant that they broke even though I am their master… Instead, this is the covenant I will make with the house of Israel after those days… I will put my teaching within them and write it on their hearts. I will be their G-d, and they will be my people. No longer will one teach his neighbor or his brother, saying, 'Know the L-RD,' for they will all know me, from the least to the greatest of them… For I will forgive their iniquity and never again remember their sin."_
 **(Jeremiah 31:31-34)**
 
 ## Shalom, beloved brothers and sisters,
@@ -14,15 +14,15 @@ The prophet Jeremiah’s words pulse with the heartbeat of G-d’s love for His 
 
 ## The Promise of a New Covenant
 
-“Look, the days are coming when I will make a new covenant with the house of Israel and with the house of Judah.” (Jeremiah 31:31). In Hebrew, this is a _brit chadashah_, a “new covenant,” a term unique in the Tanakh. G-d speaks directly to His chosen people, Israel and Judah, not to replace them but to restore and redeem them. This covenant is G-d’s pledge to heal the brokenness of His people, and it is fulfilled through Yeshua, the Messiah.
+“Look, the days are coming when I will make a new covenant with the house of Israel and with the house of Judah.” (Jeremiah 31:31). In Hebrew, this is a _brit chadashah_, a “new covenant,” a term unique in the Tanakh. G-d speaks directly to His chosen people, Israel and Judah, to restore and redeem them. This covenant is G-d’s pledge to heal the brokenness of His people, and it is fulfilled through Yeshua, the Messiah.
 
 ## A Covenant Unlike Sinai’s
 
-“This one will not be like the covenant I made with their ancestors on the day I took them by the hand to lead them out of the land of Egypt, my covenant that they broke even though I am their master” (Jeremiah 31:32). The Sinai covenant was glorious, delivering the Torah, G-d’s holy instruction. Yet, our people repeatedly broke it through idolatry and rebellion. G-d, ever faithful like a loving husband, now promises a new covenant, not to abolish the Torah but to enable its perfect fulfillment through transformed lives. Yeshua’s atoning sacrifice makes this possible, as He alone provides the forgiveness and power to live righteously.
+“This one will not be like the covenant I made with their ancestors on the day I took them by the hand to lead them out of the land of Egypt, my covenant that they broke even though I am their master” (Jeremiah 31:32). The Sinai covenant was glorious, delivering the Torah, G-d’s holy instruction. Yet, our people repeatedly broke it through idolatry and rebellion. G-d, ever faithful like a loving husband, now promises a new covenant that upholds the Torah and enables its perfect fulfillment through transformed lives. Yeshua’s atoning sacrifice makes this possible, as He alone provides the forgiveness and power to live righteously.
 
 ## The Torah Written on Hearts
 
-“Instead, this is the covenant I will make with the house of Israel after those days. I will put my teaching within them and write it on their hearts. I will be their G-d, and they will be my people.” (Jeremiah 31:33). What a radiant vision! G-d promises to inscribe His Torah not on stone but on human hearts, creating an inner desire to love and obey Him. Through Yeshua, the Ruach HaKodesh fulfills this promise, transforming believers from within so that obedience flows naturally from love. This is the heart of the New Covenant, realized in Yeshua’s redemptive work.
+“Instead, this is the covenant I will make with the house of Israel after those days. I will put my teaching within them and write it on their hearts. I will be their G-d, and they will be my people.” (Jeremiah 31:33). What a radiant vision! G-d promises to inscribe His Torah on human hearts, after the tablets of stone, creating an inner desire to love and obey Him. Through Yeshua, the Ruach HaKodesh fulfills this promise, transforming believers from within so that obedience flows naturally from love. This is the heart of the New Covenant, realized in Yeshua’s redemptive work.
 
 ## Forgiveness and Intimate Knowledge of G-d
 
@@ -34,7 +34,7 @@ Some Jewish sages, like Rashi, view the New Covenant as a future Messianic Age w
 
 ## Yeshua: The Fulfillment of the New Covenant
 
-Beloved, Jeremiah 31 points unmistakably to Yeshua, the Messiah. At the Last Supper, He declared, “This cup is the new covenant in My blood” (Luke 22:20), echoing Jeremiah’s prophecy. Through His atoning sacrifice, Yeshua provides the forgiveness promised in verse 34, and through the Ruach HaKodesh, He writes G-d’s law on our hearts, fulfilling verse 33. The New Covenant does not replace Israel but restores her, opening the door of salvation to both Jew and Gentile. Yeshua is the only way to the forgiveness and intimacy with G-d that Jeremiah foretold.
+Beloved, Jeremiah 31 points unmistakably to Yeshua, the Messiah. At the Last Supper, He declared, “This cup is the new covenant in My blood” (Luke 22:20), echoing Jeremiah’s prophecy. Through His atoning sacrifice, Yeshua provides the forgiveness promised in verse 34, and through the Ruach HaKodesh, He writes G-d’s law on our hearts, fulfilling verse 33. The New Covenant restores Israel, opening the door of salvation to both Jew and Gentile. Yeshua is the only way to the forgiveness and intimacy with G-d that Jeremiah foretold.
 
 ## A Loving and Urgent Call to Faith
 

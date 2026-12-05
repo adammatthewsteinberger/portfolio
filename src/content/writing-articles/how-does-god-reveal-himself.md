@@ -10,7 +10,7 @@ tags: ["jewish-outreach", "ministry-teaching"]
 People throughout history have asked:
 **Is there a G-d? And if so, how do we know who He is?**
 
-The Bible’s answer is this: **Yes, G-d exists, and He has made Himself known**. He is not distant or hidden. In fact, the story of the Bible is the story of a G-d who **reveals** Himself, not just to a few, but to the whole world. And the fullest revelation of G-d is found in **Yeshua, the Jewish Messiah**.
+The Bible’s answer is this: **Yes, G-d exists, and He has made Himself known**. He is not distant or hidden. In fact, the story of the Bible is the story of a G-d who **reveals** Himself to the whole world. And the fullest revelation of G-d is found in **Yeshua, the Jewish Messiah**.
 
 ## Two Ways G-d Reveals Himself
 
@@ -35,7 +35,7 @@ From the very beginning, G-d reveals His power by **speaking the universe into e
 ### Psalm 19
 
 > “The heavens declare the glory of G-d; the skies proclaim the work of His hands.”
-> Creation isn’t silent: it **shouts** about G-d’s greatness, beauty, and order.
+> Creation **shouts** about G-d’s greatness, beauty, and order.
 
 ### Romans 1-2
 
@@ -56,11 +56,11 @@ Yeshua is called the **Word**, meaning He is **G-d’s message in human form**. 
 
 ### Mark 12:35-37
 
-In a powerful moment, Yeshua quotes from the Psalms to reveal that the promised Messiah is not just David’s son, He is **David’s L-RD**. Yeshua reveals **who G-d really is** through Scripture, and in **His own identity**.
+In a powerful moment, Yeshua quotes from the Psalms to reveal that the promised Messiah is David’s son and also **David’s L-RD**. Yeshua reveals **who G-d really is** through Scripture, and in **His own identity**.
 
 ## Can We Trust the Bible?
 
-Yes. Christians believe the Bible is not just another religious book: it is **G-d’s written revelation**.
+Yes. Christians believe the Bible is **G-d’s written revelation**.
 
 As it says in **2 Timothy 3:16-17**:
 
@@ -76,7 +76,7 @@ This means:
 - It is **infallible** (it doesn’t fail to tell the truth)
 - It is **inerrant** (it contains no error in what it teaches)
 
-Through the Scriptures, we not only learn **about** G-d, we come to **know** Him personally.
+Through the Scriptures, we learn **about** G-d and come to **know** Him personally.
 
 ## Why Revelation Matters
 

@@ -5,7 +5,7 @@ publishedDate: "2025-06-23"
 tags: ["jewish-outreach", "encountering-messiah", "hebrew-scriptures"]
 ---
 
-_"Seventy weeks are decreed about your people and your holy city—to bring the rebellion to an end, to put a stop to sin, to atone for iniquity, to bring in everlasting righteousness, to seal up vision and prophecy, and to anoint the most holy place. Know and understand this: From the issuing of the decree to restore and rebuild Jerusalem until an Anointed One, the ruler, will be seven weeks and sixty-two weeks. It will be rebuilt with a plaza and a moat, but in difficult times. After those sixty-two weeks the Anointed One will be cut off and will have nothing. The people of the coming ruler will destroy the city and the sanctuary. The end will come with a flood, and until the end there will be war; desolations are decreed. He will make a firm covenant with many for one week, but in the middle of the week he will put a stop to sacrifice and offering. And the abomination of desolation will be on a wing of the temple until the decreed destruction is poured out on the desolator."_
+_"Seventy weeks are decreed about your people and your holy city … to bring the rebellion to an end, to put a stop to sin, to atone for iniquity, to bring in everlasting righteousness, to seal up vision and prophecy, and to anoint the most holy place. Know and understand this: From the issuing of the decree to restore and rebuild Jerusalem until an Anointed One, the ruler, will be seven weeks and sixty-two weeks. It will be rebuilt with a plaza and a moat, but in difficult times. After those sixty-two weeks the Anointed One will be cut off and will have nothing. The people of the coming ruler will destroy the city and the sanctuary. The end will come with a flood, and until the end there will be war; desolations are decreed. He will make a firm covenant with many for one week, but in the middle of the week he will put a stop to sacrifice and offering. And the abomination of desolation will be on a wing of the temple until the decreed destruction is poured out on the desolator."_
 **(Daniel 9:24-27)**
 
 ## Shalom, beloved brothers and sisters,
@@ -14,7 +14,7 @@ The heart of our Jewish people has always yearned for the Messiah, the Anointed 
 
 ## Daniel’s Prayer and G-d’s Faithful Answer
 
-In Daniel 9, we find Daniel, exiled in Babylon, pouring out his heart in prayer for Israel’s forgiveness and restoration. Moved by Jeremiah’s prophecy of seventy years of exile, he seeks G-d’s mercy. The L-RD responds with breathtaking clarity through the angel Gabriel, revealing not just the end of captivity but a divine timetable for the Messiah’s arrival, a plan spanning seventy "weeks." Dear friend, this is no vague promise; it is G-d’s precise roadmap to redemption through Yeshua.
+In Daniel 9, we find Daniel, exiled in Babylon, pouring out his heart in prayer for Israel’s forgiveness and restoration. Moved by Jeremiah’s prophecy of seventy years of exile, he seeks G-d’s mercy. The L-RD responds with breathtaking clarity through the angel Gabriel, revealing the end of captivity and a divine timetable for the Messiah’s arrival, a plan spanning seventy "weeks." Dear friend, this promise is precise: it is G-d’s roadmap to redemption through Yeshua.
 
 ## The Seventy Weeks: G-d’s Timetable for Redemption
 
@@ -22,11 +22,11 @@ Gabriel declares, “Seventy weeks are decreed about your people and your holy c
 
 ## The Messiah’s Arrival: A Precise Prophecy
 
-Gabriel continues: “From the issuing of the decree to restore and rebuild Jerusalem until an Anointed One, the ruler, will be seven weeks and sixty-two weeks” (Daniel 9:25). That’s 69 weeks, or 483 years, from the decree to the Messiah’s arrival. The decree of Artaxerxes to Nehemiah in 445 BCE, authorizing the rebuilding of Jerusalem’s walls, sets the clock ticking. Counting forward 483 years lands us in 30-33 CE: the very years when Yeshua ministered, was crucified, and rose from the dead. Alternatively, Artaxerxes’ earlier decree to Ezra in 457 BCE points to 27 CE, when Yeshua began His public ministry. Both timelines converge on the early first century, before the Second Temple’s destruction in 70 CE. This is no coincidence: it is G-d’s truth, fulfilled in Yeshua.
+Gabriel continues: “From the issuing of the decree to restore and rebuild Jerusalem until an Anointed One, the ruler, will be seven weeks and sixty-two weeks” (Daniel 9:25). That’s 69 weeks, or 483 years, from the decree to the Messiah’s arrival. The decree of Artaxerxes to Nehemiah in 445 BCE, authorizing the rebuilding of Jerusalem’s walls, sets the clock ticking. Counting forward 483 years lands us in 30-33 CE: the very years when Yeshua ministered, was crucified, and rose from the dead. Alternatively, Artaxerxes’ earlier decree to Ezra in 457 BCE points to 27 CE, when Yeshua began His public ministry. Both timelines converge on the early first century, before the Second Temple’s destruction in 70 CE. This is G-d’s truth, fulfilled in Yeshua.
 
 ## The Messiah Cut Off: Yeshua’s Atoning Sacrifice
 
-Daniel 9:26 proclaims, “After those sixty-two weeks the Anointed One will be cut off and will have nothing.” The Hebrew word for “cut off” (_yikkaret_) signifies a violent, sacrificial death. This is Yeshua, crucified not for His own sin but as the perfect atonement for ours, fulfilling Isaiah 53’s suffering servant. Following this, Daniel foretells the destruction of Jerusalem and the Temple: “The people of the coming ruler will destroy the city and the sanctuary.” This was fulfilled in 70 CE when the Romans razed Jerusalem, just as G-d’s Word declared. The precision of this prophecy points unerringly to Yeshua as the Messiah.
+Daniel 9:26 proclaims, “After those sixty-two weeks the Anointed One will be cut off and will have nothing.” The Hebrew word for “cut off” (_yikkaret_) signifies a violent, sacrificial death. This is Yeshua, crucified as the perfect atonement for our sins, bearing none of His own, fulfilling Isaiah 53’s suffering servant. Following this, Daniel foretells the destruction of Jerusalem and the Temple: “The people of the coming ruler will destroy the city and the sanctuary.” This was fulfilled in 70 CE when the Romans razed Jerusalem, just as G-d’s Word declared. The precision of this prophecy points unerringly to Yeshua as the Messiah.
 
 ## The Final Week: Yeshua’s New Covenant
 
@@ -34,7 +34,7 @@ Daniel 9:27 describes a final “week” (seven years), during which a covenant 
 
 ## Addressing Other Interpretations
 
-Some Jewish sages, like Rashi, have suggested the “anointed one” refers to Cyrus or other figures like Agrippa. With respect, these interpretations fall short. Daniel 9’s scope is not merely political but redemptive, pointing to the Messiah who atones for sin and brings everlasting righteousness. Only Yeshua fulfills this divine mission, aligning perfectly with the prophecy’s timeline and purpose. G-d’s Word is clear, and we proclaim it with love: Yeshua is the Messiah foretold.
+Some Jewish sages, like Rashi, have suggested the “anointed one” refers to Cyrus or other figures like Agrippa. With respect, these interpretations fall short. Daniel 9’s scope is redemptive and reaches past the political, pointing to the Messiah who atones for sin and brings everlasting righteousness. Only Yeshua fulfills this divine mission, aligning perfectly with the prophecy’s timeline and purpose. G-d’s Word is clear, and we proclaim it with love: Yeshua is the Messiah foretold.
 
 ## Yeshua: The Messiah Who Has Come
 

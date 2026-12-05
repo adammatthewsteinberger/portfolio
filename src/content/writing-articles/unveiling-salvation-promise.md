@@ -1,6 +1,6 @@
 ---
 title: "You Can't Earn It. You Can Only Receive It."
-description: "Salvation isn't earned through good works. It's a gift offered freely through Yeshua."
+description: "Salvation is a gift offered freely through Yeshua."
 publishedDate: "2025-07-16"
 tags: ["jewish-outreach", "teaching", "yeshua", "salvation", "messiah", "redemption", "prophecy"]
 ---
@@ -21,9 +21,9 @@ Hinduism: Fulfill your karma.
 
 ## Good Works Don't Save You
 
-"For by grace you have been saved through faith—and this is not from yourselves, it is the gift of G-d—not by works, so that no one can boast." (Ephesians 2:8-9)
+"For by grace you have been saved through faith" (Ephesians 2:8-9). The passage goes on to say that this salvation is the gift of G-d, that it comes from no work of ours, and that no one can boast of it.
 
-Salvation isn't a reward. It's a **gift.**
+Salvation is a **gift.**
 
 You don't earn gifts. You receive them.
 
@@ -35,9 +35,7 @@ Even your best efforts fall short.
 
 **That's why you need a Savior.**
 
-Not a coach. Not a teacher. Not a role model.
-
-Someone who can do for you what you can't do for yourself.
+You need someone who can do for you what you can't do for yourself. You need a Savior, and a coach, a teacher or a role model will not do.
 
 ## Yeshua Did What You Couldn't
 

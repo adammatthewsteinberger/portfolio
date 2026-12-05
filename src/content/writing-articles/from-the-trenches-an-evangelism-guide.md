@@ -7,7 +7,7 @@ tags: ["jewish-outreach", "ministry-teaching"]
 
 ## Introduction
 
-Outreach isn't reserved for the uniquely gifted; it's the call of every believer. Whether you're reaching out to your neighbor, your coworker, or people on the street, the mission remains the same: to proclaim the transformative love of Messiah Yeshua with humility, grace, and boldness, trusting the Ruach HaKodesh to work in hearts (Romans 1:16).
+Outreach is the call of every believer, gifted or not. Whether you're reaching out to your neighbor, your coworker, or people on the street, the mission remains the same: to proclaim the transformative love of Messiah Yeshua with humility, grace, and boldness, trusting the Ruach HaKodesh to work in hearts (Romans 1:16).
 
 This guide provides a practical, Ruach-filled roadmap for sharing the Good News through prayer and street outreach both at home and in public venues.
 
@@ -133,6 +133,6 @@ Always keep the focus on Yeshua's love and the hope of transformation through th
 
 ## Conclusion
 
-Outreach is not about winning arguments but about winning souls. It’s about faithfully planting seeds and trusting G-d to bring the increase (1 Corinthians 3:6-7). Whether on the streets, at home, or with friends and family, G-d calls you to be His ambassador of reconciliation (2 Corinthians 5:20). Go with grace, courage, and love, knowing that the Ruach HaKodesh goes before you.
+Outreach is about winning souls. It’s about faithfully planting seeds and trusting G-d to bring the increase (1 Corinthians 3:6-7). Whether on the streets, at home, or with friends and family, G-d calls you to be His ambassador of reconciliation (2 Corinthians 5:20). Go with grace, courage, and love, knowing that the Ruach HaKodesh goes before you.
 
 **"The Good News is the power of G-d for salvation to everyone who believes."** (Romans 1:16)

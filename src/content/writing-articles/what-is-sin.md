@@ -30,7 +30,7 @@ Dear friend, Yeshua is G-d’s answer to sin’s curse. The New Covenant declare
 - **The Perfect Sacrifice**: “Messiah died for our sins in accordance with the Scriptures” (1 Corinthians 15:3). His death atones for our sins, satisfying G-d’s justice (Romans 3:25).
 - **The Victory Over Death**: “He was raised on the third day” (1 Corinthians 15:4), proving His triumph over sin and death, securing our justification (Romans 4:25).
 - **The Way to G-d**: “I am the way, and the truth, and the life. No one comes to the Father except through Me” (John 14:6). Yeshua alone reconciles us to G-d.
-- **The Gift of Grace**: “By grace you have been saved through faith… it is the gift of G-d, not a result of works” (Ephesians 2:8-9). Faith in Yeshua brings forgiveness and new life.
+- **The Gift of Grace**: “By grace you have been saved through faith… it is the gift of G-d” (Ephesians 2:8-9). No work of ours produces it. Faith in Yeshua brings forgiveness and new life.
 
 Through Yeshua, sin’s penalty is paid, its power is broken, and we are adopted as G-d’s children (Galatians 4:4-5).
 
@@ -38,7 +38,7 @@ Through Yeshua, sin’s penalty is paid, its power is broken, and we are adopted
 
 With love, we acknowledge our Rabbinic Jewish brethren’s understanding of sin. Rabbinic tradition views sin as a violation of G-d’s mitzvot (commandments), addressed through teshuvah (repentance), tefillah (prayer), and tzedakah (charity). Maimonides emphasized teshuvah as central, citing Hosea 14:2, “Return, O Israel, to the L-RD your G-d.” Yom Kippur’s sacrifices and liturgy reflect this, seeking atonement through repentance and righteous deeds. The Talmud teaches that sincere teshuvah can transform sins into merits, and many Jews hope for a future messianic redemption.
 
-Yet, the Tanakh reveals human efforts fall short: “No one can ransom another… but G-d will redeem my soul” (Psalm 49:7-8, 15). The repeated Temple sacrifices could not perfect (Hebrews 10:1-4), pointing to a greater atonement. Yeshua fulfills this need, offering forgiveness not by works but by faith (Romans 3:28), completing the Tanakh’s hope.
+Yet, the Tanakh reveals human efforts fall short: “No one can ransom another… but G-d will redeem my soul” (Psalm 49:7-8, 15). The repeated Temple sacrifices could not perfect (Hebrews 10:1-4), pointing to a greater atonement. Yeshua fulfills this need, offering forgiveness by faith, apart from works (Romans 3:28), completing the Tanakh’s hope.
 
 ## What Happens When You Trust Yeshua?
 
@@ -49,13 +49,13 @@ When you place your faith in Yeshua, sin’s hold is shattered:
 - **Freedom**: “Sin shall not have dominion over you” (Romans 6:14). Yeshua breaks sin’s power, giving you strength to live righteously.
 - **Transformation**: The Ruach HaKodesh reshapes your heart, producing love, joy, and peace (Galatians 5:22-23).
 
-Good works (obedience and charity) flow from this salvation, not to earn it, but as fruit of a changed life (James 2:17).
+Good works (obedience and charity) flow from this salvation as fruit of a changed life (James 2:17), and they earn no part of it.
 
 ## The Call: Trust Yeshua to Overcome Sin
 
 Beloved, sin is our greatest problem, but Yeshua is G-d’s perfect solution. With tender urgency, we invite you to trust Him. **Romans 5:8** declares, “While we were still sinners, Messiah died for us.” His love runs toward you, offering forgiveness and restoration.
 
-Open the Tanakh read **Genesis 3**, **Isaiah 59**, **Psalm 51**, **Isaiah 53**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua fulfills our Jewish heritage, embracing the One who completes G-d’s plan of redemption. His sacrifice, not our works, cleanses us perfectly.
+Open the Tanakh read **Genesis 3**, **Isaiah 59**, **Psalm 51**, **Isaiah 53**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua fulfills our Jewish heritage, embracing the One who completes G-d’s plan of redemption. His sacrifice alone cleanses us perfectly.
 
 ## A Prayer to Trust Yeshua
 
@@ -65,6 +65,6 @@ Dear friend, if you feel the weight of sin and long for G-d’s forgiveness, pra
 
 ## Final Word: Yeshua, Our Victory Over Sin
 
-Yeshua is the promised Messiah who conquers sin and restores us to G-d. **1 John 2:2** proclaims, “He is the propitiation for our sins, and not for ours only but also for the sins of the whole world.” He lives, interceding for you (Hebrews 7:25), and one day, as Zechariah foretold, Israel will look upon Him and receive grace.
+Yeshua is the promised Messiah who conquers sin and restores us to G-d. **1 John 2:2** proclaims, “He is the propitiation for our sins,” and the same verse extends it to the sins of the whole world. He lives, interceding for you (Hebrews 7:25), and one day, as Zechariah foretold, Israel will look upon Him and receive grace.
 
 Dear friend, will you trust Yeshua, the risen Messiah, today? **HaMashiach chai! The Messiah lives, and in Him, you are forgiven and free forever!**

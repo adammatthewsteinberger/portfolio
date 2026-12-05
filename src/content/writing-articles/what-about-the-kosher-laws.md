@@ -27,7 +27,7 @@ These laws, part of the 613 mitzvot enumerated by Maimonides, distinguished Isra
 
 Dear friend, the New Covenant reveals Yeshua as the Messiah who fulfills the Torah, including its dietary laws:
 
-- **Fulfilling the Law**: “I have not come to abolish the Law or the Prophets but to fulfill them” (Matthew 5:17). Yeshua’s life and sacrifice complete the Torah’s purpose.
+- **Fulfilling the Law**: Of the Law and the Prophets, Yeshua says He came “to fulfill them” (Matthew 5:17). Yeshua’s life and sacrifice complete the Torah’s purpose.
 - **Freedom in Faith**: “Nothing is unclean in itself” (Romans 14:14). Peter’s vision in Acts 10:9-16, where G-d declares all foods clean, suggests dietary laws are not binding for believers.
 - **Atonement Through His Blood**: “The blood of Yeshua His Son cleanses us from all sin” (1 John 1:7), fulfilling Leviticus 17:11’s atonement requirement, making ritual blood laws obsolete.
 - **Moral Focus**: Yeshua summarizes the Torah: “Love the L-RD your G-d… and your neighbor as yourself” (Matthew 22:37-40). This fulfills the heart of kashrut’s call to holiness.
@@ -36,13 +36,13 @@ Messianic Jews vary in practice. Some keep kosher to honor their Jewish heritage
 
 ## The Rabbinic Jewish Perspective: Kashrut as Covenant Identity
 
-With love, we acknowledge the Rabbinic Jewish perspective, where kashrut is central to covenant life. Rabbinic Judaism (Orthodox, Conservative and Reform) views dietary laws as divine commands to maintain holiness and Jewish identity. Leviticus 11 and Deuteronomy 14 outline permissible foods, while Rabbinic traditions, like separating meat and dairy, enhance observance. Even Reform Jews, who may observe kashrut less strictly, see it as a cultural marker. Rabbinic Judaism rejects Messianic Judaism as non-Jewish due to its belief in Yeshua’s divinity, viewing their kosher practices as an imitation rather than authentic.
+With love, we acknowledge the Rabbinic Jewish perspective, where kashrut is central to covenant life. Rabbinic Judaism (Orthodox, Conservative and Reform) views dietary laws as divine commands to maintain holiness and Jewish identity. Leviticus 11 and Deuteronomy 14 outline permissible foods, while Rabbinic traditions, like separating meat and dairy, enhance observance. Even Reform Jews, who may observe kashrut less strictly, see it as a cultural marker. Rabbinic Judaism rejects Messianic Judaism as non-Jewish due to its belief in Yeshua’s divinity, viewing their kosher practices as an imitation of the authentic.
 
 Messianic Jews who keep kosher often do so partially, avoiding pork or shellfish (Leviticus 11:7-12) but not always Rabbinic rules, due to practical challenges or theological freedom. The Tanakh’s promise of a new covenant (Jeremiah 31:31-33) and atonement through a Suffering Servant (Isaiah 53) points to Yeshua, who fulfills kashrut’s deeper purpose of holiness.
 
 ## What Happens When You Trust Yeshua?
 
-When you trust Yeshua as the Messiah, you are freed to live in G-d’s love, with kashrut as a choice, not an obligation:
+When you trust Yeshua as the Messiah, you are freed to live in G-d’s love, with kashrut left as a free choice:
 
 - **Forgiveness of Sins**: “The blood of Yeshua His Son cleanses us from all sin” (1 John 1:7). Yeshua’s sacrifice fulfills Leviticus 17:11, replacing ritual dietary laws.
 - **Covenant Heir**: “If you belong to Messiah, you are Abraham’s seed, heirs according to the promise” (Galatians 3:29). Your faith aligns you with G-d’s covenant.
@@ -53,7 +53,7 @@ Whether you choose to avoid pork or observe Shabbat, your faith in Yeshua produc
 
 ## The Call: Trust Yeshua as the Torah’s Fulfillment
 
-Beloved, Messianic Jews do not need to keep kosher, for Yeshua fulfilled the Torah’s dietary laws, offering freedom through faith. Some choose to observe kashrut to honor their Jewish roots, but this is a personal decision, not a requirement. With tender urgency, we invite you to trust Him. **Romans 10:9** promises, “If you confess with your mouth that Yeshua is L-RD and believe in your heart that G-d raised Him from the dead, you will be saved.”
+Beloved, Messianic Jews do not need to keep kosher, for Yeshua fulfilled the Torah’s dietary laws, offering freedom through faith. Some choose to observe kashrut to honor their Jewish roots, but this is a personal decision that carries no requirement. With tender urgency, we invite you to trust Him. **Romans 10:9** promises, “If you confess with your mouth that Yeshua is L-RD and believe in your heart that G-d raised Him from the dead, you will be saved.”
 
 Open the Tanakh, read **Leviticus 11**, **Deuteronomy 14**, **Isaiah 53**, **Jeremiah 31**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua fulfills our heritage, whether Jewish or non-Jewish, aligning you with G-d’s promises. His love and the Ruach HaKodesh’s guidance will sustain you, whatever your dietary choices.
 

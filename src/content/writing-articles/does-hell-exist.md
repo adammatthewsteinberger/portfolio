@@ -29,15 +29,15 @@ Dear friend, Yeshua’s teachings in the New Covenant clarify the reality of hel
 - **Eternal Punishment**: “Depart from Me, you cursed, into the eternal fire prepared for the devil and his angels” (Matthew 25:41). Yeshua describes hell as a place of eternal, conscious punishment for those who reject G-d (Matthew 25:46).
 - **Unquenchable Fire**: “Where their worm does not die, and the fire is not quenched” (Mark 9:44-48). Hell is a state of unending separation from G-d’s presence.
 - **Destruction of Soul and Body**: “Fear Him who can destroy both soul and body in hell” (Matthew 10:28). Hell is the ultimate consequence of unrepentant sin.
-- **Salvation Through Faith**: “Whoever believes in Him should not perish but have eternal life” (John 3:16). Yeshua’s death atones for sin, offering escape from hell through faith (Romans 5:8).
+- **Salvation Through Faith**: Whoever believes in Him will not perish and will have eternal life (John 3:16). Yeshua’s death atones for sin, offering escape from hell through faith (Romans 5:8).
 
 Yeshua’s resurrection proves His victory over sin and death, ensuring that those who trust Him are saved from eternal punishment and welcomed into G-d’s kingdom (1 Corinthians 15:3-4).
 
 ## The Rabbinic Jewish Perspective: Gehinnom and Ethical Living
 
-With love, we acknowledge our Rabbinic Jewish brethren’s view of the afterlife. Rabbinic tradition speaks of Gehinnom, not as eternal torment but as a temporary purification process, often lasting up to 12 months. Described as a “spiritual washing machine,” Gehinnom cleanses most souls before they enter Olam Ha-Ba, the World to Come. Only the most wicked face prolonged punishment. The Tanakh’s Sheol (Psalm 6:5) is a vague underworld, and Rabbinic Jewish thought, especially Reform and Reconstructionist, often de-emphasizes the afterlife, focusing on mitzvot (commandments) and ethical living now, as seen in Avot 4:17: “Better one hour of repentance and good deeds in this world than the whole of the life in the world to come.”
+With love, we acknowledge our Rabbinic Jewish brethren’s view of the afterlife. Rabbinic tradition speaks of Gehinnom as a temporary purification process, often lasting up to 12 months. Described as a “spiritual washing machine,” Gehinnom cleanses most souls before they enter Olam Ha-Ba, the World to Come. Only the most wicked face prolonged punishment. The Tanakh’s Sheol (Psalm 6:5) is a vague underworld, and Rabbinic Jewish thought, especially Reform and Reconstructionist, often de-emphasizes the afterlife, focusing on mitzvot (commandments) and ethical living now, as seen in Avot 4:17: “Better one hour of repentance and good deeds in this world than the whole of the life in the world to come.”
 
-Yet, the Tanakh warns of a final judgment (Daniel 12:2), and human efforts cannot fully satisfy G-d’s justice: “No one can ransom another… but G-d will redeem my soul” (Psalm 49:7-8, 15). Yeshua fulfills this need, offering eternal life through faith, not works (Romans 3:28), completing the Tanakh’s hope.
+Yet, the Tanakh warns of a final judgment (Daniel 12:2), and human efforts cannot fully satisfy G-d’s justice: “No one can ransom another… but G-d will redeem my soul” (Psalm 49:7-8, 15). Yeshua fulfills this need, offering eternal life through faith apart from works (Romans 3:28), completing the Tanakh’s hope.
 
 ## What Happens When You Trust Yeshua?
 
@@ -48,13 +48,13 @@ When you place your faith in Yeshua, the threat of hell is replaced with eternal
 - **Freedom from Fear**: “There is no fear in love, but perfect love casts out fear” (1 John 4:18). Yeshua’s love secures your destiny.
 - **Transformation**: The Ruach HaKodesh produces righteousness and peace in your life (Galatians 5:22-23), preparing you for eternity with G-d.
 
-Good works (mitzvot and charity) flow from this salvation, not to avoid hell, but as fruit of a transformed heart (James 2:17).
+Good works (mitzvot and charity) flow from this salvation as fruit of a transformed heart (James 2:17).
 
 ## The Call: Trust Yeshua to Escape Judgment
 
 Beloved, hell is a real consequence of rejecting G-d’s mercy, but Yeshua offers the way to eternal life. With tender urgency, we invite you to trust Him. **Romans 10:9** promises, “If you confess with your mouth that Yeshua is L-RD and believe in your heart that G-d raised Him from the dead, you will be saved.”
 
-Open the Tanakh, read **Psalm 6**, **Daniel 12**, **Isaiah 66**, **Isaiah 53**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua fulfills our Jewish heritage, embracing the One who conquers sin and death. His sacrifice ensures you will not face eternal punishment but dwell with G-d forever.
+Open the Tanakh, read **Psalm 6**, **Daniel 12**, **Isaiah 66**, **Isaiah 53**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua fulfills our Jewish heritage, embracing the One who conquers sin and death. His sacrifice ensures you will dwell with G-d forever, free of eternal punishment.
 
 ## A Prayer to Trust Yeshua
 
@@ -64,6 +64,6 @@ Dear friend, if you fear judgment and long for G-d’s mercy, pray this prayer f
 
 ## Final Word: Yeshua, Our Deliverer from Judgment
 
-Yeshua is the promised Messiah who rescues us from the penalty of sin. **John 3:36** declares, “Whoever believes in the Son has eternal life; whoever does not obey the Son shall not see life, but the wrath of G-d remains on him.” He lives, interceding for you (Hebrews 7:25), and one day, as Zechariah 12:10 foretold, Israel will look upon Him and receive grace.
+Yeshua is the promised Messiah who rescues us from the penalty of sin. **John 3:36** declares, “Whoever believes in the Son has eternal life; whoever does not obey the Son shall not see life,” and the wrath of G-d remains on him. He lives, interceding for you (Hebrews 7:25), and one day, as Zechariah 12:10 foretold, Israel will look upon Him and receive grace.
 
 Dear friend, will you trust Yeshua, the risen Messiah, today? **HaMashiach chai! The Messiah lives, and in Him, you are saved from judgment forever!**

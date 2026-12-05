@@ -5,7 +5,7 @@ publishedDate: "2025-06-21"
 tags: ["jewish-outreach", "encountering-messiah", "who-is-yeshua"]
 ---
 
-_"I was dead, but look—I am alive forever and ever, and I hold the keys of death and Hades."_
+_"I am alive forever and ever, and I hold the keys of death and Hades."_
 **(Revelation 1:18)**
 
 ## Dear Friend, Yeshua Is Alive!

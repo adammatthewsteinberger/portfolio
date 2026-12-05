@@ -5,7 +5,7 @@ publishedDate: "2025-06-26"
 tags: ["jewish-outreach", "encountering-messiah", "jewish-believer-life"]
 ---
 
-_"Don’t think that I came to abolish the Law or the Prophets. I did not come to abolish but to fulfill."_
+_"Don’t think that I came to abolish the Law or the Prophets."_
 **(Matthew 5:17)**
 
 ## Dear Friend, Yeshua Completes the Torah’s Purpose!
@@ -27,10 +27,10 @@ The 613 mitzvot - 248 positive and 365 negative, as enumerated by Maimonides - g
 
 Dear friend, the New Covenant reveals Yeshua as the Messiah who fulfills the Torah’s purpose:
 
-- **Fulfilling the Law**: “I have not come to abolish the Law or the Prophets but to fulfill them” (Matthew 5:17). Yeshua’s life and sacrifice complete the Torah’s requirements.
+- **Fulfilling the Law**: Of the Law and the Prophets, Yeshua says He came “to fulfill them” (Matthew 5:17). Yeshua’s life and sacrifice complete the Torah’s requirements.
 - **Atonement Through His Blood**: “The blood of Yeshua His Son cleanses us from all sin” (1 John 1:7), fulfilling Leviticus 17:11’s need for atonement.
 - **New Covenant Mediator**: “This cup is the new covenant in My blood” (Luke 22:20), fulfilling Jeremiah 31:31-34 by writing G-d’s law on our hearts through faith.
-- **Freedom from the Law’s Burden**: “You are not under the law, but under grace” (Romans 6:14). Salvation comes through faith in Yeshua, not works of the Law (Ephesians 2:8-9).
+- **Freedom from the Law’s Burden**: Those who belong to Yeshua live “under grace” (Romans 6:14), free from the Law’s burden. Salvation comes through faith in Yeshua, and works of the Law add nothing to it (Ephesians 2:8-9).
 
 Yeshua, a Jew who observed Torah, taught the heart of the Law: “Love the L-RD your G-d… and your neighbor as yourself” (Matthew 22:37-40). This fulfills the moral essence of the mitzvot, freeing believers from the 613’s full obligations.
 
@@ -49,9 +49,9 @@ When you trust Yeshua as the Messiah, you are freed to live in G-d’s love:
 - **Forgiveness of Sins**: “The blood of Yeshua His Son cleanses us from all sin” (1 John 1:7). Yeshua’s sacrifice fulfills the Torah’s atonement (Leviticus 17:11).
 - **Heir of the Covenant**: “If you belong to Messiah, you are Abraham’s seed, heirs according to the promise” (Galatians 3:29). You remain part of G-d’s plan for Israel.
 - **Transformed Heart**: The Ruach HaKodesh writes G-d’s law on your heart (Hebrews 8:10), empowering you to live out love and righteousness (Matthew 22:37-40).
-- **Freedom in Faith**: “It is for freedom that Messiah has set us free” (Galatians 5:1). You are not bound by the 613 mitzvot but live by faith, producing good works (James 2:17).
+- **Freedom in Faith**: “It is for freedom that Messiah has set us free” (Galatians 5:1). You live by faith, free from the 613 mitzvot as a binding obligation, and your faith produces good works (James 2:17).
 
-You may choose to observe mitzvot like Shabbat or Passover to connect with our heritage, as some Messianic Jews do, but this is a personal choice, not a requirement for salvation.
+You may choose to observe mitzvot like Shabbat or Passover to connect with our heritage, as some Messianic Jews do, but this is a personal choice, and salvation does not depend on it.
 
 ## The Call: Trust Yeshua as the Torah’s Fulfillment
 

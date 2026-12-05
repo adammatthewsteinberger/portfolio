@@ -46,7 +46,7 @@ Some raise objections to Yeshua’s Messianic claim, but the Scriptures provide 
 
 - **“The Messiah must be a descendant of David.”** The Good News traces Yeshua’s lineage to David through both Joseph (legally) and Mary (biologically) (Matthew 1:1-16; Luke 3:23-38). Crowds hailed him as “Son of David” (Matthew 21:9). Denying his Davidic descent ignores the evidence.
 
-- **“The Messiah cannot be divine.”** The Tanakh says otherwise: Isaiah 9:6 calls him “Mighty G-d,” Jeremiah 23:6 names him “The L-RD our Righteousness,” and Daniel 7 shows him receiving worship. Yeshua is not a second G-d but G-d himself revealed in the Messiah. To reject his divinity is to limit G-d’s revelation.
+- **“The Messiah cannot be divine.”** The Tanakh says otherwise: Isaiah 9:6 calls him “Mighty G-d,” Jeremiah 23:6 names him “The L-RD our Righteousness,” and Daniel 7 shows him receiving worship. Yeshua is G-d himself revealed in the Messiah, one G-d and no second. To reject his divinity is to limit G-d’s revelation.
 
 - **“Most Jews have not accepted him.”** Isaiah 53:1 asks, “Who has believed our report?” Psalm 118:22 speaks of the stone rejected by the builders. A faithful remnant believed in Yeshua, and many Jewish people today are turning to him. Romans 11:26 promises that “all Israel will be saved.” Rejection does not negate the truth.
 
