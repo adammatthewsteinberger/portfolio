@@ -37,7 +37,6 @@ title: Test Article
 date: January 2025
 section: Section 1
 readTime: 5 min read
-audioFile: test-audio.wav
 ---
 
 # Test Content
@@ -53,7 +52,6 @@ This is test content.`;
       expect(result).not.toBeNull();
       expect(result?.slug).toBe('test-article');
       expect(result?.title).toBe('Test Article');
-      expect(result?.audioFile).toBe('test-audio.wav');
       expect(result?.meta.date).toBe('January 2025');
       expect(result?.meta.section).toBe('Section 1');
       expect(result?.meta.readTime).toBe('5 min read');
@@ -80,25 +78,6 @@ This is test content.`;
       expect(result).toBeNull();
       expect(consoleSpy).toHaveBeenCalled();
       consoleSpy.mockRestore();
-    });
-
-    it('handles articles without audio file', () => {
-      const markdownWithoutAudio = `---
-title: No Audio Article
-date: January 2025
-section: Section 1
-readTime: 3 min read
----
-
-Content without audio.`;
-
-      mockExistsSync.mockReturnValue(true);
-      mockReadFileSync.mockReturnValue(markdownWithoutAudio);
-
-      const result = getArticleBySlug('no-audio');
-
-      expect(result).not.toBeNull();
-      expect(result?.audioFile).toBeUndefined();
     });
 
     it('constructs correct file path', () => {

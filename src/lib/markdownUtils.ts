@@ -6,7 +6,6 @@ export interface ArticleContent {
   slug: string;
   title: string;
   content: string;
-  audioFile?: string;
   meta: {
     date: string;
     section: string;
@@ -30,7 +29,6 @@ export function getArticleBySlug(slug: string): ArticleContent | null {
       slug,
       title: data.title,
       content,
-      audioFile: data.audioFile,
       meta: {
         date: data.date,
         section: data.section,
