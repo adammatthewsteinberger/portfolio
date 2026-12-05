@@ -1,6 +1,6 @@
 ---
 title: "AI in Legal Tech: Automating Contracts and Discovery"
-description: "AI is transforming legal workflows from contract review to e-discovery. Learn the opportunities and risks for law firms and corporate legal teams."
+description: "AI is changing legal workflows from contract review to e-discovery. Learn the opportunities and risks for law firms and corporate legal teams."
 category: "AI in Business"
 author: "Adam Matthew Steinberger"
 publishedDate: "2025-09-04"
@@ -10,18 +10,18 @@ featured: false
 ---
 
 ## TL;DR
-- Legal tech is being reshaped by AI for **contracts, research, and discovery**.  
+- AI is reshaping legal tech for **contracts, research, and discovery**.  
 - Benefits: efficiency, lower costs, faster client service.  
 - Risks: hallucinations, compliance, confidentiality breaches.  
-- Enterprises must use **domain-trained AI** and human oversight.  
+- Enterprises use **domain-trained AI** with human oversight.  
 
 ---
 
 ## Why the Buzz Now?
 
-- Startups like Harvey, Spellbook, and Casetext raising funding.  
-- Law firms piloting AI for contracts + case research.  
-- Corporate legal teams under pressure to cut costs.  
+- Startups like Harvey, Spellbook, and Casetext are raising funding.  
+- Law firms are piloting AI for contracts and case research.  
+- Corporate legal teams are under pressure to cut costs.  
 
 ---
 
@@ -36,8 +36,8 @@ featured: false
 ## Case Study: Contract Review
 
 A Fortune 500 company used AI to review vendor contracts.  
-- Review time reduced from 4 weeks to 5 days.  
-- Identified hidden risks missed by humans.  
+- Review time fell from 4 weeks to 5 days.  
+- The tool found hidden risks that humans had missed.  
 
 ---
 
@@ -65,4 +65,4 @@ A Fortune 500 company used AI to review vendor contracts.
 
 ## Path Forward
 
-AI won’t replace lawyers, but it will **transform legal workflows**. Firms that adopt responsibly will outpace competitors.  
+Lawyers will keep their work, and AI will **change their workflows**. Firms that adopt it responsibly will outpace competitors.  

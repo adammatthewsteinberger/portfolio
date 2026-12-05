@@ -10,60 +10,60 @@ featured: false
 ---
 
 ## TL;DR
-- Personal AI assistants moving from consumer novelty to **enterprise productivity tools**.  
-- Benefits: efficiency, automation, knowledge management.  
-- Risks: compliance, privacy, shadow IT.  
-- Enterprises must deploy **governed assistants**, not free-for-all adoption.  
-- The assistant is becoming the **new desktop app layer**.  
+- Personal AI assistants are moving from consumer novelty to **enterprise productivity tools**.
+- Benefits: efficiency, automation, knowledge management.
+- Risks: compliance, privacy, shadow IT.
+- Enterprises should deploy **governed assistants** with clear controls.
+- The assistant is becoming the **new desktop app layer**.
 
 ---
 
 ## Why the Buzz Now?
 
-- Copilot, Gemini, and ChatGPT deeply integrated into Office suites.  
-- On-device assistants reduce privacy risks.  
-- Employees adopting AI assistants regardless of IT approval.  
+- Copilot, Gemini, and ChatGPT are deeply integrated into Office suites.
+- On-device assistants reduce privacy risks.
+- Employees adopt AI assistants regardless of IT approval.
 
 ---
 
 ## Business Applications
 
-- **Knowledge Workers**: Drafting, summarization, analysis.  
-- **Sales**: Automated CRM updates.  
-- **HR**: Employee Q&A, onboarding.  
+- **Knowledge Workers**: Drafting, summarization, analysis.
+- **Sales**: Automated CRM updates.
+- **HR**: Employee Q&A, onboarding.
 
 ---
 
 ## Case Study: Enterprise Copilot
 
-A consulting firm deployed Microsoft Copilot.  
-- Productivity improved 12%.  
-- Staff satisfaction increased.  
+A consulting firm deployed Microsoft Copilot.
+- Productivity improved 12%.
+- Staff satisfaction increased.
 
 ---
 
 ## Pros and Cons
 
-**Pros**  
-- Boosts productivity  
-- Democratizes AI  
-- Easy to adopt  
+**Pros**
+- Boosts productivity
+- Democratizes AI
+- Easy to adopt
 
-**Cons**  
-- Privacy/compliance risks  
-- Shadow IT adoption  
-- Uneven ROI across roles  
+**Cons**
+- Privacy and compliance risks
+- Shadow IT adoption
+- Uneven ROI across roles
 
 ---
 
 ## Action Plan
 
-1. Formalize enterprise AI assistant policies.  
-2. Train staff on proper usage.  
-3. Deploy assistants with governance controls.  
+1. Formalize enterprise AI assistant policies.
+2. Train staff on proper usage.
+3. Deploy assistants with governance controls.
 
 ---
 
 ## Path Forward
 
-Personal AI assistants are inevitable. Enterprises must **shape adoption responsibly** to maximize ROI and minimize risk.  
+Personal AI assistants are inevitable. Enterprises should **shape adoption responsibly** to maximize ROI and minimize risk.

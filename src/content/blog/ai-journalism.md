@@ -1,6 +1,6 @@
 ---
 title: "AI in Journalism and Fact-Checking: Fighting Misinformation with Technology"
-description: "AI is transforming journalism through content automation, fact-checking, and misinformation detection. Learn how newsrooms can balance speed and trust."
+description: "AI is changing journalism through content automation, fact-checking, and misinformation detection. Learn how newsrooms can hold speed and trust together."
 category: "AI in Society"
 author: "Adam Matthew Steinberger"
 publishedDate: "2025-09-04"
@@ -13,15 +13,15 @@ featured: false
 - AI supports journalism with **automation, fact-checking, and misinformation detection**.  
 - Benefits: faster reporting, greater scale, better accuracy.  
 - Risks: fake news, bias, over-reliance.  
-- Newsrooms must adopt AI with **editorial guardrails**.  
+- Newsrooms adopt AI best with **editorial guardrails**.  
 
 ---
 
 ## Why the Buzz Now?
 
-- Rise of misinformation online.  
-- Publishers testing AI story generation.  
-- Tools for AI fact-checking scaling.  
+- Misinformation is rising online.  
+- Publishers are testing AI story generation.  
+- Tools for AI fact-checking are scaling.  
 
 ---
 
@@ -37,7 +37,7 @@ featured: false
 
 A news agency used AI to draft sports recaps.  
 - Output increased by 200%.  
-- Journalists focused on deeper reporting.  
+- Journalists turned their time to deeper reporting.  
 
 ---
 
@@ -65,4 +65,4 @@ A news agency used AI to draft sports recaps.
 
 ## Path Forward
 
-AI will be a **tool, not a replacement** for journalists. Newsrooms that balance trust with speed will thrive.  
+AI will serve journalists as a **tool**, and the byline stays with a person. Newsrooms that keep trust while they gain speed will thrive.  

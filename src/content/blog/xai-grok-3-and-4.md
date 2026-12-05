@@ -1,6 +1,6 @@
 ---
 title: "xAI’s Grok 3 and 4: Musk’s Play for AI Relevance"
-description: "Elon Musk’s xAI is pushing Grok 3 and 4 as competitive models. Learn how they fit into the landscape and where they may—or may not—make sense for business."
+description: "Elon Musk’s xAI is pushing Grok 3 and 4 as competitive models. Learn how they fit into the landscape and where they may or may not make sense for business."
 category: "AI Development"
 author: "Adam Matthew Steinberger"
 publishedDate: "2025-09-04"
@@ -12,9 +12,9 @@ featured: false
 ## TL;DR
 - **Grok 3 and 4** are xAI’s attempts to compete with OpenAI, Anthropic, and Google.  
 - Integrated tightly with **X (formerly Twitter)** for real-time context.  
-- Business adoption remains limited, but **niche use cases** are emerging.  
-- Risk: xAI’s models are less mature than GPT/Claude but may offer **unique integration advantages**.  
-- Musk’s backing ensures visibility, but not necessarily dominance.  
+- Business adoption remains limited, and **niche use cases** are emerging.  
+- Risk: xAI’s models are less mature than GPT and Claude, and may offer **unique integration advantages**.  
+- Musk’s backing ensures visibility. Dominance is a separate question.  
 
 ---
 
@@ -38,7 +38,7 @@ featured: false
 
 A marketing agency tested Grok 4 for real-time brand monitoring on X.  
 - Detected sentiment spikes faster than traditional tools.  
-- But accuracy on nuanced queries lagged GPT-5.  
+- Accuracy on nuanced queries lagged GPT-5.  
 
 ---
 
@@ -59,11 +59,11 @@ A marketing agency tested Grok 4 for real-time brand monitoring on X.
 ## Action Plan
 
 1. Explore Grok for **marketing and brand monitoring**.  
-2. Avoid production reliance until models mature.  
-3. Monitor updates—xAI may close performance gaps quickly.  
+2. Avoid production reliance until the models mature.  
+3. Monitor updates, since xAI may close performance gaps quickly.  
 
 ---
 
 ## Path Forward
 
-xAI isn’t overtaking GPT or Claude soon—but Grok may carve out a niche where **real-time social data** is critical.  
+xAI will not overtake GPT or Claude soon. Grok may still carve out a niche where **real-time social data** is critical.  

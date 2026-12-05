@@ -1,6 +1,6 @@
 ---
 title: "Text-to-Video Models: Sora, Luma, Runway, and Kling"
-description: "Text-to-video AI is maturing fast, with models like OpenAI’s Sora, Luma Dream Machine, Runway Gen-3, and Kling. Learn how businesses can use them today."
+description: "Text-to-video AI is maturing fast, with models such as OpenAI's Sora, Luma Dream Machine, Runway Gen-3, and Kling. Learn how businesses can use them today."
 category: "Multimodal AI"
 author: "Adam Matthew Steinberger"
 publishedDate: "2025-09-04"
@@ -20,9 +20,9 @@ featured: false
 
 ## Why the Buzz Now?
 
-- OpenAI’s **Sora** stunned with realistic long-form video.  
+- OpenAI's **Sora** drew wide attention with realistic long-form video.  
 - Runway and Luma doubled down on creative workflows.  
-- ByteDance’s **Kling** is pushing adoption in Asia.  
+- ByteDance's **Kling** is pushing adoption in Asia.  
 
 ---
 
@@ -47,8 +47,8 @@ A consumer brand used Runway Gen-3 for campaign content.
 
 **Pros**  
 - Faster, cheaper video production  
-- Democratized creative workflows  
-- Expands access to video content  
+- Creative workflows open to more people  
+- Wider access to video content  
 
 **Cons**  
 - Risk of copyright misuse  
@@ -67,4 +67,4 @@ A consumer brand used Runway Gen-3 for campaign content.
 
 ## Path Forward
 
-Text-to-video will transform enterprise communication. Early adopters will **outproduce competitors at a fraction of the cost**.  
+Text-to-video will change how enterprises communicate. Early adopters will **produce more than competitors at a fraction of the cost**.  

@@ -1,6 +1,6 @@
 ---
 title: "AI in Supply Chain Optimization: From Forecasting to Resilience"
-description: "AI is transforming supply chains with demand forecasting, logistics optimization, and risk management. Learn how to apply it in your enterprise."
+description: "AI brings demand forecasting, logistics optimization, and risk management to supply chains. Learn how to apply it in your enterprise."
 category: "AI in Business"
 author: "Adam Matthew Steinberger"
 publishedDate: "2025-09-04"
@@ -19,9 +19,9 @@ featured: false
 
 ## Why the Buzz Now?
 
-- Post-pandemic, supply chains under pressure.  
-- AI tools for demand forecasting and logistics routing scaling.  
-- Vendors offering supply chain AI platforms.  
+- Supply chains have been under pressure since the pandemic.  
+- AI tools for demand forecasting and logistics routing are scaling.  
+- Vendors are offering supply chain AI platforms.  
 
 ---
 
@@ -36,8 +36,8 @@ featured: false
 ## Case Study: Retail Forecasting
 
 A global retailer deployed AI for demand forecasting.  
-- Improved inventory accuracy by 25%.  
-- Reduced stockouts by 15%.  
+- Inventory accuracy improved by 25%.  
+- Stockouts fell by 15%.  
 
 ---
 
@@ -50,7 +50,7 @@ A global retailer deployed AI for demand forecasting.
 
 **Cons**  
 - Requires high-quality data  
-- Doesn’t handle unknown unknowns  
+- Cannot foresee unknown unknowns  
 - Complex to integrate  
 
 ---
@@ -59,10 +59,10 @@ A global retailer deployed AI for demand forecasting.
 
 1. Start with **forecasting pilots**.  
 2. Build data pipelines across supply chain nodes.  
-3. Train staff in AI + logistics integration.  
+3. Train staff in AI and logistics integration.  
 
 ---
 
 ## Path Forward
 
-AI is becoming essential for supply chain resilience. Enterprises that delay risk falling behind.  
+AI is becoming essential to supply chain resilience. Enterprises that delay risk falling behind.  

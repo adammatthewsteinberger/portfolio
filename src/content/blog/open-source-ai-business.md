@@ -10,54 +10,54 @@ featured: false
 ---
 
 ## TL;DR
-- **Open-source AI models** (OSS) are gaining enterprise traction.  
-- Benefits: cost savings, transparency, customization.  
-- Risks: security, performance gaps, governance complexity.  
-- 2025 = the year OSS AI becomes a **serious enterprise alternative**.  
+- **Open-source AI models** (OSS) are gaining enterprise traction.
+- Benefits: cost savings, transparency, customization.
+- Risks: security, performance gaps, governance complexity.
+- 2025 is the year OSS AI becomes a **serious enterprise alternative**.
 
 ---
 
 ## Why This Matters Now
 
-- Meta’s Llama 3 + Mistral’s Mixtral leading OSS adoption.  
-- Enterprises frustrated by **closed vendor lock-in**.  
-- Cloud providers offering OSS AI as managed services.  
+- Meta's Llama 3 and Mistral's Mixtral lead OSS adoption.
+- Enterprises are frustrated by **closed vendor lock-in**.
+- Cloud providers offer OSS AI as managed services.
 
 ---
 
 ## Business Applications
 
-- **Custom Fine-Tuning**: Industry-specific OSS models.  
-- **Cost Savings**: Deploy smaller OSS models vs GPT-5/Claude.  
-- **Transparency**: Regulators prefer explainable OSS AI.  
+- **Custom Fine-Tuning**: Industry-specific OSS models.
+- **Cost Savings**: Deploy smaller OSS models in place of GPT-5 or Claude.
+- **Transparency**: Regulators prefer explainable OSS AI.
 
 ---
 
 ## Mini Case Story: Banking on OSS
 
-A bank adopted Llama 3 OSS model for internal workflows.  
-- Reduced costs by 60%.  
-- Maintained compliance with explainability.  
+A bank adopted the Llama 3 OSS model for internal workflows.
+- Reduced costs by 60%.
+- Maintained compliance with explainability.
 
 ---
 
 ## The Debate: OSS vs Proprietary
 
-- **Pro**: Flexibility, control, affordability.  
-- **Con**: Lower performance on some tasks.  
-- **Prediction**: By 2026, hybrid OSS + proprietary stacks will dominate.  
+- **Pro**: Flexibility, control, affordability.
+- **Con**: Lower performance on some tasks.
+- **Prediction**: By 2026, hybrid OSS and proprietary stacks will dominate.
 
 ---
 
 ## Action Plan
 
-1. Evaluate **OSS model benchmarks** against use cases.  
-2. Pilot OSS deployments in **non-critical workflows**.  
-3. Build governance for OSS contributions + updates.  
-4. Negotiate hybrid cloud + OSS infrastructure.  
+1. Evaluate **OSS model benchmarks** against use cases.
+2. Pilot OSS deployments in **non-critical workflows**.
+3. Build governance for OSS contributions and updates.
+4. Negotiate hybrid cloud and OSS infrastructure.
 
 ---
 
 ## Path Forward
 
-Open-source AI is no longer fringe—it’s **enterprise-ready**. Companies that balance OSS with governance will gain agility and savings.  
+Open-source AI has left the fringe and is **enterprise-ready**. Companies that pair OSS with governance will gain agility and savings.
