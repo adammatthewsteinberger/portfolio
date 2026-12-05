@@ -31,11 +31,11 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
   }
 
   return {
-    title: `${project.title} — Case Study`,
+    title: `${project.title}: Case Study`,
     description: project.description,
     alternates: { canonical: `/work/${slug}` },
     openGraph: {
-      title: `${project.title} | Adam Matthew Steinberger — Work`,
+      title: `${project.title} | Adam Matthew Steinberger: Work`,
       description: project.description,
       url: `https://vibewithadam.matthewsteinberger.com/work/${slug}`,
     },

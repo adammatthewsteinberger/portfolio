@@ -18,7 +18,7 @@ describe('writing articles feeds', () => {
     const xml = await response.text();
 
     expect(response.headers.get('Content-Type')).toBe('application/xml; charset=utf-8');
-    expect(xml).toContain('<title>Adam Matthew Steinberger — Articles</title>');
+    expect(xml).toContain('<title>Adam Matthew Steinberger: Articles</title>');
     expect(xml).toContain('<guid isPermaLink="true">https://vibewithadam.matthewsteinberger.com/writing/articles/what-is-sin</guid>');
     expect(xml).toContain('href="https://vibewithadam.matthewsteinberger.com/writing/articles/feed.xml"');
     expect(xml.match(/<item>/g)).toHaveLength(count(WRITING_ARTICLES_DIR));

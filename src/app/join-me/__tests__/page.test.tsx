@@ -106,6 +106,6 @@ describe('/join-me', () => {
     expect(governments.compareDocumentPosition(hire[0]) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(governments.contains(hire[0])).toBe(false);
     expect(metadata.alternates?.canonical).toBe('/join-me');
-    expect(metadata.title).toBe('Join Me — Help Build vibey');
+    expect(metadata.title).toBe('Join Me: Help Build vibey');
   });
 });

@@ -40,6 +40,17 @@ describe('specialtyGroups', () => {
     }
   });
 
+  it('gives every pillar a Feynman and Daniel dialogue of 6 to 10 turns', () => {
+    for (const pillar of allPillars()) {
+      const turns = pillar.dialogue ?? [];
+      expect(turns.length, pillar.id).toBeGreaterThanOrEqual(6);
+      expect(turns.length, pillar.id).toBeLessThanOrEqual(10);
+      expect(turns[0].speaker).toBe('Feynman');
+      expect(turns[turns.length - 1].speaker).toBe('Feynman');
+      turns.forEach((t, i) => expect(t.speaker).toBe(i % 2 === 0 ? 'Feynman' : 'Daniel'));
+    }
+  });
+
   it('only points "where" at case studies that exist', () => {
     const slugs = new Set(projects.map((p) => p.slug));
     for (const group of specialtyGroups) {

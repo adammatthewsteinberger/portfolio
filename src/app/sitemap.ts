@@ -62,8 +62,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  // Blog pages use each post's own publishedDate as lastModified — a real
-  // freshness signal instead of "today" for every URL on every build.
+  // Blog pages use each post's own publishedDate as lastModified, a real
+  // freshness signal. "Today" for every URL on every build would carry none.
   const blogPages: MetadataRoute.Sitemap = getAllBlogPosts().map((post) => ({
     url: `${DOMAIN}/blog/${post.slug}`,
     lastModified: new Date(post.publishedDate),

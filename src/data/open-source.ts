@@ -1,7 +1,7 @@
 /**
  * Every package in Adam's open-source family, all MIT licensed.
  *
- * Since vibey 1.0.0 (ADR-0037) the family lives in one repository,
+ * Since ADR-0037 the family lives in one repository,
  * the-vibey-project/vibey, and the engine family ships as one PyPI distribution,
  * `vibey-engine` (which installs the `vibey` command, the `*loop` engines, and
  * the tools): the old per-package repositories and PyPI projects no longer
@@ -9,12 +9,12 @@
  * links to its source directory in that repository, and only vibey itself
  * links to PyPI (VIBEY_DISTRIBUTION below).
  *
- * vibey 4.0.0 (ADR-0078) retired the Cursor and Antigravity runners, so the
+ * ADR-0078 retired the Cursor and Antigravity runners, so the
  * paid engines are claudeloop and codexloop and the local ones gptossloop and
  * qwenloop. src/data/__tests__/open-source.test.ts fails if the retired
  * runners are named as current anywhere in copy.
  *
- * House rule: the site never states a *count* of these packages — it lists them.
+ * House rule: the site never states a *count* of these packages. It lists them.
  * Counts drifted three times in one month ("seven", "eight", "seven"); names
  * don't. src/data/__tests__/open-source.test.ts fails on any spelled-out or
  * numeric package count in app, component, data, or llms.txt copy, and on any
@@ -69,7 +69,7 @@ export const openSourcePackages: OpenSourcePackage[] = [
     family: 'loop',
     tagline: 'Onion-architected, autonomous Claude Code session runner',
     description:
-      'A full Anthropic SDK CLI that never blocks on a human — it distinguishes an exhausted rate-limit window from exhausted credits and resumes safely across usage windows. Built on the official claude-agent-sdk. Pointed at a local backend profile it is also claudeloop-local, a local engine.',
+      'A full Anthropic SDK CLI that never blocks on a human. It distinguishes an exhausted rate-limit window from exhausted credits and resumes safely across usage windows. Built on the official claude-agent-sdk. Pointed at a local backend profile it is also claudeloop-local, a local engine.',
     links: source('src/vibey_runners/claude'),
   },
   {
@@ -77,7 +77,7 @@ export const openSourcePackages: OpenSourcePackage[] = [
     family: 'loop',
     tagline: 'The same runner for OpenAI Codex',
     description:
-      'Same onion architecture, same rate-limit-vs-credits distinction, same never-block-on-a-human guarantee — driving the OpenAI Codex agent. With claudeloop it is one of the two paid engines.',
+      'Same onion architecture, same rate-limit-vs-credits distinction, same never-block-on-a-human guarantee, driving the OpenAI Codex agent. With claudeloop it is one of the two paid engines.',
     links: source('src/vibey_runners/codex'),
   },
   {
@@ -145,7 +145,7 @@ export const openSourcePackages: OpenSourcePackage[] = [
   },
 ];
 
-/** "claudeloop, codexloop, …, and vibey-skills" — for prose that names the packages. */
+/** "claudeloop, codexloop, …, and vibey-skills": for prose that names the packages. */
 export function packageNameList(packages: OpenSourcePackage[] = openSourcePackages): string {
   const names = packages.map((p) => p.name);
   return `${names.slice(0, -1).join(', ')}, and ${names[names.length - 1]}`;

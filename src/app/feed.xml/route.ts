@@ -8,7 +8,7 @@ const DOMAIN = 'https://vibewithadam.matthewsteinberger.com';
 
 export function GET() {
   const xml = buildRss({
-    title: 'Adam Matthew Steinberger — Writing',
+    title: 'Adam Matthew Steinberger: Writing',
     description:
       'Everything in the writing section: the engineering blog, essays, articles, and the Novice to Navigator series, by Adam Matthew Steinberger, Staff Software Architect & AI Automation Engineer.',
     link: `${DOMAIN}/writing`,

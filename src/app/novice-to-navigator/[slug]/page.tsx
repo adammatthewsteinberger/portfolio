@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
     };
   }
 
-  const pageTitle = `${articleMetadata.title} | Novice to Navigator | Adam Matthew Steinberger`;
+  const pageTitle = `${articleMetadata.title} | Novice to Navigator`;
   const pageUrl = `https://vibewithadam.matthewsteinberger.com/novice-to-navigator/${slug}`;
   const description = `${articleMetadata.title} - ${articleMetadata.meta.section}. Learn about AI chatbot development and custom GPT solutions from Adam Matthew Steinberger.`;
 

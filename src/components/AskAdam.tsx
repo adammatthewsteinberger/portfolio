@@ -29,8 +29,8 @@ const NAME = 'Ask about Adam';
 
 export interface AskAdamProps {
   /**
-   * `widget` (default) — the homepage launcher button that opens a floating dialog.
-   * `page` — the always-open inline panel used by /chat (chatwithadam.matthewsteinberger.com).
+   * `widget` (default): the homepage launcher button that opens a floating dialog.
+   * `page`: the always-open inline panel used by /chat (chatwithadam.matthewsteinberger.com).
    */
   variant?: 'widget' | 'page';
 }
@@ -73,9 +73,9 @@ export function AskAdam({ variant = 'widget' }: AskAdamProps = {}) {
 
   if (isBot || enabled !== true) {
     // The homepage widget simply disappears. The full page must never look blank or
-    // broken (locally and in tests the bot is disabled), so it explains itself —
-    // and while the status check is still in flight it says so rather than
-    // flashing the resting notice at visitors who are about to get the chat.
+    // broken (locally and in tests the bot is disabled), so it explains itself.
+    // While the status check is still in flight it says so, and the resting notice
+    // stays hidden from visitors who are about to get the chat.
     if (variant === 'widget') return null;
     const checking = !isBot && enabled === null;
     return (
@@ -84,7 +84,7 @@ export function AskAdam({ variant = 'widget' }: AskAdamProps = {}) {
           <p className="text-[var(--color-text-muted)]">Checking whether the chat is up…</p>
         ) : (
           <p className="text-[var(--color-text-muted)]">
-            {NAME} is resting right now — it needs a live model key to answer. In the
+            {NAME} is resting right now. It needs a live model key to answer. In the
             meantime, the{' '}
             <a href="/join-me" className={LINK_CLASSES}>
               Join Me
@@ -104,9 +104,9 @@ export function AskAdam({ variant = 'widget' }: AskAdamProps = {}) {
   const turnLimitReached = userTurns >= MAX_TURNS;
 
   // Both call sites already gate on these conditions before invoking
-  // sendMessage — the suggested-question buttons only render pre-first-message,
+  // sendMessage. The suggested-question buttons only render pre-first-message,
   // and the form's submit button is disabled while streaming, at the turn
-  // limit, or with empty input — so no guard is needed here.
+  // limit, or with empty input, so no guard is needed here.
   const sendMessage = async (question: string) => {
     setErrorMessage(null);
     setCitations([]);
@@ -186,8 +186,8 @@ export function AskAdam({ variant = 'widget' }: AskAdamProps = {}) {
         {messages.length === 0 && (
           <div>
             <p className="text-sm text-[var(--color-text-muted)] mb-3">
-              Ask about Adam&apos;s work, vibey, or how to get involved — answered only from what&apos;s
-              actually on this site.
+              Ask about Adam&apos;s work, vibey, or how to get involved. Every answer comes from what is
+              on this site.
             </p>
             <div className="flex flex-wrap gap-2">
               {SUGGESTED_QUESTIONS.map((question) => (
@@ -245,7 +245,7 @@ export function AskAdam({ variant = 'widget' }: AskAdamProps = {}) {
 
         {turnLimitReached && (
           <p className="text-xs text-[var(--color-text-muted)] italic">
-            That&apos;s the limit for this session — for anything more,{' '}
+            That&apos;s the limit for this session. For anything more,{' '}
             <a href="/contact" className="underline">
               reach out directly
             </a>
@@ -261,7 +261,7 @@ export function AskAdam({ variant = 'widget' }: AskAdamProps = {}) {
         }}
         className="p-3 border-t border-[var(--color-dark-border)] flex gap-2"
       >
-        {/* Honeypot — hidden from real visitors via CSS, invisible to screen readers */}
+        {/* Honeypot: hidden from real visitors via CSS, invisible to screen readers */}
         <input
           type="text"
           name="website"

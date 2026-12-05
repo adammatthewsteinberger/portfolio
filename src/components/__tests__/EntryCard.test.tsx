@@ -20,7 +20,7 @@ describe('EntryCard', () => {
     expect(screen.getByText(/2 min read/)).toBeInTheDocument();
   });
 
-  it('prints the date as written, not shifted a day by the visitor\'s timezone', () => {
+  it('prints the date as written, whatever the visitor\'s timezone', () => {
     render(<EntryCard {...props} />);
 
     expect(screen.getByText(/October 29, 2025/)).toBeInTheDocument();

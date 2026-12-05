@@ -20,19 +20,19 @@ export const metadata: Metadata = {
 
 const timeline = [
   { year: '2012', label: 'B.A. Computer Science, Skidmore College' },
-  { year: '2013–2015', label: 'Town & Country Computer Services — junior engineer, insurance software' },
-  { year: '2015–2019', label: 'New York State Insurance Fund — migrated VB6 to C# MVC, mentored junior devs' },
-  { year: '2019–2020', label: 'Bestpass — toll billing systems, introduced automated testing to a legacy codebase' },
-  { year: '2020–2021', label: 'Akmazio — led Agile delivery for a mobile networking platform' },
+  { year: '2013-2015', label: 'Town & Country Computer Services: junior engineer, insurance software' },
+  { year: '2015-2019', label: 'New York State Insurance Fund: migrated VB6 to C# MVC, mentored junior devs' },
+  { year: '2019-2020', label: 'Bestpass: toll billing systems, introduced automated testing to a legacy codebase' },
+  { year: '2020-2021', label: 'Akmazio: led Agile delivery for a mobile networking platform' },
   { year: '2021', label: 'Certified ScrumMaster' },
-  { year: '2021–2022', label: 'LeaseTrack — Python + AWS Textract for insurance document parsing' },
-  { year: '2022–2023', label: 'Transcat — .NET Web APIs and React for lab equipment calibration' },
-  { year: '2023–2025', label: 'Lima One Capital, Greenville SC — moved the integration layer from Mulesoft to NestJS/gRPC microservices' },
-  { year: 'Mar–Aug 2025', label: 'Adam Matthew Steinberger LLC — self-hosted RAG, cloud RAG, production push notifications' },
-  { year: 'Sep 2025–Aug 2026', label: 'The Vizius Group — Senior Azure & AI Development Engineer' },
-  { year: 'Sep 2026', label: 'vibey 1.0.0 on PyPI — the conductor and the whole *loop family in one MIT-licensed distribution' },
-  { year: 'Oct 2026', label: 'vibey-engine 4.2.0 — a local model runs the design interview and the build decomposition by default, hybrid dispatch for paid overflow, and the krypton apps' },
-  { year: 'Nov 2026', label: 'engineering-influence 1.0 on PyPI — an MIT-licensed pipeline that writes a book on a local model and builds the files KDP asks for' },
+  { year: '2021-2022', label: 'LeaseTrack: Python + AWS Textract for insurance document parsing' },
+  { year: '2022-2023', label: 'Transcat: .NET Web APIs and React for lab equipment calibration' },
+  { year: '2023-2025', label: 'Lima One Capital, Greenville SC: moved the integration layer from Mulesoft to NestJS/gRPC microservices' },
+  { year: 'Mar-Aug 2025', label: 'Adam Matthew Steinberger LLC: self-hosted RAG, cloud RAG, production push notifications' },
+  { year: 'Sep 2025-Aug 2026', label: 'The Vizius Group: Senior Azure & AI Development Engineer' },
+  { year: 'Sep 2026', label: 'vibey on PyPI: the conductor and the whole *loop family in one MIT-licensed distribution' },
+  { year: 'Oct 2026', label: 'vibey-engine: a local model runs the design interview and the build decomposition by default, with hybrid dispatch for paid overflow and the krypton apps' },
+  { year: 'Nov 2026', label: 'engineering-influence on PyPI: an MIT-licensed pipeline that writes a book on a local model and builds the files KDP asks for' },
 ];
 
 const jsonLd = {
@@ -73,7 +73,7 @@ export default function StoryPage() {
             My Story
           </h1>
           <p className="text-xl text-[var(--color-text-muted)]">
-            Thirteen-plus years of shipping software — insurance systems, fintech, toll
+            Thirteen-plus years of shipping software: insurance systems, fintech, toll
             billing, and finally the AI and Azure architecture work I want to be doing.
           </p>
         </div>
@@ -81,44 +81,72 @@ export default function StoryPage() {
         <div className="max-w-3xl mx-auto space-y-10 text-lg leading-relaxed text-[var(--color-text-muted)]">
           <div>
             <p>
-              I&apos;m Adam Matthew Steinberger — a Staff Software Architect and AI Automation
-              Engineer based in Albany, New York, and Greenville, South Carolina. I build AI systems that actually work
-              inside enterprise environments: production-grade platforms that handle real data,
-              real security requirements, and real organizational complexity. Not just demos.
-              After 13+ years, the hardest part is never the technology — it&apos;s designing so
-              the people who inherit it get a product that just works.
+              I&apos;m Adam Matthew Steinberger, a Staff Software Architect and AI Automation
+              Engineer based in Albany, New York, and Greenville, South Carolina. I build AI systems that run inside
+              enterprise environments: production platforms that handle real data, real security
+              requirements, and real organizational complexity. After 13+ years, the hard part
+              of the work is the design, a system shaped so that the people who inherit it
+              receive a product that just works.
             </p>
           </div>
 
-          <div>
+          <div className="space-y-4">
             <h2 className="text-2xl font-bold text-[var(--color-text-primary)] mb-3">
               How I think about systems
             </h2>
             <p>
-              I go deep rather than wide. Give me one hard architecture problem and a clear
-              runway, and I&apos;ll sit inside it until it&apos;s actually solved rather than
-              patched — and I&apos;ll hand back a design document before I hand back code,
-              because the expensive decisions get made before anyone opens an editor.
+              Every hard problem arrives in disguise. A request for a chatbot is usually a
+              question about where a company keeps what it knows. A request for automation is
+              usually a question about which steps in a long manual process anyone still
+              understands. I begin by taking the disguise off, and I keep asking why until the
+              answer is small enough to say in one sentence.
             </p>
             <p>
-              What I&apos;m good at is the row that doesn&apos;t match. In a spreadsheet, in a
-              log, in a RAG pipeline — the one document that contradicts the other nine hundred
-              is usually the one that matters, and averaging it away is how systems quietly go
-              wrong. That instinct is why I write things down, and why the documentation is a
-              deliverable rather than an afterthought.
+              Then I hold the whole system in my head at once: the data, the people who touch
+              it, the vendor behind the model, and the failure that has not happened yet. Most
+              outages live in the seams between those parts, so I draw the seams first. You
+              receive a design document before you receive code, because the expensive decisions
+              are made before anyone opens an editor.
+            </p>
+            <p>
+              I notice the row that does not match. In a spreadsheet, in a log, in a RAG
+              pipeline, the one document that contradicts the other nine hundred is usually the
+              one that matters. Averaging it away is how a system goes quietly wrong, so I follow
+              that row until I know why it differs. The same instinct is why the documentation is
+              a deliverable, written as the work happens.
+            </p>
+            <p>
+              When I automate a process, I look for the few steps that carry the weight and give
+              the rest to the machine. A model earns its place by passing checks I write for it,
+              I run those checks on a local model before I trust any vendor&apos;s claim, and a
+              person approves every step that matters.
+            </p>
+            <p>
+              I learn a domain to the bottom. Insurance, toll billing, lab calibration, identity
+              governance, and payroll each arrived unfamiliar, and each time I stayed until I
+              could draw the whole of it from memory and explain it to a junior engineer. That
+              habit lets me join a team in the middle of a hard problem and contribute to it.
+            </p>
+            <p>
+              I hold myself to a plain test: if I cannot explain an idea to a newcomer in
+              ordinary words, I have not understood it yet. That is why the teaching on this
+              site, in the Novice to Navigator series and in the guide for people who want to
+              help build vibey, is written as a conversation between Professor Feynman and a
+              student named Daniel. Each idea is explained twice, once the way an expert says it
+              and once the way a friend would.
             </p>
           </div>
 
           <div>
             <h2 className="text-2xl font-bold text-[var(--color-text-primary)] mb-3">
-              How I work best
+              What a team gets
             </h2>
             <ul className="list-disc pl-6 space-y-2">
-              <li>Written specs and async communication over live whiteboards and drive-by Slack pings — I document everything for the same reason a RAG pipeline cites its sources</li>
-              <li>Deep, uninterrupted blocks of time on one hard problem, not context-switched across five</li>
-              <li>Remote-first — Albany, NY and Greenville, SC are home; the work travels fine over a network connection</li>
-              <li>Architecture before code, juniors trained in parallel, handoffs that hold — the goal is a system a junior engineer can own</li>
-              <li>I primarily develop free and open-source software, and I&apos;m always open for a connection or a coffee</li>
+              <li>Decisions written down where the next engineer will find them, with the reasons and the sources, for the same reason a RAG pipeline cites its sources</li>
+              <li>One hard problem carried through to a lasting fix, with long stretches of focused time given to it</li>
+              <li>Architecture settled before code, and juniors trained alongside, so the system ends up in the hands of someone who can own it</li>
+              <li>Remote work from Albany, New York and Greenville, South Carolina, with a written record that carries the work across any distance</li>
+              <li>Free and open-source software built in public, and an open door for a connection or a coffee</li>
             </ul>
           </div>
 
@@ -145,10 +173,10 @@ export default function StoryPage() {
               The year was dense. I was sole architect of the firm&apos;s{' '}
               <Link href="/work/ai-governance-gateway" className="text-[var(--color-accent-blue)] hover:underline">
                 AI governance gateway
-              </Link>{' '}
-              — five model vendors behind one policy-enforced API, with per-project cost caps, a
-              hash-chained audit trail, and no API keys anywhere in the path — and then migrated
-              three product teams onto it. I co-led a{' '}
+              </Link>
+              , which puts five model vendors behind one policy-enforced API with per-project
+              cost caps, a hash-chained audit trail, and no API keys anywhere in the path, and
+              then I migrated three product teams onto it. I co-led a{' '}
               <Link href="/work/enterprise-ai-payroll-processor" className="text-[var(--color-accent-blue)] hover:underline">
                 20-microservice AI payroll platform
               </Link>{' '}
@@ -168,7 +196,7 @@ export default function StoryPage() {
               <Link href="/work/multi-tenant-observability-portal" className="text-[var(--color-accent-blue)] hover:underline">
                 multi-tenant observability portal
               </Link>
-              . Underneath all of it: OIDC workload identity across 20 CI workflows in 9 repos,
+              . Underneath all of it sat OIDC workload identity across 20 CI workflows in 9 repos,
               supply-chain scanning and keyless signing, and{' '}
               <a
                 href="https://github.com/the-vibey-project/vibey/tree/develop/src/vibey_tools/bootstrap"
@@ -179,7 +207,7 @@ export default function StoryPage() {
                 vibey-bootstrap
               </a>
               {' '}(published then as azure-bootstrap), the shared Python platform library adopted by 17+
-              of the org&apos;s repositories. Around the code: five formal architecture document
+              of the org&apos;s repositories. Around the code came five formal architecture document
               sets, identity-governance advisory for ~5,700 workforce identities, an original
               &ldquo;Security-First Scrum&rdquo; framework with training manuals and AI-agent rulesets,
               and the firm&apos;s LinkedIn thought-leadership program end to end. Client identities
@@ -191,13 +219,13 @@ export default function StoryPage() {
                 Project Excite
               </Link>
               , the relay that hands a seeker from an AI apologetics chatbot to a live volunteer
-              without losing the thread — designed in three technical summaries before a line of
-              code, then shipped across split PR stacks. I also designed{' '}
+              without losing the thread. It was designed in three technical summaries before a
+              line of code, then shipped across split PR stacks. I also designed{' '}
               <Link href="/work/apg-insight-monthly-elt" className="text-[var(--color-accent-blue)] hover:underline">
                 APG Insight
               </Link>
               , a monthly pipeline that uses topic clustering and a local model to find what people
-              talk about in the chat and publishes only what ten different people stand behind. And in 2026 I wrote business plans and
+              talk about in the chat, and publishes only what ten different people stand behind. And in 2026 I wrote business plans and
               architecture documents for two SaaS concepts of my own; those stay unnamed here.
             </p>
           </div>
@@ -207,18 +235,17 @@ export default function StoryPage() {
               Before that
             </h2>
             <p>
-              Immediately before Vizius: four consulting engagements in six months through my own
-              LLC — a self-hosted RAG chatbot, a cloud RAG chatbot, a production push-notification
-              system, and a codebase review with a refactor roadmap — and, before that, two years
-              moving{' '}
+              Immediately before Vizius came four consulting engagements in six months through my
+              own LLC: a self-hosted RAG chatbot, a cloud RAG chatbot, a production
+              push-notification system, and a codebase review with a refactor roadmap. Before
+              that, I spent two years moving{' '}
               <Link href="/work/lima-one-microservices-suite" className="text-[var(--color-accent-blue)] hover:underline">
                 Lima One Capital&apos;s integration layer from Mulesoft to NestJS microservices
               </Link>
               . Thirteen-plus years in total, starting in Albany, New York, and running through
               insurance systems, fintech, toll billing, mobile networking, and lab-equipment
-              calibration before I landed on AI and Azure architecture as the work I actually
-              want to be doing every day. If you want the fuller version of my story,
-              the parts that aren&apos;t about software are in{' '}
+              calibration before I landed on AI and Azure architecture as the work I want to do
+              every day. The parts of my story that have nothing to do with software are in{' '}
               <Link href="/books" className="text-[var(--color-accent-blue)] hover:underline">
                 the books I wrote
               </Link>

@@ -33,7 +33,7 @@ describe('locales', () => {
       expect(localePath('he', '/ministry/atonement')).toBe('/he/ministry/atonement');
     });
 
-    it('maps the site root to /he rather than /he/', () => {
+    it('maps the site root to /he and never /he/', () => {
       expect(localePath('he', '/')).toBe('/he');
     });
   });

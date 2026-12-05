@@ -41,7 +41,7 @@ export default function WritingPage() {
           >
             <h2 className="text-xl font-bold text-[var(--color-text-primary)] mb-2">Blog</h2>
             <p className="text-[var(--color-text-muted)]">
-              {postCount} posts on AI development, chatbots, and business technology — including
+              {postCount} posts on AI development, chatbots, and business technology, including
               what&apos;s buzzing right now.
             </p>
           </Link>
@@ -72,7 +72,7 @@ export default function WritingPage() {
             </h2>
             <p className="text-[var(--color-text-muted)]">
               A free, 33-article series that takes you from &ldquo;what is AI, really?&rdquo; to
-              confidently evaluating a custom chatbot build — no technical background required.
+              confidently evaluating a custom chatbot build. No technical background required.
             </p>
           </Link>
           <Link

@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 const faq = freelanceFaq();
 const live = listedPlatforms();
 
-// Structured data: the packages as an offer catalogue (no prices — they live on
+// Structured data: the packages as an offer catalogue (no prices; they live on
 // the platform listings) and the questions as an FAQ, so search engines and AI
 // assistants can quote them accurately. Generated from src/data/freelance.ts.
 const jsonLd = {
@@ -267,7 +267,7 @@ export default function FreelancePage() {
             .
           </p>
           <p className="mb-0">
-            Hiring for a permanent role instead?{' '}
+            Hiring for a permanent role?{' '}
             <Link href="/hire-me" className={link}>
               Everything a recruiter needs is here
             </Link>
