@@ -106,15 +106,6 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
               <span className="text-[var(--color-text-muted)]">{articleContent.meta.readTime}</span>
             </div>
 
-            {/* {articleContent.audioFile && (
-              <div className="audio-player mb-4">
-                <audio controls className="w-full">
-                  <source src={`/audio/${articleContent.audioFile}`} type="audio/wav" />
-                  Your browser does not support the audio element.
-                </audio>
-              </div>
-            )} */}
-
             <div className="bg-[var(--color-dark-card)] border border-[var(--color-dark-border)] rounded-xl p-6 md:p-8 article-body prose prose-invert max-w-none mb-8">
               <ReactMarkdown
                 remarkPlugins={[remarkGfm]}
