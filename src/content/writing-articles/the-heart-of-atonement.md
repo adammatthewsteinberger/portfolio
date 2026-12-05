@@ -21,7 +21,7 @@ The Hebrew Scriptures are unwavering: atonement for sin requires blood:
 - **Leviticus 4:20, 5:13**: Sin offerings (_chatat_) and guilt offerings (_asham_) required blood to cover both unintentional and specific sins.
 - **Leviticus 16:21-22**: The scapegoat carried Israel’s sins into the wilderness, symbolizing a substitute bearing sin’s penalty.
 
-These sacrifices were not mere rituals but G-d’s command, requiring a repentant heart (Leviticus 5:5). Isaiah 1:11-17 and Hosea 6:6 emphasize sincerity, but never negate blood’s necessity. The Tanakh offers no alternative for serious sins: blood alone atones.
+These sacrifices were G-d’s command, requiring a repentant heart (Leviticus 5:5). Isaiah 1:11-17 and Hosea 6:6 emphasize sincerity, but never negate blood’s necessity. The Tanakh offers no alternative for serious sins: blood alone atones.
 
 ## Yeshua: The Fulfillment of G-d’s Atonement Plan
 
@@ -36,9 +36,9 @@ Unlike temporary animal sacrifices, Yeshua’s perfect offering atones for all s
 
 ## The Rabbinic Jewish Perspective: A Respectful Consideration
 
-With love, we acknowledge our Rabbinic Jewish brethren’s view of atonement. After the Temple’s destruction in 70 CE, Rabbinic tradition emphasized _teshuvah_ (repentance), _tefillah_ (prayer), and _tzedakah_ (charity) as atonement’s means, citing texts like Hosea 14:2 and the Talmud. The _unetaneh tokef_ prayer claims these cancel judgment. Yet, the Torah never equates these with blood atonement. Leviticus 5:11-13 allows grain offerings for the poor, but only for minor sins. The prophets call for repentance, but not as a substitute for sacrifice (Deuteronomy 4:29-30).
+With love, we acknowledge our Rabbinic Jewish brethren’s view of atonement. After the Temple’s destruction in 70 CE, Rabbinic tradition emphasized _teshuvah_ (repentance), _tefillah_ (prayer), and _tzedakah_ (charity) as atonement’s means, citing texts like Hosea 14:2 and the Talmud. The _unetaneh tokef_ prayer claims these cancel judgment. Yet the Torah never equates these with blood atonement. Leviticus 5:11-13 allows grain offerings for the poor, but only for minor sins. The prophets call for repentance alongside sacrifice, never in place of it (Deuteronomy 4:29-30).
 
-The Tanakh reveals human efforts fall short: “No one can ransom another… but G-d will redeem my soul” (Psalm 49:7-8, 15). Yeshua fulfills this need, offering atonement through faith, not works (Romans 3:28), completing the Torah’s hope.
+The Tanakh reveals human efforts fall short: “No one can ransom another… but G-d will redeem my soul” (Psalm 49:7-8, 15). Yeshua fulfills this need, offering atonement through faith, apart from works (Romans 3:28), completing the Torah’s hope.
 
 ## What Happens When You Trust Yeshua?
 
@@ -49,13 +49,13 @@ When you place your faith in Yeshua, atonement transforms your life:
 - **New Covenant Life**: The Ruach HaKodesh writes G-d’s law on your heart, empowering righteous living (Hebrews 8:10).
 - **Eternal Security**: “No one will snatch them out of My hand” (John 10:28). Yeshua’s atonement secures you forever.
 
-Good works (repentance, prayer and charity) flow from this salvation, not to earn it, but as fruit of a transformed heart (James 2:17).
+Good works (repentance, prayer and charity) flow from this salvation as fruit of a transformed heart (James 2:17), and none of them earns it.
 
 ## The Call: Trust Yeshua for Atonement
 
 Beloved, atonement is G-d’s gift through Yeshua, the Lamb who fulfills the Torah. With tender urgency, we invite you to trust Him. **Hebrews 9:12** proclaims, “With His own blood He entered the Most Holy Place once for all, having obtained eternal redemption.”
 
-Open the Tanakh, read **Leviticus 16**, **Isaiah 53**, **Psalm 22**, **Jeremiah 31**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua fulfills our Jewish heritage, embracing the One who completes G-d’s redemptive plan. His blood, not our works, atones perfectly.
+Open the Tanakh, read **Leviticus 16**, **Isaiah 53**, **Psalm 22**, **Jeremiah 31**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua fulfills our Jewish heritage, embracing the One who completes G-d’s redemptive plan. His blood alone atones perfectly.
 
 ## A Prayer to Trust Yeshua
 
@@ -65,6 +65,6 @@ Dear friend, if you long for reconciliation with G-d, pray this prayer from your
 
 ## Final Word: Yeshua, Our Perfect Atonement
 
-Yeshua is the promised Messiah who fulfills the Torah’s demand for blood atonement. **1 John 2:2** declares, “He is the propitiation for our sins, and not for ours only but also for the sins of the whole world.” He lives, interceding for you (Hebrews 7:25), and one day, as Zechariah 12:10 foretold, Israel will look upon Him and receive grace.
+Yeshua is the promised Messiah who fulfills the Torah’s demand for blood atonement. **1 John 2:2** declares, “He is the propitiation for our sins,” and adds that this reaches also the sins of the whole world. He lives, interceding for you (Hebrews 7:25), and one day, as Zechariah 12:10 foretold, Israel will look upon Him and receive grace.
 
 Dear friend, will you trust Yeshua, the risen Messiah, today? **HaMashiach chai! The Messiah lives, and in Him, you are reconciled to G-d forever!**

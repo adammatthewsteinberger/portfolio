@@ -30,7 +30,7 @@ Dear friend, the New Covenant reveals Yeshua as the Messiah who fulfills G-d’s
 - **Prophetic Fulfillment**: Born in Bethlehem (Matthew 2:1-6), Yeshua suffered for humanity’s sins (1 Peter 2:24) and rose from the dead (Matthew 28:1-10), fulfilling Isaiah 53, Micah 5, and Psalm 16.
 - **New Covenant Mediator**: “This cup is the new covenant in My blood” (Luke 22:20), fulfilling Jeremiah 31:31-34 by offering forgiveness through His sacrifice.
 - **Spiritual Kingdom**: “My kingdom is not of this world” (John 18:36). Yeshua’s first coming established a spiritual redemption, with physical restoration to come at His return.
-- **Salvation for All**: “Whoever believes in Him should not perish but have eternal life” (John 3:16). Yeshua’s atonement unites Jews and Gentiles in G-d’s family (Romans 3:29-30).
+- **Salvation for All**: Whoever believes in Him has eternal life and will not perish (John 3:16). Yeshua’s atonement unites Jews and Gentiles in G-d’s family (Romans 3:29-30).
 
 Yeshua, a Jew who observed Torah, is embraced by Messianic Jews as the fulfillment of their heritage, blending Jewish practices with faith in Him.
 
@@ -39,16 +39,16 @@ Yeshua, a Jew who observed Torah, is embraced by Messianic Jews as the fulfillme
 With love, we acknowledge why many Rabbinic Jewish people reject Yeshua as the Messiah, rooted in theology, scripture, and history:
 
 - **Unfulfilled Prophecies**: The Messiah is expected to rebuild the Temple (Ezekiel 37:26-28), gather all Jews to Israel (Isaiah 43:5-6), and establish world peace (Isaiah 2:4). Since these await fulfillment, many Jews believe the Messiah has not yet come.
-- **Theological Conflicts**: Yeshua’s divinity and the Trinity are misunderstood to contradict Rabbinic Judaism’s monotheism (Deuteronomy 6:4), although this is not true, as The Shema is actually a call of exclusivity to the G-d of Israel and the Triune G-d is three-in-one as opposed to tritheism or the worship of three G-ds. Maimonides’ principles require a human Messiah who upholds Torah, but Yeshua’s teachings, like Sabbath healings (John 9:14), are seen as violations.
+- **Theological Conflicts**: Yeshua’s divinity and the Trinity are misunderstood to contradict Rabbinic Judaism’s monotheism (Deuteronomy 6:4), although no contradiction exists, as The Shema is actually a call of exclusivity to the G-d of Israel and the Triune G-d is three-in-one, which differs from tritheism, the worship of three G-ds. Maimonides’ principles require a human Messiah who upholds Torah, but Yeshua’s teachings, like Sabbath healings (John 9:14), are seen as violations.
 - **Davidic Lineage**: The Messiah must be a patrilineal descendant of David (2 Samuel 7:12-14). Yeshua’s virgin birth negates a biological father, disqualifying Him in Rabbinic Jewish eyes. This is also a misunderstanding and also ignores entirely the absolute miracle of Yeshua's virgin birth! _Who else can claim they were born of a virgin?_
 - **Historical Tensions**: Centuries of Christian anti-Semitism (Crusades, pogroms, and the Holocaust) have fostered distrust. The charge of deicide and forced conversions deepen resistance to Yeshua.
-- **Scriptural Misinterpretations**: Jews view Christian readings of Isaiah 53 (Israel as the servant) and Isaiah 7:14 (“alma” as “young woman,” not “virgin”) as mistranslations, rooted in the collective revelation at Sinai (Deuteronomy 5:3).
+- **Scriptural Misinterpretations**: Jews view Christian readings of Isaiah 53 (Israel as the servant) and Isaiah 7:14 (“alma” as “young woman,” where Christians read “virgin”) as mistranslations, rooted in the collective revelation at Sinai (Deuteronomy 5:3).
 
 Yet, the Tanakh’s promise of a Suffering Servant (Isaiah 53) and a new covenant (Jeremiah 31) points to Yeshua, whose first coming fulfilled spiritual redemption, with physical restoration to follow.
 
 ## What Happens When You Trust Yeshua?
 
-When you trust Yeshua as the Messiah, our Jewish identity is fulfilled, not forsaken:
+When you trust Yeshua as the Messiah, our Jewish identity is fulfilled:
 
 - **Forgiveness of Sins**: “The blood of Yeshua His Son cleanses us from all sin” (1 John 1:7). Yeshua’s sacrifice atones, fulfilling Leviticus 17:11’s requirement for blood.
 - **Covenant Heir**: “If you belong to Messiah, you are Abraham’s seed, heirs according to the promise” (Galatians 3:29). You remain part of G-d’s covenant with Israel.

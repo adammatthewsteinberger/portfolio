@@ -51,7 +51,7 @@ Here is where it gets particularly exciting and speculative from my personal per
 
 ## A Word of Encouragement
 
-While I personally believe that Messiah's return could be imminent, even possibly within our lifetime, I also acknowledge that "no one knows the day or the hour" (Matthew 24:36). My aim is not to set dates but to encourage readiness, vigilance, and devotion to Messiah. Every believer is encouraged to study Scripture prayerfully and arrive at their own understanding.
+While I personally believe that Messiah's return could be imminent, even possibly within our lifetime, I also acknowledge that "no one knows the day or the hour" (Matthew 24:36). My aim is to encourage readiness, vigilance, and devotion to Messiah, and I set no dates. Every believer is encouraged to study Scripture prayerfully and arrive at their own understanding.
 
 Regardless of your eschatological views, may we all live each day with the joyful anticipation of His coming, faithfully serving until He returns.
 

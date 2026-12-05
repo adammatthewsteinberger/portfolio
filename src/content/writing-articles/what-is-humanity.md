@@ -23,12 +23,12 @@ Being made in G-d’s image means we reflect something of who G-d is. That inclu
 
 ## Made Male and Female
 
-G-d created people as **male and female**, with both genders fully sharing in His image. This wasn’t an accident, it was His design. And He called it “very good.”
+G-d created people as **male and female**, with both genders fully sharing in His image. This was His design. And He called it “very good.”
 G-d also created **marriage** as a special relationship between one man and one woman, a partnership built for love, commitment, and the foundation of family.
 
 ## Designed for Purpose
 
-G-d didn’t just make us to exist, He made us for a purpose:
+G-d made us to exist, and He made us for a purpose:
 
 - **To be in relationship with Him**
 - **To care for His creation**
@@ -48,11 +48,11 @@ The result?
 - We seek identity in things that don’t last
 - We forget the One who made us
 
-Still, our **core value hasn’t changed**. We are **damaged by sin**, but not worthless. G-d still sees us, knows us, and loves us.
+Still, our **core value hasn’t changed**. We are **damaged by sin** and still carry worth. G-d still sees us, knows us, and loves us.
 
 ## Yeshua Shows Us True Humanity
 
-Yeshua, the Jewish Messiah, wasn’t just fully G-d. He was also **fully human**. And His life shows us what **real humanity** is supposed to look like.
+Yeshua, the Jewish Messiah, was fully G-d. He was also **fully human**. And His life shows us what **real humanity** is supposed to look like.
 
 - He loved people deeply
 - He cared for the poor and outcast
@@ -64,7 +64,7 @@ Yeshua is the perfect example of what it means to be human. And more than that: 
 
 ## A New Identity Through Faith
 
-When we believe in Yeshua, we don’t just get forgiven. We get **recreated**. The Bible says:
+When we believe in Yeshua, we get forgiven, and we get **recreated**. The Bible says:
 
 > “If anyone is in Messiah, they are a new creation.” _(2 Corinthians 5:17)_
 
@@ -79,11 +79,11 @@ We were made for **glory**, and through Yeshua, that glory is being restored.
 
 ## Embracing Our Limits
 
-One important truth the Bible teaches is that **being human means having limits**. We can’t do everything. We get tired, we need help, we make mistakes. That’s not a flaw, it’s how G-d made us.
+One important truth the Bible teaches is that **being human means having limits**. We can’t do everything. We get tired, we need help, we make mistakes. That is how G-d made us.
 
 In today’s world, some people try to overcome those limits through technology or self-reinvention. But the Bible tells us:
 **Real strength comes from depending on G-d.**
-Our limits are there to draw us closer to Him, not to be erased.
+Our limits are there to draw us closer to Him.
 
 ## Equal Value, Beautiful Differences
 
@@ -91,7 +91,7 @@ In G-d’s family, there is **unity and diversity**. The Apostle Paul wrote:
 
 > “There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Messiah Yeshua.” _(Galatians 3:28)_
 
-This doesn’t mean our differences disappear. It means our identity in Messiah comes first. Everyone who belongs to Him is **equally loved, equally valued, and uniquely gifted**.
+Our differences remain, and our identity in Messiah comes first. Everyone who belongs to Him is **equally loved, equally valued, and uniquely gifted**.
 
 ## Final Thoughts
 
@@ -99,7 +99,7 @@ To be human is a gift.
 To be human is to be **made in G-d’s image**.
 But we are also broken, and that’s why we need a Savior.
 
-Through **Yeshua the Messiah**, we are not just forgiven; we are made whole. He shows us what humanity was meant to be. And when we follow Him, we begin to become more like Him: more fully alive, more fully human.
+Through **Yeshua the Messiah**, we are forgiven, and we are made whole. He shows us what humanity was meant to be. And when we follow Him, we begin to become more like Him: more fully alive, more fully human.
 
 > “See what kind of love the Father has given us, that we should be called children of G-d, and that is what we are!”
 > _(1 John 3:1)_

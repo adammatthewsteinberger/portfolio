@@ -12,7 +12,7 @@ Did G-d create the universe and then step away?
 Or is He still active, present, and involved in what’s going on?
 
 The Bible tells us something beautiful:
-**G-d didn’t just create the world, He still holds it together, cares for it, and is guiding it with love and purpose.**
+**G-d created the world, and He still holds it together, cares for it, and is guiding it with love and purpose.**
 
 This idea is called **providence**, and it means that the G-d who made everything is still deeply involved in it, including in your life.
 
@@ -22,7 +22,7 @@ In the opening chapters of Genesis, we see a G-d who **speaks creation into exis
 
 > “G-d saw all that He had made, and it was very good.” _(Genesis 1:31)_
 
-G-d didn’t create by accident or out of boredom. He created everything **with purpose, design, and intention**. He set boundaries for nature, gave people responsibilities, and designed a world full of order and beauty.
+G-d created everything **with purpose, design, and intention**. He set boundaries for nature, gave people responsibilities, and designed a world full of order and beauty.
 
 But when people tried to break those boundaries, wanting to be like G-d themselves, sin and death entered the picture. Even so, G-d’s goodness and purpose for His creation never disappeared.
 
@@ -38,31 +38,31 @@ The Bible is filled with stories and teachings that show how G-d continues to wo
 ### 2. **G-d holds everything together**
 
 > “All things were created through Him and for Him... and in Him all things hold together.” _(Colossians 1:16-17)_
-> Yeshua, the Messiah, is not just our Savior, He is the one who **sustains** the entire universe.
+> Yeshua, the Messiah, is our Savior, and He is the one who **sustains** the entire universe.
 
 ### 3. **G-d works for our good**
 
 > “In all things G-d works for the good of those who love Him...” _(Romans 8:28)_
-> This doesn’t mean everything is easy or painless, but it does mean that **nothing is wasted** in the hands of G-d. He is working for our growth, our joy, and our hope.
+> Life can be hard and painful, and still **nothing is wasted** in the hands of G-d. He is working for our growth, our joy, and our hope.
 
 ### 4. **G-d provides for our needs**
 
 > “Look at the birds of the air... your heavenly Father feeds them. Are you not much more valuable than they?” _(Matthew 6:26)_
-> G-d knows your needs and cares for you **personally**. His providence is not just global, it’s also **deeply personal**.
+> G-d knows your needs and cares for you **personally**. His providence is global, and it is also **deeply personal**.
 
 ### 5. **G-d is near to the brokenhearted**
 
 > “The L-RD is near to all who call on Him... He upholds all who fall.” _(Psalm 145:14-21)_
-> G-d is not far off. He lifts up the weary, satisfies the hungry, and **draws near to those who seek Him**.
+> G-d is near. He lifts up the weary, satisfies the hungry, and **draws near to those who seek Him**.
 
 ## What Christians Have Believed
 
 Throughout history, believers have celebrated G-d as both **Creator** and **Sustainer**.
 
 - **Early thinkers** like Augustine and Aquinas taught that G-d is the source of all being, and that all creation reflects His nature and purpose.
-- **Martin Luther and John Calvin** emphasized that G-d not only created the world but continues to direct every moment of history for His glory. Calvin even called the universe “the theater of G-d’s glory.”
+- **Martin Luther and John Calvin** emphasized that G-d created the world and continues to direct every moment of history for His glory. Calvin even called the universe “the theater of G-d’s glory.”
 
-They agreed: **G-d is not passive. He is active, present, and wise beyond all our understanding.**
+They agreed: **G-d is active, present, and wise beyond all our understanding.**
 
 ## How It All Fits Together
 
@@ -77,24 +77,24 @@ G-d’s **Providence** is His ongoing care and direction over all of it.
 
 Even when things seem out of control, the Bible reminds us that **G-d never stops working**.
 
-We might not always understand **why** things happen, but we can trust **who** is in control.
+We can trust **who** is in control, even when we cannot see **why** things happen.
 
 ## What About Suffering and Limits?
 
 One of the hardest parts of life is pain: physical, emotional, spiritual. Why does a good and powerful G-d allow it?
 
-The Bible doesn’t give easy answers, but it does give **real hope**:
+The Bible gives no easy answers, and it gives **real hope**:
 
 - G-d can use suffering to draw us closer to Him.
-- Our limits (like weakness, time, or aging) are not flaws: they are **reminders of our need for G-d**.
-- The goal of life is not comfort: it’s **transformation**.
+- Our limits (like weakness, time, or aging) are **reminders of our need for G-d**.
+- The goal of life is **transformation**.
   We are being shaped for something far greater than this world.
 
 ## Final Thoughts
 
-G-d is not distant or indifferent. He is **the loving Creator who is still holding everything together**, including your life. He is wise, purposeful, and good.
+G-d is **the loving Creator who is still holding everything together**, including your life. He is wise, purposeful, and good.
 
-You are not here by accident. You were **created intentionally**, and your life is held by the same G-d who made the stars.
+You were **created intentionally**, and your life is held by the same G-d who made the stars.
 
 > “Cast all your cares on Him, because He cares for you.” _(1 Peter 5:7)_
 

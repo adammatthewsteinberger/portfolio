@@ -10,7 +10,7 @@ _"He was assigned a grave with the wicked, but he was with a rich man at his dea
 
 ## Dear Friend, Yeshua Is the Sinless Messiah
 
-Beloved, the claim that Yeshua of Nazareth lived a sinless life is not just bold, it’s the cornerstone of G-d’s redemptive plan. As Jewish people, we know the Tanakh’s teaching that “there is no one who does not sin” (1 Kings 8:46). Yet, Scripture also promises a Messiah unlike any other: perfectly righteous, bearing our sins. With love and certainty, we proclaim that **Yeshua is that sinless Messiah**, fulfilling the prophets’ words and offering salvation through His perfect life, death, and resurrection. Come, let’s explore this truth together.
+Beloved, the claim that Yeshua of Nazareth lived a sinless life is bold, and it is the cornerstone of G-d’s redemptive plan. As Jewish people, we know the Tanakh’s teaching that “there is no one who does not sin” (1 Kings 8:46). Yet, Scripture also promises a Messiah unlike any other: perfectly righteous, bearing our sins. With love and certainty, we proclaim that **Yeshua is that sinless Messiah**, fulfilling the prophets’ words and offering salvation through His perfect life, death, and resurrection. Come, let’s explore this truth together.
 
 ## The Tanakh’s Promise: A Righteous Messiah
 
@@ -36,7 +36,7 @@ Some claim Yeshua violated Torah, such as by healing on Shabbat. Yet, He never b
 
 ## Why Yeshua’s Sinlessness Matters
 
-Yeshua’s sinless life is no mere detail, it’s essential to His mission. The Torah demands unblemished sacrifices (Leviticus 22:20). Only a sinless Messiah could become the perfect Passover Lamb, bearing our sins:
+Yeshua’s sinless life is central to His mission. The Torah demands unblemished sacrifices (Leviticus 22:20). Only a sinless Messiah could become the perfect Passover Lamb, bearing our sins:
 
 > “The L-RD has laid on Him the iniquity of us all.” _(Isaiah 53:6)_
 

@@ -41,7 +41,7 @@ Yeshua’s ascension is the cornerstone of G-d’s plan:
 We honor your questions and answer with Scripture and love:
 
 - **“Isn’t the Messiah to rule on earth?”** Yes, and He will! Psalm 110 says He reigns “until” His enemies are defeated. Yeshua’s first coming atoned for sin; His return will bring the Messianic kingdom.
-- **“Is this a myth?”** The Jewish disciples, risking death, proclaimed what they saw. Their testimony, rooted in the Tanakh, reflects truth, not fiction.
+- **“Is this a myth?”** The Jewish disciples, risking death, proclaimed what they saw. Their testimony, rooted in the Tanakh, reflects truth.
 - **“Why so few witnesses?”** G-d often reveals wonders to chosen witnesses (e.g., Moses, Isaiah). The apostles, transformed by the ascension, became faithful proclaimers.
 
 ## The Call: Trust the Ascended Messiah

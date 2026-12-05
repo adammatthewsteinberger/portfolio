@@ -10,7 +10,7 @@ _"And if you belong to Messiah, then you are Abraham’s seed, heirs according t
 
 ## Dear Friend, Yeshua Fulfills Your Jewish Identity!
 
-Beloved, the question “Can someone be Jewish and believe in Yeshua?” touches the heart of identity and faith, stirring deep longing for truth. The Tanakh and New Covenant reveal that Jewish identity - rooted in ethnicity, culture, and G-d’s covenant - can be beautifully fulfilled through faith in Yeshua, the Messiah. With bold confidence and tender love, we proclaim: **Yeshua is Israel’s promised Savior, and trusting Him completes, not cancels, our Jewish heritage**. Let us explore this truth together, resting in the warmth of G-d’s grace and the certainty of His Word.
+Beloved, the question “Can someone be Jewish and believe in Yeshua?” touches the heart of identity and faith, stirring deep longing for truth. The Tanakh and New Covenant reveal that Jewish identity, rooted in ethnicity, culture, and G-d’s covenant, can be beautifully fulfilled through faith in Yeshua, the Messiah. With bold confidence and tender love, we proclaim: **Yeshua is Israel’s promised Savior, and trusting Him completes our Jewish heritage**. Let us explore this truth together, resting in the warmth of G-d’s grace and the certainty of His Word.
 
 ## The Tanakh’s Testimony: A Messiah for Israel
 
@@ -30,7 +30,7 @@ Dear friend, Yeshua is the fulfillment of G-d’s promises to Israel. The New Co
 - **Messianic Fulfillment**: Yeshua, born in Bethlehem (Matthew 2:1-6), suffered for our sins (1 Peter 2:24), and rose from the dead (Matthew 28:1-10), fulfilling Isaiah 53, Psalm 22, and more.
 - **New Covenant Mediator**: “This cup is the new covenant in My blood” (Luke 22:20), fulfilling Jeremiah 31:31-34 by offering forgiveness and a transformed heart.
 - **Salvation by Faith**: “By grace you have been saved through faith… it is the gift of G-d” (Ephesians 2:8-9). Faith in Yeshua reconciles Jews and Gentiles to G-d (Romans 3:29-30).
-- **Preserving Jewish Identity**: “If you belong to Messiah, you are Abraham’s seed” (Galatians 3:29). Faith in Yeshua makes you an heir of G-d’s promises to Israel, not an apostate.
+- **Preserving Jewish Identity**: “If you belong to Messiah, you are Abraham’s seed” (Galatians 3:29). Faith in Yeshua makes you an heir of G-d’s promises to Israel, a faithful Jew.
 
 Yeshua’s first followers were Jews who observed Torah practices like Shabbat and Passover while trusting Him (Acts 2:46, 21:20). Messianic Judaism continues this, blending Jewish liturgy with faith in Yeshua, proving you can be Jewish and believe in Him.
 
@@ -38,7 +38,7 @@ Yeshua’s first followers were Jews who observed Torah practices like Shabbat a
 
 With love, we acknowledge our Rabbinic Jewish brethren’s perspective. Rabbinic Judaism (Orthodox, Conservative and Reform) rejects Yeshua as the Messiah, citing unfulfilled prophecies like universal peace (Isaiah 11:1-9) and the rebuilding of the Temple. Maimonides’ principles emphasize a human, non-divine Messiah, viewing Yeshua’s divinity as incompatible with monotheism. The Talmud and historical tensions, including Christian persecution, reinforce this rejection, with groups like Jews for Yeshua seen as proselytizing. In Israel, Messianic Jews face social exclusion and legal challenges under the Law of Return, as belief in Yeshua is often deemed adherence to another faith.
 
-Yet, the Tanakh’s Suffering Servant (Isaiah 53) and new covenant promise (Jeremiah 31) point to Yeshua. His first coming fulfills the servant’s role, with His return to bring peace. The Tanakh declares, “No one can ransom another… but G-d will redeem my soul” (Psalm 49:7-8, 15), suggesting human efforts fall short. Yeshua’s sacrifice fulfills this need, offering redemption through faith (Romans 3:28).
+Yet the Tanakh’s Suffering Servant (Isaiah 53) and new covenant promise (Jeremiah 31) point to Yeshua. His first coming fulfills the servant’s role, with His return to bring peace. The Tanakh declares, “No one can ransom another… but G-d will redeem my soul” (Psalm 49:7-8, 15), suggesting human efforts fall short. Yeshua’s sacrifice fulfills this need, offering redemption through faith (Romans 3:28).
 
 ## What Happens When You Trust Yeshua?
 
@@ -55,7 +55,7 @@ You can continue observing Shabbat, Passover, or other traditions, seeing Yeshua
 
 Beloved, you can be Jewish and believe in Yeshua, embracing the Messiah who fulfills the Tanakh. With tender urgency, we invite you to trust Him. **Romans 10:9** promises, “If you confess with your mouth that Yeshua is L-RD and believe in your heart that G-d raised Him from the dead, you will be saved.”
 
-Open the Tanakh, read **Isaiah 53**, **Micah 5**, **Psalm 22**, **Jeremiah 31**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua does not abandon your Jewishness but completes it, fulfilling G-d’s promises to Abraham’s seed. Though you may face challenges from family or community, Yeshua’s love and the Ruach HaKodesh’s strength will sustain you.
+Open the Tanakh, read **Isaiah 53**, **Micah 5**, **Psalm 22**, **Jeremiah 31**. And ask the G-d of Israel to reveal His Messiah. Trusting Yeshua completes your Jewishness, fulfilling G-d’s promises to Abraham’s seed. Though you may face challenges from family or community, Yeshua’s love and the Ruach HaKodesh’s strength will sustain you.
 
 ## A Prayer to Trust Yeshua
 

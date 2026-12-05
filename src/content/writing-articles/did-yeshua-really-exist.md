@@ -14,7 +14,7 @@ Beloved, if you’re Jewish and wondering about Yeshua of Nazareth, or if you ca
 
 ## The Historical Evidence: Undeniable and Clear
 
-Yeshua of Nazareth lived in first-century Judea: this is a fact affirmed by secular and religious historians alike. His existence is not a matter of faith alone but of documented history.
+Yeshua of Nazareth lived in first-century Judea: this is a fact affirmed by secular and religious historians alike. His existence rests on documented history.
 
 **Non-Christian sources confirm Yeshua’s life.** Roman historian Tacitus records that “Christus” was executed under Pontius Pilate during Emperor Tiberius’ reign. Jewish historian Josephus describes Yeshua as a wise teacher who performed remarkable deeds and whose followers persisted after His death, even calling Him “the brother of James, the so-called Messiah.” The Talmud, though critical, acknowledges Yeshua’s execution and reputation as a miracle worker. These sources, written by non-believers, had no reason to invent Him.
 
@@ -49,7 +49,7 @@ We cherish our Rabbinic Jewish brothers and sisters and understand concerns abou
 
 ## The Martyrs’ Witness: Lives Given for Truth
 
-Yeshua’s Jewish disciples (Peter, James, John) saw Him die and rise. They faced torture and death rather than deny Him. Their transformed lives, from fear to boldness, testify to the reality of the risen Messiah. No one dies for a fabrication they know is false.
+Yeshua’s Jewish disciples (Peter, James, John) saw Him die and rise. They faced torture and death before they would deny Him. Their transformed lives, from fear to boldness, testify to the reality of the risen Messiah. No one dies for a fabrication they know is false.
 
 ## The Call: Trust Yeshua Today
 
