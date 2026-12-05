@@ -45,6 +45,22 @@ export const VIBEY_DISTRIBUTION = {
   docs: 'https://the-vibey-project.github.io/vibey/main/',
 } as const;
 
+/**
+ * A second MIT project outside the vibey family: its own repository and its own
+ * PyPI project (1.0.1 on 2026-11-30). It writes a book and builds the files
+ * Amazon KDP asks for, and runs on vibey-engine. Kept apart from the family
+ * list above so the one-repository, one-distribution description stays true.
+ */
+export const BOOK_PIPELINE = {
+  name: 'engineering-influence',
+  tagline: 'An idea in, a book you can read out, with a report on what passed',
+  description:
+    'Writes a complete non-fiction book or novel in ordered stages on a free local model, then builds the interior PDF, EPUB, covers, listing and quality report that Amazon KDP asks for. It resumes after a crash, caps its spending, checks Scripture quotations and factual claims, and leaves the reading to a person.',
+  repo: 'https://github.com/adammatthewsteinberger/engineering-influence',
+  pypi: 'https://pypi.org/project/engineering-influence/',
+  caseStudy: '/work/engineering-influence',
+} as const;
+
 const source = (dir: string): PackageLink[] => [{ label: 'Source', href: `${TREE}/${dir}` }];
 
 export const openSourcePackages: OpenSourcePackage[] = [

@@ -32,6 +32,7 @@ const timeline = [
   { year: 'Sep 2025–Aug 2026', label: 'The Vizius Group — Senior Azure & AI Development Engineer' },
   { year: 'Sep 2026', label: 'vibey 1.0.0 on PyPI — the conductor and the whole *loop family in one MIT-licensed distribution' },
   { year: 'Oct 2026', label: 'vibey-engine 4.2.0 — a local model runs the design interview and the build decomposition by default, hybrid dispatch for paid overflow, and the krypton apps' },
+  { year: 'Nov 2026', label: 'engineering-influence 1.0 on PyPI — an MIT-licensed pipeline that writes a book on a local model and builds the files KDP asks for' },
 ];
 
 const jsonLd = {
