@@ -6,6 +6,7 @@ import remarkGfm from 'remark-gfm';
 import rehypeHighlight from 'rehype-highlight';
 import MultipleCTAs from '@/components/MultipleCTAs';
 import ProseTable from '@/components/ProseTable';
+import rehypeDialogue from '@/lib/rehypeDialogue';
 import Link from 'next/link';
 import Icon from '@/components/Icon';
 
@@ -162,7 +163,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           <div className="bg-[var(--color-dark-card)] border border-[var(--color-dark-border)] rounded-xl p-6 md:p-10 article-body prose prose-invert max-w-none">
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}
-              rehypePlugins={[rehypeHighlight]}
+              rehypePlugins={[rehypeHighlight, rehypeDialogue]}
               components={{ table: ProseTable }}
             >
               {post.content}

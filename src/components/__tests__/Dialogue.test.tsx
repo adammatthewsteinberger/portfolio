@@ -1,4 +1,5 @@
 import { render, screen } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 import { describe, expect, it } from 'vitest';
 import Dialogue from '../Dialogue';
 import { dialogueText, teachingText } from '@/data/dialogue';
@@ -9,12 +10,24 @@ const sample = [
 ] as const;
 
 describe('Dialogue', () => {
-  it('labels the region and names each speaker', () => {
-    render(<Dialogue dialogue={[...sample]} label="Azure, explained" />);
-    expect(screen.getByRole('region', { name: 'Azure, explained' })).toBeInTheDocument();
+  it('starts collapsed under its label and names each speaker', () => {
+    const { container } = render(<Dialogue dialogue={[...sample]} label="Azure, explained" />);
+    const details = container.querySelector('details') as HTMLDetailsElement;
+    expect(details.open).toBe(false);
+    expect(screen.getByText('Azure, explained').tagName).toBe('SUMMARY');
     expect(screen.getByText('Feynman:')).toBeInTheDocument();
     expect(screen.getByText('Daniel:')).toBeInTheDocument();
-    expect(screen.getAllByRole('listitem')).toHaveLength(2);
+    expect(screen.getAllByRole('listitem', { hidden: true })).toHaveLength(2);
+  });
+
+  it('opens and closes with a click on the label', async () => {
+    const { container } = render(<Dialogue dialogue={[...sample]} label="Azure, explained" />);
+    const details = container.querySelector('details') as HTMLDetailsElement;
+    const user = userEvent.setup();
+    await user.click(screen.getByText('Azure, explained'));
+    expect(details.open).toBe(true);
+    await user.click(screen.getByText('Azure, explained'));
+    expect(details.open).toBe(false);
   });
 });
 

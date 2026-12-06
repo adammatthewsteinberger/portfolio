@@ -8,6 +8,7 @@ import Link from 'next/link';
 import MultipleCTAs from '@/components/MultipleCTAs';
 import ListenToThis from '@/components/ListenToThis';
 import ProseTable from '@/components/ProseTable';
+import rehypeDialogue from '@/lib/rehypeDialogue';
 import SecondEditionNudge from '@/components/SecondEditionNudge';
 import type { Metadata } from 'next';
 import { OG_IMAGE } from '@/lib/seo';
@@ -112,7 +113,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
             <div className="bg-[var(--color-dark-card)] border border-[var(--color-dark-border)] rounded-xl p-6 md:p-8 article-body prose prose-invert max-w-none mb-8">
               <ReactMarkdown
                 remarkPlugins={[remarkGfm]}
-                rehypePlugins={[rehypeHighlight]}
+                rehypePlugins={[rehypeHighlight, rehypeDialogue]}
                 components={{ table: ProseTable }}
               >
                 {articleContent.content}
