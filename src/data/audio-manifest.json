@@ -1,1 +1,1490 @@
-{}
+{
+  "articles/can-a-chatbot-integrate-with-my-existing-systems": {
+    "bytes": 3144384,
+    "durationSec": 393,
+    "sha256": "034516ba49e43b43a33aeb95086b10f373679cd947813e5d0151635846aac196",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/can-a-chatbot-integrate-with-my-existing-systems.mp3"
+  },
+  "articles/can-ai-chatbots-give-incorrect-or-made-up-answers": {
+    "bytes": 2642304,
+    "durationSec": 330,
+    "sha256": "29daf67856ddba1da819b5f1dd54118aa82e13ea3f61b6a9f0477d3728339603",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/can-ai-chatbots-give-incorrect-or-made-up-answers.mp3"
+  },
+  "articles/can-chatbots-replace-human-roles-in-certain-tasks": {
+    "bytes": 3675264,
+    "durationSec": 459,
+    "sha256": "7880c4c7c4edfdbd89cfa7b3a37ec993123ffedc282fc5ffcbf49e135c7b256a",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/can-chatbots-replace-human-roles-in-certain-tasks.mp3"
+  },
+  "articles/can-chatbots-streamline-lead-generation-or-customer-onboarding": {
+    "bytes": 3652608,
+    "durationSec": 456,
+    "sha256": "3b38fde8d85fa412694ac302456a89549e4e389acb0cfff187a60bcaf68cb795",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/can-chatbots-streamline-lead-generation-or-customer-onboarding.mp3"
+  },
+  "articles/can-competitors-exploit-my-chatbots-knowledge-base": {
+    "bytes": 2931456,
+    "durationSec": 366,
+    "sha256": "7c13fb2825cf7c581b2a42818f1ed07c28ab12dff152b1aa527d6ae9d549472c",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/can-competitors-exploit-my-chatbots-knowledge-base.mp3"
+  },
+  "articles/how-can-a-chatbot-increase-revenue-or-reduce-costs": {
+    "bytes": 3581376,
+    "durationSec": 448,
+    "sha256": "e4c5c1e7b90b75a0bc383d6cbffc3dd1165cd4456bb011b0f252a2d3f646e60a",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/how-can-a-chatbot-increase-revenue-or-reduce-costs.mp3"
+  },
+  "articles/how-do-chatbots-understand-human-language": {
+    "bytes": 3865536,
+    "durationSec": 483,
+    "sha256": "cdd4c4582da4b3ff58614f92ec07077a98f14b6315605bad75104512831ff28b",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/how-do-chatbots-understand-human-language.mp3"
+  },
+  "articles/how-do-i-get-my-own-custom-ai-chatbot": {
+    "bytes": 2326656,
+    "durationSec": 291,
+    "sha256": "0450f8142ca215f4f3f69831a380662fa7568f57e99b0c3c77cd8a74ca0792ea",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/how-do-i-get-my-own-custom-ai-chatbot.mp3"
+  },
+  "articles/how-do-you-ensure-a-chatbot-gives-accurate-and-relevant-answers": {
+    "bytes": 2143488,
+    "durationSec": 268,
+    "sha256": "c0def228c175ef4129238d0bf12fe7ab4835e1f8e745ab61cfe92bea76c032e0",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/how-do-you-ensure-a-chatbot-gives-accurate-and-relevant-answers.mp3"
+  },
+  "articles/how-do-you-evaluate-a-chatbots-performance": {
+    "bytes": 3715584,
+    "durationSec": 464,
+    "sha256": "3d9cfa0be5b29cabfab3286b8b9a9111d5d2a09fca44e5d55325bef40b91fb2d",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/how-do-you-evaluate-a-chatbots-performance.mp3"
+  },
+  "articles/how-do-you-prevent-a-chatbot-from-giving-harmful-or-off-brand-responses": {
+    "bytes": 3086208,
+    "durationSec": 386,
+    "sha256": "e87eac5fce4fd73a150eee26f62a1a41a1ebd997676b08271191398ebe419ed6",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/how-do-you-prevent-a-chatbot-from-giving-harmful-or-off-brand-responses.mp3"
+  },
+  "articles/how-do-you-start-building-a-custom-ai-chatbot": {
+    "bytes": 3974976,
+    "durationSec": 497,
+    "sha256": "80f839b0a096352ab0ebbe3dc1660ea87f09e7d16310a676f69ea6385f655161",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/how-do-you-start-building-a-custom-ai-chatbot.mp3"
+  },
+  "articles/how-does-a-rag-chatbot-use-my-specific-data": {
+    "bytes": 2490048,
+    "durationSec": 311,
+    "sha256": "31d130082831a5b99a1c4c2557773d3ca5e847cba845929172e119206e2fe006",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/how-does-a-rag-chatbot-use-my-specific-data.mp3"
+  },
+  "articles/how-does-ai-learn-from-data": {
+    "bytes": 3594048,
+    "durationSec": 449,
+    "sha256": "8366e84f3890ca4b5f813d00325facbfd5a63ce9b75b42e267fda2d9ed8ee5db",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/how-does-ai-learn-from-data.mp3"
+  },
+  "articles/is-building-a-custom-chatbot-expensive-or-time-intensive": {
+    "bytes": 3112704,
+    "durationSec": 389,
+    "sha256": "9d63826f8d22300f89fcdd9369ba2950805f568508af75bad922bc774da36f43",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/is-building-a-custom-chatbot-expensive-or-time-intensive.mp3"
+  },
+  "articles/is-my-business-data-safe-when-using-a-chatbot": {
+    "bytes": 3208320,
+    "durationSec": 401,
+    "sha256": "de2dcc1b5687eb667df32e628159100219e9f0bca98f87cd676df8b77916d4d3",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/is-my-business-data-safe-when-using-a-chatbot.mp3"
+  },
+  "articles/is-my-business-ready-for-an-ai-chatbot": {
+    "bytes": 4151424,
+    "durationSec": 519,
+    "sha256": "e59003ca291428b205020c3892ecaf0d8e8fd6e48d2ae97ce55581b7f4b18cab",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/is-my-business-ready-for-an-ai-chatbot.mp3"
+  },
+  "articles/what-are-embeddings-and-how-do-they-help-chatbots": {
+    "bytes": 3769920,
+    "durationSec": 471,
+    "sha256": "f877e6276287475ff829a8afc473b820efd58a329991bc64718b428b035cb052",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-are-embeddings-and-how-do-they-help-chatbots.mp3"
+  },
+  "articles/what-are-the-different-types-of-ai-systems": {
+    "bytes": 4128000,
+    "durationSec": 516,
+    "sha256": "4c385c22f9add3470007583c574c70f791a2c718c22b6000894d9b9901e66bfa",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-are-the-different-types-of-ai-systems.mp3"
+  },
+  "articles/what-if-my-business-has-limited-content-or-data": {
+    "bytes": 3565248,
+    "durationSec": 446,
+    "sha256": "3e535d4b2c5a909f93b4dfe67d5d9c8b000d1875b1a6f8cb1230a6d7a677193a",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-if-my-business-has-limited-content-or-data.mp3"
+  },
+  "articles/what-industries-are-using-ai-chatbots-effectively": {
+    "bytes": 4144512,
+    "durationSec": 518,
+    "sha256": "9198b587a4cb2d1ff3463344c971744fbcd4c3dcee6f514d01217caa43219e55",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-industries-are-using-ai-chatbots-effectively.mp3"
+  },
+  "articles/what-is-a-chatbot-and-how-does-it-work": {
+    "bytes": 4302912,
+    "durationSec": 538,
+    "sha256": "f25d99d57535bd82b625a2fcdcc730caa9733768bee7b561d5c9309c2039bdcb",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-is-a-chatbot-and-how-does-it-work.mp3"
+  },
+  "articles/what-is-a-vector-database-and-why-is-it-used-in-rag": {
+    "bytes": 4257024,
+    "durationSec": 532,
+    "sha256": "0fb784a96c4ba95656afca9e8cee23f67a9abadde82fb77e6ac43b18da1c9e9a",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-is-a-vector-database-and-why-is-it-used-in-rag.mp3"
+  },
+  "articles/what-is-ai-really": {
+    "bytes": 4310208,
+    "durationSec": 539,
+    "sha256": "630b3e8fd7dc075bb0fee3c0a5bd4ca5e70688113e9a2137ae4a013079bc4723",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-is-ai-really.mp3"
+  },
+  "articles/what-is-prompt-engineering-and-why-is-it-important": {
+    "bytes": 3758208,
+    "durationSec": 470,
+    "sha256": "97e816d92e9454875cb84efa2ef2ae316d8c8a9ad1fa2620fc67b704b7e697c9",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-is-prompt-engineering-and-why-is-it-important.mp3"
+  },
+  "articles/what-is-retrieval-augmented-generation-rag": {
+    "bytes": 4118784,
+    "durationSec": 515,
+    "sha256": "ff10e7f1b610ba6ff88d5cd754a2cc3c0e5cc481fdd507056b4e36aaa5645f2c",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-is-retrieval-augmented-generation-rag.mp3"
+  },
+  "articles/what-makes-a-chatbot-valuable-for-businesses": {
+    "bytes": 3444096,
+    "durationSec": 430,
+    "sha256": "2e2c57a2346ffbb65b10b42d8a29f9d2d2140ac65a0719e45bc8e9475de8edf1",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-makes-a-chatbot-valuable-for-businesses.mp3"
+  },
+  "articles/what-should-i-consider-before-investing-in-a-custom-chatbot": {
+    "bytes": 3398016,
+    "durationSec": 425,
+    "sha256": "3113140631600fd6189f18bbc63626c4787c592b3d8f57baf7f1bd644ee8c159",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-should-i-consider-before-investing-in-a-custom-chatbot.mp3"
+  },
+  "articles/what-technologies-power-a-rag-chatbot": {
+    "bytes": 4409856,
+    "durationSec": 551,
+    "sha256": "37613e5c43d2643bd0e107c45b1b57311bfdb33b8bcb67b578e75ea45e8823cf",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/what-technologies-power-a-rag-chatbot.mp3"
+  },
+  "articles/whats-involved-in-working-with-an-expert-to-build-a-chatbot": {
+    "bytes": 4305024,
+    "durationSec": 538,
+    "sha256": "3bb97c47e228306aeec1ca282398caa5ca10c8f76a08c685e3fa91db7766c9e0",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/whats-involved-in-working-with-an-expert-to-build-a-chatbot.mp3"
+  },
+  "articles/whats-the-difference-between-ai-machine-learning-and-deep-learning": {
+    "bytes": 3400704,
+    "durationSec": 425,
+    "sha256": "b061c3b4a6a44a2340cd8bb8cf33fbc79a42a9789b7a6747a71ec95b30b1b5b0",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/whats-the-difference-between-ai-machine-learning-and-deep-learning.mp3"
+  },
+  "articles/why-do-some-chatbots-perform-better-than-others": {
+    "bytes": 3153024,
+    "durationSec": 394,
+    "sha256": "7c5986609ff6e81e548b0dfbdfb54b4c0fa83260946ced8c469eaf083fa564c3",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/why-do-some-chatbots-perform-better-than-others.mp3"
+  },
+  "articles/why-doesnt-ai-just-know-everything": {
+    "bytes": 3411264,
+    "durationSec": 426,
+    "sha256": "38851a0afac8b8c211d4c001a34df2639e12720631c86ce5b3a9bfed0240890f",
+    "url": "https://listenwithadam.matthewsteinberger.com/articles/why-doesnt-ai-just-know-everything.mp3"
+  },
+  "blog/5-critical-mistakes-businesses-make-implementing-ai-chatbots": {
+    "bytes": 5306304,
+    "durationSec": 663,
+    "sha256": "781c2472cccc0eb2df46d22608a73d98506228fc14b535e10c2de16d5dc5b1ad",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/5-critical-mistakes-businesses-make-implementing-ai-chatbots.mp3"
+  },
+  "blog/agent-benchmarks": {
+    "bytes": 1886976,
+    "durationSec": 236,
+    "sha256": "b080aadbe0619d72cf4964197d4d3501fbd42a812134e2f8a0cc0c3790c1ff05",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/agent-benchmarks.mp3"
+  },
+  "blog/agentic-ai-systems": {
+    "bytes": 2088192,
+    "durationSec": 261,
+    "sha256": "7b3f4dba1401c6e78bfcea63e97e5885caf723ee9145f835c6aa69879591f2a6",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/agentic-ai-systems.mp3"
+  },
+  "blog/agentic-coding-the-rise-of-code-agents": {
+    "bytes": 2289600,
+    "durationSec": 286,
+    "sha256": "d411fe4fb0ae13b5fbedd60a6ea27ab4d976614bd9d3e73922e920e8d1c20d26",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/agentic-coding-the-rise-of-code-agents.mp3"
+  },
+  "blog/agi-next-frontier": {
+    "bytes": 1035072,
+    "durationSec": 129,
+    "sha256": "7aabc3d905c9c56d563cb9838f1a158a11c0b2396baaee81268a168b907fe534",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/agi-next-frontier.mp3"
+  },
+  "blog/ai-agents-finance": {
+    "bytes": 964224,
+    "durationSec": 120,
+    "sha256": "ce17353413f976d76c13a61766e4a2f33d7cb4f4ea0c9207d2d05115d8f3b9b3",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-agents-finance.mp3"
+  },
+  "blog/ai-agents-in-production": {
+    "bytes": 1905216,
+    "durationSec": 238,
+    "sha256": "0e102fd5a35b7175b125dcc2bfe292edc162b562c67cb742f6b4871e11555f09",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-agents-in-production.mp3"
+  },
+  "blog/ai-agriculture": {
+    "bytes": 929088,
+    "durationSec": 116,
+    "sha256": "95be54eff71474cfc7f19b8827ff53b3e7efe02138c65a4e8bc099711ae45e1f",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-agriculture.mp3"
+  },
+  "blog/ai-chips-and-npus-beyond-hbm3e": {
+    "bytes": 1963776,
+    "durationSec": 245,
+    "sha256": "c024f6ae1247a0c46eb95337a06b93e85dc7202aa775314340246528363b0c10",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-chips-and-npus-beyond-hbm3e.mp3"
+  },
+  "blog/ai-climate-sustainability": {
+    "bytes": 982464,
+    "durationSec": 123,
+    "sha256": "689d81ee2d22ef072299ca0d417b27e0fd5c48d193902495310a4c1a86d9d304",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-climate-sustainability.mp3"
+  },
+  "blog/ai-climate-tech": {
+    "bytes": 1014528,
+    "durationSec": 127,
+    "sha256": "a09cbefbcee1d4328528be3e8c6ea0da91bcbaf7316d72fcca2c401a5bd6b751",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-climate-tech.mp3"
+  },
+  "blog/ai-competitive-intel": {
+    "bytes": 1099008,
+    "durationSec": 137,
+    "sha256": "65b9a03ade736339b7e85cb25351d1d08a9168e00332718004fc063475b2f99c",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-competitive-intel.mp3"
+  },
+  "blog/ai-compliance-regulation": {
+    "bytes": 1105536,
+    "durationSec": 138,
+    "sha256": "c8a9af7f54973c27d82f3107437d9f458a54a29a24da44e17e8566cdfc3b104c",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-compliance-regulation.mp3"
+  },
+  "blog/ai-content-authenticity": {
+    "bytes": 1742208,
+    "durationSec": 218,
+    "sha256": "27514f4058ffb632b205669d056ba0832410bfcb56f72ceb012952db8f060590",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-content-authenticity.mp3"
+  },
+  "blog/ai-creative-writing": {
+    "bytes": 913920,
+    "durationSec": 114,
+    "sha256": "bf4c65e4fff7b9a9f8bc52c166427c6441043bc8dac7546c0ccfec1d99f0017a",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-creative-writing.mp3"
+  },
+  "blog/ai-creativity-tools": {
+    "bytes": 1028160,
+    "durationSec": 128,
+    "sha256": "66cf188a45f46c0ac482b5e12efa121590c2302b784f35fe6fc10f6257e01adb",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-creativity-tools.mp3"
+  },
+  "blog/ai-creator-economy": {
+    "bytes": 1014144,
+    "durationSec": 127,
+    "sha256": "05095a44e186274c5d7b42b552f91b092d3e878b41e7484cb3fdf24eb733ef16",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-creator-economy.mp3"
+  },
+  "blog/ai-customer-experience": {
+    "bytes": 976320,
+    "durationSec": 122,
+    "sha256": "b110eafb34c457b6230f09a8fdaba2c960a57523f53ba6ebd2945655dfe17c2e",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-customer-experience.mp3"
+  },
+  "blog/ai-cybersecurity": {
+    "bytes": 871872,
+    "durationSec": 109,
+    "sha256": "fe85108397a9aa743705e65743d281e066d0dab504d29f5a769bd068e5a9ae8b",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-cybersecurity.mp3"
+  },
+  "blog/ai-edge": {
+    "bytes": 1830528,
+    "durationSec": 229,
+    "sha256": "146c69eb7e2dd884ad0e553dcea5baabe767eca6e39d683090c034233cc6e57c",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-edge.mp3"
+  },
+  "blog/ai-edge-computing": {
+    "bytes": 1840128,
+    "durationSec": 230,
+    "sha256": "217d305af86132770ad2d8f72166d30cedf62e64c0746de3c43ffe800392743c",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-edge-computing.mp3"
+  },
+  "blog/ai-education-admin": {
+    "bytes": 991104,
+    "durationSec": 124,
+    "sha256": "c149796f7e7f7678766ae1167b01b51482fccdd31b9790f41db482f5e532ee74",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-education-admin.mp3"
+  },
+  "blog/ai-education-training": {
+    "bytes": 928704,
+    "durationSec": 116,
+    "sha256": "3fd251a33be0aa692b2b42086a6000db4e44d6f3d2750dfc6fb13a37ca99e715",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-education-training.mp3"
+  },
+  "blog/ai-energy": {
+    "bytes": 943872,
+    "durationSec": 118,
+    "sha256": "b406e35607673ee51f6a12878aef89ecb9d934cbf1c0d54c0fa04746acff0c6e",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-energy.mp3"
+  },
+  "blog/ai-ethics-governance": {
+    "bytes": 924096,
+    "durationSec": 115,
+    "sha256": "d156430f3828ed31982d5fee00253b21f8cd25da716d14a21f5cb80fb7dbfbf8",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-ethics-governance.mp3"
+  },
+  "blog/ai-finance": {
+    "bytes": 971136,
+    "durationSec": 121,
+    "sha256": "8b06fcc783b6307afa5cf3614dbce7533b5381c29166fa8c3544a3bd874f5874",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-finance.mp3"
+  },
+  "blog/ai-finance-banking": {
+    "bytes": 974016,
+    "durationSec": 122,
+    "sha256": "a2c10ded4d93f5848286082f316eae3682afe8784f08f396342a860b750ef694",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-finance-banking.mp3"
+  },
+  "blog/ai-future-of-work": {
+    "bytes": 915840,
+    "durationSec": 114,
+    "sha256": "6e6999e68534d1234c35ea4a0088f2c684ba183b94a39e43f39c42f5f363514a",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-future-of-work.mp3"
+  },
+  "blog/ai-governance": {
+    "bytes": 970176,
+    "durationSec": 121,
+    "sha256": "998ec544461c83b7f2daa0129ef67cc61b449f267b03fb7a953b08d4a95d1867",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-governance.mp3"
+  },
+  "blog/ai-government-public-sector": {
+    "bytes": 967488,
+    "durationSec": 121,
+    "sha256": "0a6967c65144a03d39764bf5dd29e700af296b0e50bb735bea21e2e8d0b02e19",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-government-public-sector.mp3"
+  },
+  "blog/ai-hardware-beyond-gpus": {
+    "bytes": 1754880,
+    "durationSec": 219,
+    "sha256": "f595ac2ae5971f52c4dbd7334057003c3ca744b4477adad7860cf0bd2c1dce62",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-hardware-beyond-gpus.mp3"
+  },
+  "blog/ai-healthcare-diagnostics": {
+    "bytes": 928128,
+    "durationSec": 116,
+    "sha256": "52f78a46102cf533894beab7df3d12973c1c05df620b4e58697dcc2f212cffce",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-healthcare-diagnostics.mp3"
+  },
+  "blog/ai-healthcare-operations": {
+    "bytes": 942144,
+    "durationSec": 118,
+    "sha256": "205d5c74e7c1995a40269cbfaad46785583fb4c7fd5c3bfa4f477fff2e91c50f",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-healthcare-operations.mp3"
+  },
+  "blog/ai-human-collaboration": {
+    "bytes": 949440,
+    "durationSec": 119,
+    "sha256": "42eff431e5c424e3561c09dba8dcb846a78b6137262d68bc045702c942b47976",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-human-collaboration.mp3"
+  },
+  "blog/ai-human-resources": {
+    "bytes": 1038912,
+    "durationSec": 130,
+    "sha256": "6631ae59aae7c008ddf6c1022bcc61db2558655033958397fc3c2c59b6038a60",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-human-resources.mp3"
+  },
+  "blog/ai-insurance": {
+    "bytes": 915648,
+    "durationSec": 114,
+    "sha256": "d2140513fedf1aeda26736a4b62baed0bfc2258951118ed6e211b89f69f5753d",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-insurance.mp3"
+  },
+  "blog/ai-journalism": {
+    "bytes": 941184,
+    "durationSec": 118,
+    "sha256": "cd3da4c722b4826a17a099b664d23d506c6f993a6b673e7c7291ef86af50047a",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-journalism.mp3"
+  },
+  "blog/ai-knowledge-agents": {
+    "bytes": 948672,
+    "durationSec": 118,
+    "sha256": "6ba7a2d1c3608bc220bc33fc33e8b89127f3c2c616522bae8432d6a0de742f8e",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-knowledge-agents.mp3"
+  },
+  "blog/ai-knowledge-work-automation": {
+    "bytes": 989760,
+    "durationSec": 124,
+    "sha256": "de4ecfb1fd42bd3c51a5ba40e004778d610d98e309d82d2c29e195cf4d2e5985",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-knowledge-work-automation.mp3"
+  },
+  "blog/ai-legal-tech": {
+    "bytes": 974208,
+    "durationSec": 122,
+    "sha256": "8a3de1cd36a8deeefc958fc09b8f76bc68ab1faf97978bb324ee5433955c6d07",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-legal-tech.mp3"
+  },
+  "blog/ai-manufacturing": {
+    "bytes": 924864,
+    "durationSec": 116,
+    "sha256": "448ef5f51e9cd2fb5c82eec5630a37e667cf9a6a0f7b0fc841496ab97b5a6347",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-manufacturing.mp3"
+  },
+  "blog/ai-marketing-personalization": {
+    "bytes": 1043136,
+    "durationSec": 130,
+    "sha256": "7335e0e3e1abb65859a608b5c81702438144a3ff7f7d0d30c61cc028358a1ca0",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-marketing-personalization.mp3"
+  },
+  "blog/ai-middleware": {
+    "bytes": 1947072,
+    "durationSec": 243,
+    "sha256": "3171c165e371cd87554b106e9c72fc40776963812c155e76d07b187b65cabb52",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-middleware.mp3"
+  },
+  "blog/ai-music-audio": {
+    "bytes": 967296,
+    "durationSec": 121,
+    "sha256": "660b953c006606789201535cdc41c6115cdea7ff280e660b3be877b39b76c782",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-music-audio.mp3"
+  },
+  "blog/ai-nonprofits-socialgood": {
+    "bytes": 950784,
+    "durationSec": 119,
+    "sha256": "b684bf009935301a00744f4d1b64f4b0b634df98732813f5f7cd04feb741e24d",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-nonprofits-socialgood.mp3"
+  },
+  "blog/ai-operating-systems": {
+    "bytes": 1900032,
+    "durationSec": 237,
+    "sha256": "ece1b11313d9c22dde3c7f2587c7a461ca33bf3bd480f25ff2b2657b07a164cf",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-operating-systems.mp3"
+  },
+  "blog/ai-powered-attacks-and-security": {
+    "bytes": 994560,
+    "durationSec": 124,
+    "sha256": "c137a10e87fe49d59d01ed75096b0e2c2894e3ef20f38ef27181009390f58d74",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-powered-attacks-and-security.mp3"
+  },
+  "blog/ai-powered-ides": {
+    "bytes": 1065600,
+    "durationSec": 133,
+    "sha256": "11bd15a80b8b600317fe3cd5d0b0b7201e09e1c5e228a2205b5663ccefd0dc37",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-powered-ides.mp3"
+  },
+  "blog/ai-powered-search-engines": {
+    "bytes": 1820160,
+    "durationSec": 227,
+    "sha256": "48c37d08f3d15297797da488b2542adc8a3d7495f274079492567fef8e4423a0",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-powered-search-engines.mp3"
+  },
+  "blog/ai-powered-simulation": {
+    "bytes": 1600320,
+    "durationSec": 200,
+    "sha256": "7797a5275263964fa9f485b0229f30b19ccff5c53a1cad95252cdfd6f5ea0d91",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-powered-simulation.mp3"
+  },
+  "blog/ai-privacy": {
+    "bytes": 1501056,
+    "durationSec": 188,
+    "sha256": "b2e39ae2e80be3c9cac7de36294c62f7f40bf210c9a0914bc7442e4e5e4066b3",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-privacy.mp3"
+  },
+  "blog/ai-real-estate": {
+    "bytes": 1094784,
+    "durationSec": 137,
+    "sha256": "f0392d974e66b634555f462638cc758c6e1006bfe98e5d9ec7fcb6173aa1ce19",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-real-estate.mp3"
+  },
+  "blog/ai-regulation-2025": {
+    "bytes": 1155456,
+    "durationSec": 144,
+    "sha256": "1f406f55b74f5b4e6525e17f6792bd964defbf650bc53b8f1fd073f0998c5bd2",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-regulation-2025.mp3"
+  },
+  "blog/ai-retail-ecommerce": {
+    "bytes": 1003200,
+    "durationSec": 125,
+    "sha256": "5c76c7f872af6a0e10fe65aac099b21db92f387f2291f124803f809270033725",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-retail-ecommerce.mp3"
+  },
+  "blog/ai-safety-alignment": {
+    "bytes": 1579584,
+    "durationSec": 197,
+    "sha256": "2c4ee484d710ce3840e98eef70e3c5ad62ed8cdafd441a1bab74dd2198f3a714",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-safety-alignment.mp3"
+  },
+  "blog/ai-sales-enable": {
+    "bytes": 1011648,
+    "durationSec": 126,
+    "sha256": "bc665a63c93aca5d734c8a8f10916e7e6a54b6e5c8e29b9dd20852a07afc7b9e",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-sales-enable.mp3"
+  },
+  "blog/ai-search-vs-seo": {
+    "bytes": 1779072,
+    "durationSec": 222,
+    "sha256": "302249fb62003e31d72766734f4ca9fff84792ca0c22ece7f461940bc8ab23c3",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-search-vs-seo.mp3"
+  },
+  "blog/ai-security": {
+    "bytes": 1655616,
+    "durationSec": 207,
+    "sha256": "e3729704943ab0c780625ec2d945d19e57ca30dcc4cb887faa9abe884078ba0e",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-security.mp3"
+  },
+  "blog/ai-security-risks-every-business-owner-should-know-2025": {
+    "bytes": 7619328,
+    "durationSec": 952,
+    "sha256": "2f2d325f2634ed49255698dccf59e909d6193f22da490d670243b364c5affff4",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-security-risks-every-business-owner-should-know-2025.mp3"
+  },
+  "blog/ai-small-business": {
+    "bytes": 891648,
+    "durationSec": 111,
+    "sha256": "8a7c497a15ab2c8b946c4744afee3a07a9ab774b3b354cda25c523bca6a10182",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-small-business.mp3"
+  },
+  "blog/ai-supply-and-logistics": {
+    "bytes": 997248,
+    "durationSec": 125,
+    "sha256": "da87be1b0c035a2b8edd069eaf4d76991b8d469aa0998d6a4938c3f62946fe9a",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-supply-and-logistics.mp3"
+  },
+  "blog/ai-supply-chain": {
+    "bytes": 937152,
+    "durationSec": 117,
+    "sha256": "5b4d631546ceecfc180ac264fe3d774f4d76bd0264ecef01817821c3e22c1a23",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-supply-chain.mp3"
+  },
+  "blog/ai-transport-logistics": {
+    "bytes": 890496,
+    "durationSec": 111,
+    "sha256": "5812dd9a060a1c43826a0785979a45fcac45eeac55aa99419d467b7e91c6b9e2",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-transport-logistics.mp3"
+  },
+  "blog/ai-visual-arts": {
+    "bytes": 987456,
+    "durationSec": 123,
+    "sha256": "bda557d85d59f43663bc31af462edbd662e94726990c92842a1f04a82f5cf890",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ai-visual-arts.mp3"
+  },
+  "blog/astra-1-billion-users-and-why-the-knowledge-base-is-the-moat": {
+    "bytes": 1967232,
+    "durationSec": 246,
+    "sha256": "3090439df8a7ece1039be393fad6fd6991c16973748636edc14f02e4db894465",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/astra-1-billion-users-and-why-the-knowledge-base-is-the-moat.mp3"
+  },
+  "blog/autonomous-robotics-ai": {
+    "bytes": 1039680,
+    "durationSec": 130,
+    "sha256": "1e17ac98d2ab93cacd724a994ce309859c7f3a43dc3304972fc2f101b937a3d2",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/autonomous-robotics-ai.mp3"
+  },
+  "blog/aws-bedrock-agentcore": {
+    "bytes": 1078080,
+    "durationSec": 135,
+    "sha256": "15a7be5f26998d2d9a6d923d34bb619e317b569e7e3a0295dbbaa05646776022",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/aws-bedrock-agentcore.mp3"
+  },
+  "blog/calculating-real-roi-of-ai-chatbots-beyond-the-hype": {
+    "bytes": 7854720,
+    "durationSec": 982,
+    "sha256": "e55172de92bd3f975004ac46896754c81d397e9a6f387512e713bc1d12f8f2df",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/calculating-real-roi-of-ai-chatbots-beyond-the-hype.mp3"
+  },
+  "blog/chatbots-to-digital-twins": {
+    "bytes": 1022784,
+    "durationSec": 128,
+    "sha256": "8bca49c8169016c78e1db97776db9dc67cc65b49e7aba61315f09468701ecf93",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/chatbots-to-digital-twins.mp3"
+  },
+  "blog/chatgpt-vs-claude-vs-gemini-choosing-the-right-ai-for-your-business": {
+    "bytes": 7727040,
+    "durationSec": 966,
+    "sha256": "c973d017f318b6fd5311ed610912ea9d0a78ae14e0d32fbf79092eacceccb764",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/chatgpt-vs-claude-vs-gemini-choosing-the-right-ai-for-your-business.mp3"
+  },
+  "blog/claude-3-7-and-extended-thinking": {
+    "bytes": 2289024,
+    "durationSec": 286,
+    "sha256": "a01b99992077cdac1eaf313ee1caf9f7c293d042bc7626727ae812ac505de1df",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/claude-3-7-and-extended-thinking.mp3"
+  },
+  "blog/claude-fable-5-mythos-5-and-what-mythos-class-means-for-rag": {
+    "bytes": 1985088,
+    "durationSec": 248,
+    "sha256": "9b94a9e92aeb24f5a9ef19a3b75876fe83c4444f2d46507f89bb3f217c92a1fe",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/claude-fable-5-mythos-5-and-what-mythos-class-means-for-rag.mp3"
+  },
+  "blog/copilot-plus-pcs-the-new-standard": {
+    "bytes": 1643136,
+    "durationSec": 205,
+    "sha256": "7f98dbe2fc4ae88a84f5f9028410bc3b4191e20c0a4f248296a8443151882d48",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/copilot-plus-pcs-the-new-standard.mp3"
+  },
+  "blog/copilot-wars": {
+    "bytes": 1163904,
+    "durationSec": 145,
+    "sha256": "1e13d51c3259d537522b664f02e1ae14a48c1bb3927d44bb2ff7e8dfaa8dc75e",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/copilot-wars.mp3"
+  },
+  "blog/creative-suites-and-ai-video": {
+    "bytes": 1075584,
+    "durationSec": 134,
+    "sha256": "538977372d2376c65a41dffbf15cea9c2ca736fcae7404af9e67ed2a8d4d3b44",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/creative-suites-and-ai-video.mp3"
+  },
+  "blog/databricks-and-mcp": {
+    "bytes": 1744704,
+    "durationSec": 218,
+    "sha256": "fc4905a8b9cdc714537e2b1af3e32540296235c38a20e810b70006c4dfbf2318",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/databricks-and-mcp.mp3"
+  },
+  "blog/deepseek-v3-and-r1": {
+    "bytes": 1251840,
+    "durationSec": 156,
+    "sha256": "b5fc5b1ed2fe9725a4f0bffeeab6e746242e55831ca371e6eda31035dbd8fc5e",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/deepseek-v3-and-r1.mp3"
+  },
+  "blog/digital-twins-ai": {
+    "bytes": 1530816,
+    "durationSec": 191,
+    "sha256": "7ec30217fccf803605860040fc4d2c11f48bcc40558fc41658b5c260def973a3",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/digital-twins-ai.mp3"
+  },
+  "blog/enterprise-rag-stacks": {
+    "bytes": 1592640,
+    "durationSec": 199,
+    "sha256": "8886e2efb01bcfc05c349b7f21c95d7069415fea079a682b7229f96242844599",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/enterprise-rag-stacks.mp3"
+  },
+  "blog/ethics-of-ai-agents": {
+    "bytes": 947136,
+    "durationSec": 118,
+    "sha256": "4799ef75370248a51ec2e565b3abb0236401e72663824b0a1913d75535c4fea9",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/ethics-of-ai-agents.mp3"
+  },
+  "blog/federated-learning": {
+    "bytes": 1533696,
+    "durationSec": 192,
+    "sha256": "b6651cd189168925dea1869ef2f298e1cfda3cca13832986315f74b58e8cf976",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/federated-learning.mp3"
+  },
+  "blog/foundation-model-showdown-2025": {
+    "bytes": 1078464,
+    "durationSec": 135,
+    "sha256": "efa2839b3cdf242f3012cdb121388d1e71960a6f29d991a62c196142adfc587d",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/foundation-model-showdown-2025.mp3"
+  },
+  "blog/generative-video-2025": {
+    "bytes": 1246080,
+    "durationSec": 156,
+    "sha256": "25a95ddce6cf3c267845cd147fe801a604baab7de853ef4c60c88c1d58e673fa",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/generative-video-2025.mp3"
+  },
+  "blog/google-veo3-from-creative-toy-to-enterprise-tool": {
+    "bytes": 1572096,
+    "durationSec": 196,
+    "sha256": "da07835b38ac374d9bde37304944cdf60b9d59f9c10332461466a1ed7ef455b5",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/google-veo3-from-creative-toy-to-enterprise-tool.mp3"
+  },
+  "blog/gpt-5-and-gpt-oss-what-they-mean-for-business-ai": {
+    "bytes": 2186304,
+    "durationSec": 273,
+    "sha256": "7a35ab468e87bbbe684b4d7514435d5a520527fb262f81b9fc8e5ded55e0bd66",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/gpt-5-and-gpt-oss-what-they-mean-for-business-ai.mp3"
+  },
+  "blog/hbm3e-and-the-new-ai-hardware-bottleneck": {
+    "bytes": 2630400,
+    "durationSec": 329,
+    "sha256": "40275bf3eacd4ecedbfec563953f7ab640bea1532ba35e3b95f0ed4693dc88de",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/hbm3e-and-the-new-ai-hardware-bottleneck.mp3"
+  },
+  "blog/langgraph-open-source-agent-framework": {
+    "bytes": 1792320,
+    "durationSec": 224,
+    "sha256": "94c5a0f37addd3eb4d1aaec28431695fbceca48cd766047799b433e9f28ab99d",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/langgraph-open-source-agent-framework.mp3"
+  },
+  "blog/mcp-became-the-rest-of-agents-safely-exposing-a-legacy-system": {
+    "bytes": 3038976,
+    "durationSec": 380,
+    "sha256": "646f3bfaedd7850cbcc7a23e635701d8252a4e6afe22b0890dd3222f59df8535",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/mcp-became-the-rest-of-agents-safely-exposing-a-legacy-system.mp3"
+  },
+  "blog/memory-and-context-windows": {
+    "bytes": 1827648,
+    "durationSec": 228,
+    "sha256": "205d9fef301f505678b67233d9a71ee8bc43e2c8447c473c1e8374ac3c1a0c3e",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/memory-and-context-windows.mp3"
+  },
+  "blog/meta-llama-31-32-and-the-next-llama": {
+    "bytes": 1356672,
+    "durationSec": 170,
+    "sha256": "ebb5e2eb99a1cde68f81a2fe14f2eee2c2f44df223bfc5c781f5ced624ee3322",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/meta-llama-31-32-and-the-next-llama.mp3"
+  },
+  "blog/microsoft-autogen": {
+    "bytes": 1731072,
+    "durationSec": 216,
+    "sha256": "d3032b4c697e68658f3a478675badaec9b1f82256e1b93a233fb1de451f0f51b",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/microsoft-autogen.mp3"
+  },
+  "blog/microsoft-foundry-build-2026-what-changes-for-azure-architects": {
+    "bytes": 2358912,
+    "durationSec": 295,
+    "sha256": "37245d952d784c790debe837ed11f05acd1cd3eb3f3d722df70725a72263cf41",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/microsoft-foundry-build-2026-what-changes-for-azure-architects.mp3"
+  },
+  "blog/multilingual-ai-future": {
+    "bytes": 1035264,
+    "durationSec": 129,
+    "sha256": "76821c40c0d291ccf551b6460cc8e801053a4a4964384677ce868f4fc7a068e5",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/multilingual-ai-future.mp3"
+  },
+  "blog/multimodal-search": {
+    "bytes": 1668864,
+    "durationSec": 209,
+    "sha256": "694ec957d36d6bbb245367f3d61b77c286a53cdd08cef388a068533777468aad",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/multimodal-search.mp3"
+  },
+  "blog/multimodal-workflows": {
+    "bytes": 1836672,
+    "durationSec": 230,
+    "sha256": "55aea3c26e45c989667a7cbd1dbb58945ef79ceba010d3011f00bb6205998244",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/multimodal-workflows.mp3"
+  },
+  "blog/neurosymbolic-ai": {
+    "bytes": 1674048,
+    "durationSec": 209,
+    "sha256": "23f85529dfd317d1f1f5f1514e50051e863077f7f1922c28ccec6ee60a709915",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/neurosymbolic-ai.mp3"
+  },
+  "blog/on-device-ai-why-local-matters-again": {
+    "bytes": 2102592,
+    "durationSec": 263,
+    "sha256": "7a07e0f8c9be8665f6a50639025a6ecb0c9d11d0cf409953e4d2b8a877d1d50c",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/on-device-ai-why-local-matters-again.mp3"
+  },
+  "blog/open-source-ai-business": {
+    "bytes": 1126464,
+    "durationSec": 141,
+    "sha256": "cd8c2d2158c2534f11b39ac3d393d2be243ff9847fb7a71a76fe5d7326c03866",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/open-source-ai-business.mp3"
+  },
+  "blog/open-weight-models-enterprise": {
+    "bytes": 924864,
+    "durationSec": 116,
+    "sha256": "4a03b42814a38352386e28dcf3ac64e05bfa7e90789b0fbae3a3d39d069463c6",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/open-weight-models-enterprise.mp3"
+  },
+  "blog/personal-ai-assistants": {
+    "bytes": 990144,
+    "durationSec": 124,
+    "sha256": "dd6e93553e149fec27143bd49ee8dbff9713f8d8186897932f1322be6afe705d",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/personal-ai-assistants.mp3"
+  },
+  "blog/quantum-ai": {
+    "bytes": 1617216,
+    "durationSec": 202,
+    "sha256": "3d2fadf8f0dc43e74e06ce2fbfed3a757c1c588ab2146d9e62934e20bb6d5adb",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/quantum-ai.mp3"
+  },
+  "blog/rag-2-0-why-retrieval-got-an-upgrade": {
+    "bytes": 2330304,
+    "durationSec": 291,
+    "sha256": "af06aaa2d82ccbd65eae8344f4844a6abdf549fd870a024a92c4680177cf34f2",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/rag-2-0-why-retrieval-got-an-upgrade.mp3"
+  },
+  "blog/rag-vs-fine-tuning-which-approach-is-right-for-your-business": {
+    "bytes": 6439104,
+    "durationSec": 805,
+    "sha256": "04537911d42ae8d3157b1462003729a32aa64937b051a8e97937d74049729dfe",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/rag-vs-fine-tuning-which-approach-is-right-for-your-business.mp3"
+  },
+  "blog/realtime-multimodal-ai": {
+    "bytes": 1712448,
+    "durationSec": 214,
+    "sha256": "05a1e005103ecdbd79ba913bf4ad4ab49f89afcb98cefe90cf8a9dee957421d3",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/realtime-multimodal-ai.mp3"
+  },
+  "blog/realtime-voice-the-end-of-phone-trees": {
+    "bytes": 1980864,
+    "durationSec": 248,
+    "sha256": "731d4ccf76f68f581928e7c84c9d91cbe840eaba7bead76b7c8f5419faedff95",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/realtime-voice-the-end-of-phone-trees.mp3"
+  },
+  "blog/rise-of-slms": {
+    "bytes": 1573056,
+    "durationSec": 197,
+    "sha256": "3b258404395a785a0c9945881728c1990760dd590d819476467771e524853f6f",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/rise-of-slms.mp3"
+  },
+  "blog/small-language-models-slms": {
+    "bytes": 1670400,
+    "durationSec": 209,
+    "sha256": "439f539d960a67068fd12ee06ce870e49b1281c33b11b120cb1f42b58ff3dc43",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/small-language-models-slms.mp3"
+  },
+  "blog/synthetic-agents": {
+    "bytes": 1562304,
+    "durationSec": 195,
+    "sha256": "bb7ecd5bf732f9f34acc0397b19c79a1d118bd45facd2bbf10d4ac598d7945c8",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/synthetic-agents.mp3"
+  },
+  "blog/synthetic-data-boom": {
+    "bytes": 1771584,
+    "durationSec": 221,
+    "sha256": "4699c1ae945afb69cdf2a08fab6c7ea085da121cdd8df30db6e7ad61f712f2c1",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/synthetic-data-boom.mp3"
+  },
+  "blog/synthetic-data-training": {
+    "bytes": 966336,
+    "durationSec": 121,
+    "sha256": "ee50b0b203839bbbf4ed016ba72f8461f42fe821c51e350eaa95345f591c6060",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/synthetic-data-training.mp3"
+  },
+  "blog/text-to-video-models-sora-luma-runway-kling": {
+    "bytes": 1078848,
+    "durationSec": 135,
+    "sha256": "42af6cc4984aa86d5b61bd3ccbc83f65b336ee1ef91f447dec179c163c87368c",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/text-to-video-models-sora-luma-runway-kling.mp3"
+  },
+  "blog/vibe-coding-vs-agentic-engineering-what-security-first-scrum-looks-like-in-2026": {
+    "bytes": 3110208,
+    "durationSec": 389,
+    "sha256": "175a4b7a5a7551883e567277ccb40e96474be6334b74f5d5455f0aed20cbeac9",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/vibe-coding-vs-agentic-engineering-what-security-first-scrum-looks-like-in-2026.mp3"
+  },
+  "blog/voice-speech-ai": {
+    "bytes": 942336,
+    "durationSec": 118,
+    "sha256": "27ef4ac93d6ff5a1f9fc166e4b98a987e438df449d2e87f61d10964fcd85e555",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/voice-speech-ai.mp3"
+  },
+  "blog/why-mcp-is-becoming-the-backbone-of-ai-agents": {
+    "bytes": 4488000,
+    "durationSec": 561,
+    "sha256": "df4e4726fb0cba3cb861e01999b510896205b27f8f211e31b87cdfefa5dc4fd9",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/why-mcp-is-becoming-the-backbone-of-ai-agents.mp3"
+  },
+  "blog/xai-grok-3-and-4": {
+    "bytes": 1136832,
+    "durationSec": 142,
+    "sha256": "7e098abce7bf24dfa20bc3d04996d3df47df9f7eb354011b4603fffd8e004778",
+    "url": "https://listenwithadam.matthewsteinberger.com/blog/xai-grok-3-and-4.mp3"
+  },
+  "essays/ai-and-the-image-of-god": {
+    "bytes": 4957056,
+    "durationSec": 620,
+    "sha256": "55a3d4e0db15b17482b93f44a3fb8f64623519cc57ea628e687ccd4a30c04fa5",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/ai-and-the-image-of-god.mp3"
+  },
+  "essays/ai-consciousness-and-souls": {
+    "bytes": 6194304,
+    "durationSec": 774,
+    "sha256": "723d196272c5f33f7c917df45b4d06d4fbdee65f88ec32ae3691d480d0841c08",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/ai-consciousness-and-souls.mp3"
+  },
+  "essays/american-individualism-and-body-of-christ": {
+    "bytes": 4144704,
+    "durationSec": 518,
+    "sha256": "9acf8dd78fa5a218600ff3bb3b14faa5f8947581fb0063b42fc9a76ff3ba34e3",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/american-individualism-and-body-of-christ.mp3"
+  },
+  "essays/anxiety-and-trust-in-god": {
+    "bytes": 5285184,
+    "durationSec": 661,
+    "sha256": "c1ba4ee73e58661a03d61c2ac8ce73c0a515b715386242e099c5de47c1f9bb6b",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/anxiety-and-trust-in-god.mp3"
+  },
+  "essays/api-design-lordship": {
+    "bytes": 6958848,
+    "durationSec": 870,
+    "sha256": "9ae699e5a373ea20cc543eab49341b19a318abba5e898024d2d8dbcf18def525",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/api-design-lordship.mp3"
+  },
+  "essays/apollo-program-and-dominion": {
+    "bytes": 4637184,
+    "durationSec": 580,
+    "sha256": "10782dac0d3f62be669769e67df7315a6cdb8f13dd9525312c5c298febabfaf8",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/apollo-program-and-dominion.mp3"
+  },
+  "essays/arrival-heptapods-language": {
+    "bytes": 6592512,
+    "durationSec": 824,
+    "sha256": "e1636debcefea1bb311fb993afa3a1e8579de56d1967e60daa7a23b046692d3e",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/arrival-heptapods-language.mp3"
+  },
+  "essays/asimovs-laws-moral-absolutes": {
+    "bytes": 7125120,
+    "durationSec": 891,
+    "sha256": "722ad0aae16639612e65b0976b015c51dc9298f6907d200dc008cd56f5ede88d",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/asimovs-laws-moral-absolutes.mp3"
+  },
+  "essays/autism-and-faith": {
+    "bytes": 1553856,
+    "durationSec": 194,
+    "sha256": "cc570415153cbcdf2ff6c8c498d436db30d4bcccaf7e686eb1de9ff6613ecccf",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/autism-and-faith.mp3"
+  },
+  "essays/autism-diagnosis-identity": {
+    "bytes": 4652160,
+    "durationSec": 581,
+    "sha256": "fdb65343827db2dd6a4548908af23198d1f9aeba939d3e79381e70101ba64cb2",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/autism-diagnosis-identity.mp3"
+  },
+  "essays/babel-fish-translation": {
+    "bytes": 4403904,
+    "durationSec": 550,
+    "sha256": "b030a17d06581f6153aa1ce2f6f33277b986f827f0ed920f60401195d2f905f4",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/babel-fish-translation.mp3"
+  },
+  "essays/bandwidth-limitations-incarnation": {
+    "bytes": 3202560,
+    "durationSec": 400,
+    "sha256": "3735e40e421f27fe0cc4c61860e98cabe073822230baabe3584b3b54e660e64d",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/bandwidth-limitations-incarnation.mp3"
+  },
+  "essays/blockchain-covenant-immutability": {
+    "bytes": 5296320,
+    "durationSec": 662,
+    "sha256": "715cc3788e6f7b14d2d7b95820bb27cf07530fd318c4a757cc516d611847d001",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/blockchain-covenant-immutability.mp3"
+  },
+  "essays/book-of-ecclesiastes-and-meaning": {
+    "bytes": 5301696,
+    "durationSec": 663,
+    "sha256": "7eb7b6eda2216c1f74a8e84923d69be895f53bdb19e6cf2675d6cfaa0cc4fa88",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/book-of-ecclesiastes-and-meaning.mp3"
+  },
+  "essays/caching-memory-witness": {
+    "bytes": 6367488,
+    "durationSec": 796,
+    "sha256": "460e630c08fbcf486341c628c4b6e56d0c0faf41d9b3d65ef14a2b1e87b63c1b",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/caching-memory-witness.mp3"
+  },
+  "essays/childhoods-end-transcendence": {
+    "bytes": 6305088,
+    "durationSec": 788,
+    "sha256": "18e32961ccc85ff1cfd7b48ccefbd424dec9860106cd9591578e4e208f544a76",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/childhoods-end-transcendence.mp3"
+  },
+  "essays/code-comments-and-tradition": {
+    "bytes": 6930048,
+    "durationSec": 866,
+    "sha256": "f928e135505005785e8a446a930cd28a546a896c3476d83d2ee90a5c162d81c3",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/code-comments-and-tradition.mp3"
+  },
+  "essays/compression-algorithms-gospel": {
+    "bytes": 5680896,
+    "durationSec": 710,
+    "sha256": "7978553791651b98771c2b28b9b1e4c79698440d24a046bfe7a8b591eec5bf9e",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/compression-algorithms-gospel.mp3"
+  },
+  "essays/cosmic-microwave-background-general-revelation": {
+    "bytes": 5224320,
+    "durationSec": 653,
+    "sha256": "14864910936e08d365450be9e444543a4dffefac5fb577ccdb16e18cbee8d294",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/cosmic-microwave-background-general-revelation.mp3"
+  },
+  "essays/cosmic-speed-limit-divine-patience": {
+    "bytes": 4306176,
+    "durationSec": 538,
+    "sha256": "3cf4efe22751963d9f909146e9dff182022506206f4b2abfbe6efa4890f30d97",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/cosmic-speed-limit-divine-patience.mp3"
+  },
+  "essays/cosmological-argument": {
+    "bytes": 6007296,
+    "durationSec": 751,
+    "sha256": "fb333b16cb63dfee39dd6108cf743543c9b4f921b85e686beac88d82f80284fa",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/cosmological-argument.mp3"
+  },
+  "essays/dark-matter-faith": {
+    "bytes": 6596928,
+    "durationSec": 825,
+    "sha256": "ac803d01374655245840173d8405a4c3dc9bab53406b508d576624e0622afd38",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/dark-matter-faith.mp3"
+  },
+  "essays/debugging-sin-patterns": {
+    "bytes": 6606528,
+    "durationSec": 826,
+    "sha256": "52fcf7a0fe10b10ccedefabd8c2b8cd96dfde56ed34aaede8822e1ae18cf460a",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/debugging-sin-patterns.mp3"
+  },
+  "essays/docker-containers-and-holiness": {
+    "bytes": 6226176,
+    "durationSec": 778,
+    "sha256": "f547b73043891f77768e742cc3e223fd0fc16bb98bd4131022195a79a8eb4df0",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/docker-containers-and-holiness.mp3"
+  },
+  "essays/dune-and-prescience": {
+    "bytes": 2882304,
+    "durationSec": 360,
+    "sha256": "f5f3a9e1364d5d9a56f1e7301582dfd2bcbb445ce9e2fa13507776feb9dba80c",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/dune-and-prescience.mp3"
+  },
+  "essays/emoji-communication-incarnation": {
+    "bytes": 6338688,
+    "durationSec": 792,
+    "sha256": "ac6a974029e56c44872210c25c4eab8d0d5a3b56f0c63578f7624dc7861e7b69",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/emoji-communication-incarnation.mp3"
+  },
+  "essays/entropy-and-fall": {
+    "bytes": 5803392,
+    "durationSec": 725,
+    "sha256": "a8c7aa7cf6aff725d8ad8076e441135cd93b6a0b8359a267c87d3c7a3f8baa0e",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/entropy-and-fall.mp3"
+  },
+  "essays/executive-dysfunction-sabbath": {
+    "bytes": 6210432,
+    "durationSec": 776,
+    "sha256": "8629a60e4c9f457a9e592fe9aaa3ce285bd36b1876fc510a10b192a9c1773a39",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/executive-dysfunction-sabbath.mp3"
+  },
+  "essays/executive-function-and-spiritual-disciplines": {
+    "bytes": 4240320,
+    "durationSec": 530,
+    "sha256": "6f4605202f4eda3e2f21cf98d5fef5b71db74cdbd4ec800d42772b0520129f1d",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/executive-function-and-spiritual-disciplines.mp3"
+  },
+  "essays/expanse-and-tribalism": {
+    "bytes": 5321472,
+    "durationSec": 665,
+    "sha256": "90fc0445850bb802d38b38c04489f491ab7544d3fbbef8714e9fc3a76764e956",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/expanse-and-tribalism.mp3"
+  },
+  "essays/eye-contact-and-incarnation": {
+    "bytes": 3720576,
+    "durationSec": 465,
+    "sha256": "d24631d8eb597d898048758a195755c33da2a66315b25ad1bbcab067c682d5ba",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/eye-contact-and-incarnation.mp3"
+  },
+  "essays/fermi-paradox-and-uniqueness": {
+    "bytes": 4955328,
+    "durationSec": 619,
+    "sha256": "66cbdb85738f114d065b6fdc355d5ec1bd5b2ba64fadfacc0b34cfe8dd1a7c06",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/fermi-paradox-and-uniqueness.mp3"
+  },
+  "essays/fine-tuning-argument": {
+    "bytes": 4246080,
+    "durationSec": 531,
+    "sha256": "1a5825c006682493ae90457804d7a1a8802e258aff715d5b509e1e93e3f6a58c",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/fine-tuning-argument.mp3"
+  },
+  "essays/foundation-and-psychohistory": {
+    "bytes": 4324416,
+    "durationSec": 540,
+    "sha256": "75b309268959f8b7654e0c5ab03ff814f19721a2d29094797747885bbb5c0f12",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/foundation-and-psychohistory.mp3"
+  },
+  "essays/gamma-ray-bursts-judgment": {
+    "bytes": 4755840,
+    "durationSec": 594,
+    "sha256": "336cbc280dbb80c8edd4db65c6436df549839b3e9255d06bba133cf05e6069cf",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/gamma-ray-bursts-judgment.mp3"
+  },
+  "essays/git-commits-and-repentance": {
+    "bytes": 5516352,
+    "durationSec": 689,
+    "sha256": "a0b0edbd08e45d1f82d0660f099d6ca6c1242f0a663dd7502488652d93017087",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/git-commits-and-repentance.mp3"
+  },
+  "essays/gospel-of-john-prologue": {
+    "bytes": 5470656,
+    "durationSec": 684,
+    "sha256": "06486337ea751e6d69246813c9d25faf4f51fcc8831c22c304dc9c45048c9b75",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/gospel-of-john-prologue.mp3"
+  },
+  "essays/heat-death-universe-hope": {
+    "bytes": 5415552,
+    "durationSec": 677,
+    "sha256": "dd77499a5003b945c1f5993fe7b7a06be1928a40212dc8ee54194158f6e64d4c",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/heat-death-universe-hope.mp3"
+  },
+  "essays/information-theory-and-logos": {
+    "bytes": 3982272,
+    "durationSec": 498,
+    "sha256": "1db90ea0d02c49917594279f9e38f2decb879f0e26e105269ea1fcc4af58360d",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/information-theory-and-logos.mp3"
+  },
+  "essays/interstellar-relativity-time": {
+    "bytes": 6711936,
+    "durationSec": 839,
+    "sha256": "58aa27f8f84300c7abd4363d3b0189ceee6d73742d5d8a09723e952cff37c5e6",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/interstellar-relativity-time.mp3"
+  },
+  "essays/james-webb-telescope-wonders": {
+    "bytes": 6073728,
+    "durationSec": 759,
+    "sha256": "3dda4f581826b1eda91996897beee215ca8ee391fb89edc21acb134bdd3fab57",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/james-webb-telescope-wonders.mp3"
+  },
+  "essays/jewish-roots-christianity": {
+    "bytes": 4453824,
+    "durationSec": 557,
+    "sha256": "c506c2ab7c2077c2ccfbba7126eb777c00dfda7c9fe003de17137c39b1a36772",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/jewish-roots-christianity.mp3"
+  },
+  "essays/json-schema-creeds": {
+    "bytes": 4020864,
+    "durationSec": 503,
+    "sha256": "6df73962601a45bb84c5fbb353ed8ee4c565d126ad2f3cc62d944fef0e61a7b2",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/json-schema-creeds.mp3"
+  },
+  "essays/kuiper-belt-eschatology": {
+    "bytes": 4070208,
+    "durationSec": 509,
+    "sha256": "4701fa4ef08b240dbd454dd7b4a31fa74b12ae486186d0a865ba25906e21c879",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/kuiper-belt-eschatology.mp3"
+  },
+  "essays/lagrange-points-divine-stability": {
+    "bytes": 3854592,
+    "durationSec": 482,
+    "sha256": "38075058f0169c3d5cae41f00e8722d4bde47ce28f8278c7152ac6e2e11c87b7",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/lagrange-points-divine-stability.mp3"
+  },
+  "essays/linux-permissions-authority": {
+    "bytes": 6989760,
+    "durationSec": 874,
+    "sha256": "e1e5cc72059556dc09f4049665cf29591e296ab3e53b4360da614f8d91da8ddd",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/linux-permissions-authority.mp3"
+  },
+  "essays/literal-interpretation-and-autism": {
+    "bytes": 3199872,
+    "durationSec": 400,
+    "sha256": "becaaa6ccdccaaa6a34269ab337717b970b643cc638b30467438e90c46d69845",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/literal-interpretation-and-autism.mp3"
+  },
+  "essays/literal-six-day-creation": {
+    "bytes": 5166720,
+    "durationSec": 646,
+    "sha256": "a321257f2c6150869c7effbcabd2dc17b5204ad7bfbb8eed1e2d6da81a865c72",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/literal-six-day-creation.mp3"
+  },
+  "essays/literal-thinking-parables": {
+    "bytes": 5450112,
+    "durationSec": 681,
+    "sha256": "b1b90bbb4534f09e4a874d826ec1107d3ccae4b460fef0d36fd4a3be344aad93",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/literal-thinking-parables.mp3"
+  },
+  "essays/load-balancing-spiritual-gifts": {
+    "bytes": 5123904,
+    "durationSec": 640,
+    "sha256": "0d97b75da1052b3e7e4a081a4cff2294e8d3847f72cca4548a79aaf809f95665",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/load-balancing-spiritual-gifts.mp3"
+  },
+  "essays/machine-learning-and-wisdom": {
+    "bytes": 4853952,
+    "durationSec": 607,
+    "sha256": "f2d6e86e1430f9319ec0ef1626046e8d6c1df2253a2a064fb3c0fc07b1237dc3",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/machine-learning-and-wisdom.mp3"
+  },
+  "essays/mars-colonization": {
+    "bytes": 2113536,
+    "durationSec": 264,
+    "sha256": "03df68593e15a3ca616658f63f7aa3a6e4182b367e96666abb721fce2aa8f8f4",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/mars-colonization.mp3"
+  },
+  "essays/mars-terraforming-and-dominion-mandate": {
+    "bytes": 2676864,
+    "durationSec": 335,
+    "sha256": "925f3da3875e2eeaec1b73c84bc02b5f9c5f2fc97e03e26d06d78204d4812512",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/mars-terraforming-and-dominion-mandate.mp3"
+  },
+  "essays/masking-and-hypocrisy": {
+    "bytes": 3368640,
+    "durationSec": 421,
+    "sha256": "5499677dd3d087fd6165babe028447876526911831417ba6ee7983ad0c5266ac",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/masking-and-hypocrisy.mp3"
+  },
+  "essays/meltdowns-and-lament": {
+    "bytes": 4352448,
+    "durationSec": 544,
+    "sha256": "32dee528f0f1fd74a4586217dc9e8dbbc7c9070cee85650f76332ce6a223467f",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/meltdowns-and-lament.mp3"
+  },
+  "essays/merge-conflicts-church-unity": {
+    "bytes": 4016640,
+    "durationSec": 502,
+    "sha256": "4ce17c28562ee490324aee8dbf0f0726b932d29020c120d33b957716b60382be",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/merge-conflicts-church-unity.mp3"
+  },
+  "essays/modified-covenant-theology": {
+    "bytes": 4494912,
+    "durationSec": 562,
+    "sha256": "2215d328fdbb4297e3826114423990f2e5e3b12cdc91e3cd33ac9dfba823c999",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/modified-covenant-theology.mp3"
+  },
+  "essays/monotropism-and-focus": {
+    "bytes": 4993152,
+    "durationSec": 624,
+    "sha256": "fca8a004ec9c5b0701a4b7ef59e68243cfc581e2ffc763267dce17103fb130cd",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/monotropism-and-focus.mp3"
+  },
+  "essays/moral-argument-for-god": {
+    "bytes": 4610304,
+    "durationSec": 576,
+    "sha256": "04598736046ba5e09e3a109b29fc5c5839f630a1f39120e83719323b09119762",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/moral-argument-for-god.mp3"
+  },
+  "essays/neurodivergent-patterns-in-scripture": {
+    "bytes": 2190336,
+    "durationSec": 274,
+    "sha256": "c9ead355b4d3218851ebe9064072c792803b14b5284f4fff39c004af80ca0601",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/neurodivergent-patterns-in-scripture.mp3"
+  },
+  "essays/neurodivergent-prophets": {
+    "bytes": 3993216,
+    "durationSec": 499,
+    "sha256": "4d5358a46317b58e9196d1611a46df670c9067dd9679f87c6b21d607b0121c34",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/neurodivergent-prophets.mp3"
+  },
+  "essays/neurodivergent-worship-styles": {
+    "bytes": 5397120,
+    "durationSec": 675,
+    "sha256": "b1ef3304e56a1cfd69279651b21de6f2c4917fa4f1a46392b7cbe5607c30a0bc",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/neurodivergent-worship-styles.mp3"
+  },
+  "essays/neutron-stars-holiness": {
+    "bytes": 5848896,
+    "durationSec": 731,
+    "sha256": "24004e5e0f94e6b766aa70894792aa038bd07a11410be32d0c86023d3b89aa03",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/neutron-stars-holiness.mp3"
+  },
+  "essays/orbital-mechanics-providence": {
+    "bytes": 6527232,
+    "durationSec": 816,
+    "sha256": "75ec05b7af71e17ab4714d83c789fe52d893b50491d66558285336a514d7a0b1",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/orbital-mechanics-providence.mp3"
+  },
+  "essays/orions-arm-transhumanism": {
+    "bytes": 5325888,
+    "durationSec": 666,
+    "sha256": "737cb472c20f24af0104580aba26592c78ffb454bdf3198cf7223d98a9e7341b",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/orions-arm-transhumanism.mp3"
+  },
+  "essays/packet-loss-prayer": {
+    "bytes": 6167232,
+    "durationSec": 771,
+    "sha256": "d6bd09bcb62f4ac4570661b120003873ede2c14164186a5537cff55e68054cea",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/packet-loss-prayer.mp3"
+  },
+  "essays/parkinsons-law-eternal-life": {
+    "bytes": 6430464,
+    "durationSec": 804,
+    "sha256": "6507d093e3492779f7ab1ad0f1a9c0266cdf8cb2b87b11cdc9f3184854a64bfe",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/parkinsons-law-eternal-life.mp3"
+  },
+  "essays/pattern-recognition-and-theodicy": {
+    "bytes": 2874240,
+    "durationSec": 359,
+    "sha256": "f69468e3f1a9bc2b50956b19b2c8adef8b9715ac9cb1d246074c920726134f8b",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/pattern-recognition-and-theodicy.mp3"
+  },
+  "essays/peer-review-accountability": {
+    "bytes": 5303232,
+    "durationSec": 663,
+    "sha256": "be8ad317e8d619b8e08359474cb4ec04d45cef399b232aa1b95a9143fbcf8d22",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/peer-review-accountability.mp3"
+  },
+  "essays/perseverance-rover-and-curiosity": {
+    "bytes": 3957312,
+    "durationSec": 495,
+    "sha256": "747052d1b9e04a33977b8bba38e88393984aa03df5baeb9db8418f38a6099d42",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/perseverance-rover-and-curiosity.mp3"
+  },
+  "essays/planetary-rings-covenant-faithfulness": {
+    "bytes": 4610496,
+    "durationSec": 576,
+    "sha256": "4e7c647a631e1a886c9d7d7efdfdfeaac42604f3a8677a1ec726b7cdf9f1ebbc",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/planetary-rings-covenant-faithfulness.mp3"
+  },
+  "essays/quantum-entanglement-and-omnipresence": {
+    "bytes": 2974464,
+    "durationSec": 372,
+    "sha256": "44dc0d428c454af473b39e946044c5e88a14dce5abc5733c0ebc9edcb0a4dce2",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/quantum-entanglement-and-omnipresence.mp3"
+  },
+  "essays/quantum-mechanics-and-divine-action": {
+    "bytes": 2468352,
+    "durationSec": 308,
+    "sha256": "52265c67f6e9e7483a55653715ed667241198514399c732aea2c26e83de17c31",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/quantum-mechanics-and-divine-action.mp3"
+  },
+  "essays/radio-astronomy-prayer": {
+    "bytes": 4770240,
+    "durationSec": 596,
+    "sha256": "8f8611131e8cec336d0b802e69778c050dbacbeaadcf57ecb7255b52dd22d457",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/radio-astronomy-prayer.mp3"
+  },
+  "essays/recursion-image-of-god": {
+    "bytes": 6009984,
+    "durationSec": 751,
+    "sha256": "4c2f9cf37f150287af7bf188733fe2263c7c81613ebdee8687dbbad42fef0a88",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/recursion-image-of-god.mp3"
+  },
+  "essays/redundancy-trinity": {
+    "bytes": 3717696,
+    "durationSec": 465,
+    "sha256": "03caa141829ae7cb58976f87c421bbb26f5770e66f46254e34109e68573d9adf",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/redundancy-trinity.mp3"
+  },
+  "essays/resurrection-and-materialism": {
+    "bytes": 4822080,
+    "durationSec": 603,
+    "sha256": "67391b92c2be6182641b4069e6d2c24342090e93479d96937af61bd1e68086ea",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/resurrection-and-materialism.mp3"
+  },
+  "essays/routine-and-liturgy": {
+    "bytes": 3988800,
+    "durationSec": 499,
+    "sha256": "124e8f86725dfa6c84cd0a163ce474ff6ac54516ceba797a081cdb73f9097b97",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/routine-and-liturgy.mp3"
+  },
+  "essays/sabbath-rest-and-burnout": {
+    "bytes": 3092160,
+    "durationSec": 386,
+    "sha256": "915b78183223dbbc2ea52c0f3e79e246ecc34c2050e6b8016a447edf1d8dcf30",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/sabbath-rest-and-burnout.mp3"
+  },
+  "essays/science-fiction-as-moral-laboratory": {
+    "bytes": 4019904,
+    "durationSec": 502,
+    "sha256": "f0d1ac9a08270c8f2fe1b2a6c6fcd676d6a283f5dc18a25d1b31103faced50af",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/science-fiction-as-moral-laboratory.mp3"
+  },
+  "essays/sensory-overload-and-desert-fathers": {
+    "bytes": 2449536,
+    "durationSec": 306,
+    "sha256": "bb8df01e211be59a4e74cb88033073a490141bc3e1c17068a8bf6eee8d8062da",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/sensory-overload-and-desert-fathers.mp3"
+  },
+  "essays/simulation-hypothesis": {
+    "bytes": 7928064,
+    "durationSec": 991,
+    "sha256": "35cf292c2f2c02bc4bb6c828212c7d798e458b1ff1bc0da5ba7b6ea6f4466ae1",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/simulation-hypothesis.mp3"
+  },
+  "essays/social-justice-and-biblical-justice": {
+    "bytes": 3740160,
+    "durationSec": 467,
+    "sha256": "f2eda13893d4174082bbd1a6d991401dfa725875ff70200577dcdd8128e09e51",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/social-justice-and-biblical-justice.mp3"
+  },
+  "essays/software-development-as-subcreation": {
+    "bytes": 4688064,
+    "durationSec": 586,
+    "sha256": "aa62692e0f5530ddfb5521f7fd1abb7c268f6d014168d04b3801d84fa1db28c0",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/software-development-as-subcreation.mp3"
+  },
+  "essays/sojourner-rover-exile": {
+    "bytes": 3919680,
+    "durationSec": 490,
+    "sha256": "b36dbc693267e310b88dd6d4e92ff6ce8bec4a74f986e0d0106efdebcbddbf52",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/sojourner-rover-exile.mp3"
+  },
+  "essays/sound-of-silence-prayer": {
+    "bytes": 4813632,
+    "durationSec": 602,
+    "sha256": "6030554ff3f508d528d9538c1dd268c196febd9542e028b4cc92e21cc208b011",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/sound-of-silence-prayer.mp3"
+  },
+  "essays/spacex-reusability-revolution": {
+    "bytes": 4942272,
+    "durationSec": 618,
+    "sha256": "4897191ec38d6d3733593c50309ab3b04f31951623b528228e9b0481921c89a6",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/spacex-reusability-revolution.mp3"
+  },
+  "essays/special-interests-as-worship": {
+    "bytes": 3771840,
+    "durationSec": 471,
+    "sha256": "5b2c93ae637b676ab49dc88f0301ea85f13dbf590ba4096bb1aba7084ea8492e",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/special-interests-as-worship.mp3"
+  },
+  "essays/sql-injection-spiritual-warfare": {
+    "bytes": 6092736,
+    "durationSec": 762,
+    "sha256": "2fef9bddc1f091000423a1e45d96bfe17cdfc649d6d932bc1a788549a177544b",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/sql-injection-spiritual-warfare.mp3"
+  },
+  "essays/ssl-certificates-trust": {
+    "bytes": 4252800,
+    "durationSec": 532,
+    "sha256": "de9c1500fbd6020a8495ed2a93a3b379ae3ba3bd920a1b107e7d5a3c45e029e2",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/ssl-certificates-trust.mp3"
+  },
+  "essays/star-trek-federation-values": {
+    "bytes": 4692672,
+    "durationSec": 586,
+    "sha256": "05d9efc4f586156b5b1ad933a27b58708e052fd2a282449f4231516786eb32a4",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/star-trek-federation-values.mp3"
+  },
+  "essays/starship-and-babel": {
+    "bytes": 3253248,
+    "durationSec": 407,
+    "sha256": "f94b53aa1471c8f319dbb6eab14ccf9d895e53305a6680eb7856acdddf549e3d",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/starship-and-babel.mp3"
+  },
+  "essays/stimming-as-embodied-prayer": {
+    "bytes": 4325376,
+    "durationSec": 541,
+    "sha256": "0738efd462c69adc4c426f84785e393f26f1f38047c9b262464d49840ffd545a",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/stimming-as-embodied-prayer.mp3"
+  },
+  "essays/supernovae-resurrection-power": {
+    "bytes": 4867200,
+    "durationSec": 608,
+    "sha256": "c3db673a35a1093cc1bf7cc6b15df0fca45e6970ec02f7bddf1f2de2cd941dcf",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/supernovae-resurrection-power.mp3"
+  },
+  "essays/telescope-aperture-revelation": {
+    "bytes": 3846912,
+    "durationSec": 481,
+    "sha256": "4226b4db1f4e5b29842debce23294f5a13ac2eff4b5059ca9abf745db3b4ab7c",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/telescope-aperture-revelation.mp3"
+  },
+  "essays/three-body-problem-and-chaos": {
+    "bytes": 4755072,
+    "durationSec": 594,
+    "sha256": "faf11bab3c05d5deffb2de4ca54bcc575d2e3f3a0b9ca52173b483cc9d5a9d37",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/three-body-problem-and-chaos.mp3"
+  },
+  "essays/trinity-doctrine": {
+    "bytes": 4943616,
+    "durationSec": 618,
+    "sha256": "d11c42c39e65cc6e4eacf3d4cfa61f8895e61ade63e23bf6d65e919ef6f948a8",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/trinity-doctrine.mp3"
+  },
+  "essays/turing-test-and-incarnation": {
+    "bytes": 10459008,
+    "durationSec": 1307,
+    "sha256": "7fc23b642e241f7383e19a5677c43005db305e6f8f48a5572c7f296493f61b83",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/turing-test-and-incarnation.mp3"
+  },
+  "essays/voyager-golden-record": {
+    "bytes": 6878208,
+    "durationSec": 860,
+    "sha256": "c238b3fc38b156885c8411ae591e828a2cb96d7499149b540874fd6d85cf2097",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/voyager-golden-record.mp3"
+  },
+  "essays/welcome": {
+    "bytes": 968640,
+    "durationSec": 121,
+    "sha256": "2dcdc8cbd7182cd49b5f4bee4bcf904494bd1cdbc6238dde7c07b0637f7497a6",
+    "url": "https://listenwithadam.matthewsteinberger.com/essays/welcome.mp3"
+  }
+}
