@@ -76,6 +76,10 @@ Adding content means adding a `.md` file with the right frontmatter, **not** edi
 
 After adding a `.md` file, also add its slug/metadata to the corresponding `src/data/*.ts` array where one exists (projects and articles are metadata-array-driven; blog is directory-driven via `getAllBlogSlugs()`).
 
+## Learn with Adam (the course site)
+
+`learnwithadam.matthewsteinberger.com` is a separate site (its own repository, running on the MIT-licensed engine `the-vibey-project/arcadia`), advertised from this one. **One source**: `src/data/learn.ts` holds the URL, the summary, the course list and its groups. The homepage `#learn` section, the Writing hub card, the Books and Essays notes, the footer link, the site directory, the KB chunks (`learnChunks()`), and `public/llms.txt` all read it or repeat it, and `src/data/__tests__/learn.test.ts` checks that they agree. The engine's own entry lives in `src/data/open-source.ts` as `COURSE_ENGINE`, beside `BOOK_PIPELINE`. Rules: **state no price** (the Learn site lists its plans), **state no lesson, chapter or essay count** (they grow with the courses), and link every course to its own `/courses/<slug>` page on the Learn site. A new course goes into `learnGroups` and into `public/llms.txt` by title.
+
 ## Content integrity rule
 
 Do not invent or round up metrics in case studies, blog posts, or anywhere else on the site. Every stat on `/work/*` should be traceable to the résumé, LinkedIn, or a source doc — if you can't verify a number, use honest qualitative language instead ("significant growth" rather than "10x growth"). This has already caused one cleanup pass (removing fabricated percentages from several case studies) — don't reintroduce the pattern.

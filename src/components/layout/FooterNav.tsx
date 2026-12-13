@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ESSAYS_PATH } from '@/data/essays';
+import { LEARN_URL } from '@/data/learn';
 
 interface FooterLink {
   href: string;
@@ -19,6 +20,7 @@ const links: FooterLink[] = [
   { href: '/open-source', label: 'Open Source' },
   { href: '/writing', label: 'Writing' },
   { href: ESSAYS_PATH, label: 'Essays' },
+  { href: LEARN_URL, label: 'Learn with Adam', external: true },
   NEWSLETTER,
   { href: '/site-directory', label: 'Site Directory' },
   { href: '/privacy', label: 'Privacy' },
