@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import { BOOK_PIPELINE, VIBEY_DISTRIBUTION, openSourcePackages, type OpenSourcePackage } from '@/data/open-source';
+import { BOOK_PIPELINE, COURSE_ENGINE, VIBEY_DISTRIBUTION, openSourcePackages, type OpenSourcePackage } from '@/data/open-source';
 import { DistributionNote, PackageLinks } from '@/components/PackageLinks';
 import { OG_IMAGE } from '@/lib/seo';
 
@@ -108,8 +108,9 @@ export default function OpenSourcePage() {
         <div className="max-w-3xl mx-auto">
           <h2 className="text-2xl font-bold text-[var(--color-text-primary)] mb-2">Also open source</h2>
           <p className="text-[var(--color-text-muted)] mb-6">
-            A second MIT-licensed project with its own repository, built on the same conductor.
+            More MIT-licensed projects, each with its own repository.
           </p>
+          <div className="space-y-6">
           <div className="bg-[var(--color-dark-card)] border border-[var(--color-dark-border)] rounded-xl p-6">
             <h3 className="text-xl font-bold text-[var(--color-text-primary)] mb-1">{BOOK_PIPELINE.name}</h3>
             <p className="text-[var(--color-accent-blue)] font-medium text-sm mb-3">{BOOK_PIPELINE.tagline}</p>
@@ -125,6 +126,26 @@ export default function OpenSourcePage() {
                 Case study
               </Link>
             </div>
+          </div>
+          <div className="bg-[var(--color-dark-card)] border border-[var(--color-dark-border)] rounded-xl p-6">
+            <h3 className="text-xl font-bold text-[var(--color-text-primary)] mb-1">{COURSE_ENGINE.name}</h3>
+            <p className="text-[var(--color-accent-blue)] font-medium text-sm mb-3">{COURSE_ENGINE.tagline}</p>
+            <p className="text-[var(--color-text-muted)] mb-4">{COURSE_ENGINE.description}</p>
+            <div className="flex flex-wrap gap-3 text-sm font-medium">
+              <a href={COURSE_ENGINE.repo} target="_blank" rel="noopener noreferrer" className="text-[var(--color-accent-blue)] hover:underline">
+                Source
+              </a>
+              <a href={COURSE_ENGINE.quickstart} target="_blank" rel="noopener noreferrer" className="text-[var(--color-accent-blue)] hover:underline">
+                Quick start
+              </a>
+              <a href={COURSE_ENGINE.decisions} target="_blank" rel="noopener noreferrer" className="text-[var(--color-accent-blue)] hover:underline">
+                Decision records
+              </a>
+              <a href={COURSE_ENGINE.site} target="_blank" rel="noopener noreferrer" className="text-[var(--color-accent-blue)] hover:underline">
+                See it running: Learn with Adam
+              </a>
+            </div>
+          </div>
           </div>
         </div>
       </section>

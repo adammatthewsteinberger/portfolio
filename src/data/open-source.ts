@@ -1,3 +1,5 @@
+import { LEARN_URL } from './learn';
+
 /**
  * Every package in Adam's open-source family, all MIT licensed.
  *
@@ -56,9 +58,27 @@ export const BOOK_PIPELINE = {
   tagline: 'An idea in, a book you can read out, with a report on what passed',
   description:
     'Writes a complete non-fiction book or novel in ordered stages on a free local model, then builds the interior PDF, EPUB, covers, listing and quality report that Amazon KDP asks for. It resumes after a crash, caps its spending, checks Scripture quotations and factual claims, and leaves the reading to a person.',
-  repo: 'https://github.com/adammatthewsteinberger/engineering-influence',
+  repo: 'https://github.com/the-vibey-project/engineering-influence',
   pypi: 'https://pypi.org/project/engineering-influence/',
   caseStudy: '/work/engineering-influence',
+} as const;
+
+/**
+ * The engine behind Learn with Adam (src/data/learn.ts): an MIT project in the
+ * same organization, with its own repository. It turns Markdown, DOCX, EPUB or
+ * LaTeX into lessons with graded practice, a daily review, quizzes, grades and
+ * verifiable certificates, and runs on Cloudflare's free plan. Listed beside
+ * BOOK_PIPELINE, apart from the family list above, for the same reason.
+ */
+export const COURSE_ENGINE = {
+  name: 'arcadia',
+  tagline: 'Your own course site, free to run',
+  description:
+    'The open-source engine behind Learn with Adam. It turns Markdown, DOCX, EPUB or LaTeX into lessons with graded practice, a daily review, quizzes, grades and verifiable certificates, and it runs on Cloudflare’s free plan. One configuration file makes the site yours.',
+  repo: 'https://github.com/the-vibey-project/arcadia',
+  quickstart: 'https://github.com/the-vibey-project/arcadia#quick-start',
+  decisions: 'https://github.com/the-vibey-project/arcadia/tree/develop/docs/adr',
+  site: LEARN_URL,
 } as const;
 
 const source = (dir: string): PackageLink[] => [{ label: 'Source', href: `${TREE}/${dir}` }];
