@@ -17,6 +17,8 @@ import { booksSummary } from './books';
 import { evidenceText, method, staffEvidence, vibeyGuarantees } from './evidence';
 import { fullStack, specialtyGroups } from './expertise';
 import { FREELANCE_SUMMARY, engagementSteps, freelanceFaq, offers, workingAgreement } from './freelance';
+import { LEARN, learnGroups } from './learn';
+import { COURSE_ENGINE } from './open-source';
 
 export interface KBSource {
   id: string;
@@ -144,6 +146,32 @@ export function freelanceChunks(): KBSource[] {
   ];
 }
 
+/**
+ * What the bot may say about Learn with Adam and its engine, generated from
+ * src/data/learn.ts and src/data/open-source.ts so it matches the homepage
+ * section and quotes no price and no lesson count.
+ */
+export function learnChunks(): KBSource[] {
+  return [
+    {
+      id: 'learn',
+      url: '/#learn',
+      title: 'Learn with Adam',
+      section: 'Courses',
+      text: `Learn with Adam (${LEARN.url}) is Adam's course site, with short courses built from his books and his code. The lessons take about five minutes and can be read, flipped through as slides or listened to. The first chapter of every course is free, with no account needed. ${LEARN.graded} ${LEARN.access} The courses: ${learnGroups
+        .map((g) => `${g.title}: ${g.courses.map((c) => `${c.title} (${c.kind.toLowerCase()}, ${LEARN.url}/courses/${c.slug})`).join('; ')}`)
+        .join('. ')}. The site states no prices and no lesson counts; the Learn site shows its own plans and course contents.`,
+    },
+    {
+      id: 'learn-engine',
+      url: '/open-source',
+      title: 'arcadia',
+      section: 'Course engine',
+      text: `${COURSE_ENGINE.name} is an MIT-licensed open-source engine, in its own repository at ${COURSE_ENGINE.repo}, and it is what Learn with Adam runs on. ${COURSE_ENGINE.description} Quick start: ${COURSE_ENGINE.quickstart}. Architecture decision records: ${COURSE_ENGINE.decisions}.`,
+    },
+  ];
+}
+
 export const kbSources: KBSource[] = [
   {
     id: 'hire-me-facts',
@@ -233,7 +261,7 @@ His plain test is that an idea he cannot explain to a newcomer in ordinary words
     url: '/work/engineering-influence',
     title: 'engineering-influence: Books Written and Packaged for KDP',
     section: 'Book pipeline',
-    text: `engineering-influence is Adam's open-source (MIT, PyPI) pipeline that turns an idea into the files Amazon KDP asks for: an interior PDF, an EPUB, covers, a listing with seven keywords, and a quality report. It reached 1.0 and its first stable release on PyPI on 30 November 2026, four weeks after the first commit. A non-fiction run writes a brief, positioning, research from live pages, an outline and the listing text, then drafts each chapter in order, edits it in three passes (structure, lines, copy), fact-checks it, and builds it. A novel adds a story bible that every chapter is checked against, a beat sheet and a continuity pass. By default the writing model is GPT-OSS 20B running locally through Ollama, so it costs nothing per word and the manuscript stays on the machine; hosted models work by profile with a spending cap, and a budget planner reserves the cost of finishing the book before it spends on revisions. A run that stops or crashes resumes at the next stage without paying for a finished one twice. It has a Python SDK, a REST API, an MCP server, signed webhooks and a Claude Code skill. The checks are built so a model cannot talk past them: a factual claim counts only when the code finds the model's quoted words in a page it fetched, and a Bible quotation is compared with six public-domain translations that ship with the product. It enforces 100% line and branch coverage and has 18 architecture decision records. It has been run end to end on the local model for a full-length non-fiction book of about 143,000 words and a 30-chapter novel of about 133,000 words, each taking about a day on one laptop; both runs needed fixes, which is why the checks exist (the Scripture check flagged dozens of misquoted verses, and a model answer limit that stopped the novel is now 16,384 tokens). Limits, stated plainly: a person reads the book before it is published, the checks catch a broken file and not a dull chapter, and nothing is uploaded to KDP for you because KDP has no publishing API. The interior, EPUB and cover files for the books on the Books page are built with this toolchain. Source: https://github.com/adammatthewsteinberger/engineering-influence and https://pypi.org/project/engineering-influence/.`,
+    text: `engineering-influence is Adam's open-source (MIT, PyPI) pipeline that turns an idea into the files Amazon KDP asks for: an interior PDF, an EPUB, covers, a listing with seven keywords, and a quality report. It reached 1.0 and its first stable release on PyPI on 30 November 2026, four weeks after the first commit. A non-fiction run writes a brief, positioning, research from live pages, an outline and the listing text, then drafts each chapter in order, edits it in three passes (structure, lines, copy), fact-checks it, and builds it. A novel adds a story bible that every chapter is checked against, a beat sheet and a continuity pass. By default the writing model is GPT-OSS 20B running locally through Ollama, so it costs nothing per word and the manuscript stays on the machine; hosted models work by profile with a spending cap, and a budget planner reserves the cost of finishing the book before it spends on revisions. A run that stops or crashes resumes at the next stage without paying for a finished one twice. It has a Python SDK, a REST API, an MCP server, signed webhooks and a Claude Code skill. The checks are built so a model cannot talk past them: a factual claim counts only when the code finds the model's quoted words in a page it fetched, and a Bible quotation is compared with six public-domain translations that ship with the product. It enforces 100% line and branch coverage and has 18 architecture decision records. It has been run end to end on the local model for a full-length non-fiction book of about 143,000 words and a 30-chapter novel of about 133,000 words, each taking about a day on one laptop; both runs needed fixes, which is why the checks exist (the Scripture check flagged dozens of misquoted verses, and a model answer limit that stopped the novel is now 16,384 tokens). Limits, stated plainly: a person reads the book before it is published, the checks catch a broken file and not a dull chapter, and nothing is uploaded to KDP for you because KDP has no publishing API. The interior, EPUB and cover files for the books on the Books page are built with this toolchain. Source: https://github.com/the-vibey-project/engineering-influence and https://pypi.org/project/engineering-influence/.`,
   },
   ...expertiseChunks(),
   {
@@ -255,8 +283,9 @@ His plain test is that an idea he cannot explain to a newcomer in ordinary words
     url: '/books',
     title: 'Books',
     section: 'Books on Amazon',
-    text: `${booksSummary()} Each format has its own Amazon link on the books page; the site states no prices, ratings or review counts. Novice to Navigator, the free 33-article series on AI chatbots for business, is a separate web series at /novice-to-navigator and stays apart from these books.`,
+    text: `${booksSummary()} Each format has its own Amazon link on the books page; the site states no prices, ratings or review counts. Novice to Navigator, the free 33-article series on AI chatbots for business, is a separate web series at /novice-to-navigator and stays apart from these books. Some of the books are also short courses at Learn with Adam (${LEARN.url}).`,
   },
+  ...learnChunks(),
   {
     id: 'essays',
     url: '/essays',

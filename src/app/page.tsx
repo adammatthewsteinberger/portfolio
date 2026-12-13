@@ -5,7 +5,8 @@ import { getAllBlogPosts } from '@/lib/blogUtils';
 import { availabilityLong } from '@/lib/availability';
 import { specialties } from '@/data/expertise';
 import { method, staffEvidence, vibeyGuarantees } from '@/data/evidence';
-import { openSourcePackages } from '@/data/open-source';
+import { COURSE_ENGINE, openSourcePackages } from '@/data/open-source';
+import { LEARN, courseUrl, learnGroups } from '@/data/learn';
 import { DistributionNote, PackageLinks } from '@/components/PackageLinks';
 import { INVITATION, INVITATION_CTA, quickstart } from '@/data/quickstart';
 import { VIBEY } from '@/data/audiences';
@@ -226,6 +227,58 @@ export default function Home() {
               <p className="text-xs font-mono text-[var(--color-accent-blue)] mb-0">{group.stack.slice(0, 5).join(' · ')}</p>
             </Link>
           ))}
+        </div>
+      </section>
+
+      {/* Learn with Adam: the courses built from the books and the code */}
+      <section id="learn" className="container mx-auto px-4 py-12 scroll-mt-20" aria-labelledby="learn-heading">
+        <div className="max-w-5xl mx-auto bg-gradient-to-br from-[var(--color-accent-blue)]/10 to-[var(--color-accent-green)]/10 border border-[var(--color-accent-blue)]/30 rounded-xl p-6 md:p-10">
+          <h2 id="learn-heading" className="text-2xl font-bold text-[var(--color-text-primary)] mb-2">
+            {LEARN.name}
+          </h2>
+          <p className="text-lg font-semibold text-[var(--color-text-primary)] mb-2">{LEARN.tagline}</p>
+          <p className="text-[var(--color-text-muted)] max-w-3xl mb-6">{LEARN.summary}</p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+            {learnGroups.map((group) => (
+              <div key={group.id} className="bg-[var(--color-dark-card)] border border-[var(--color-dark-border)] rounded-xl p-5 flex flex-col">
+                <h3 className="text-lg font-bold text-[var(--color-text-primary)] mb-1">{group.title}</h3>
+                <p className="text-sm text-[var(--color-text-muted)] mb-3">{group.blurb}</p>
+                <ul className="list-none pl-0 space-y-1 mt-auto mb-0">
+                  {group.courses.map((course) => (
+                    <li key={course.slug}>
+                      <a
+                        href={courseUrl(course)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-sm font-medium text-[var(--color-accent-blue)] hover:underline"
+                      >
+                        {course.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <p className="text-sm text-[var(--color-text-muted)] max-w-3xl mb-6">{LEARN.graded}</p>
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+            <a
+              href={LEARN.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-accent-blue)] hover:bg-[var(--color-accent-blue-light)] font-bold rounded-lg transition-colors no-underline"
+              style={{ color: '#ffffff' }}
+            >
+              {LEARN.cta} →
+            </a>
+            <p className="text-sm text-[var(--color-text-muted)] mb-0">
+              The site runs on{' '}
+              <a href={COURSE_ENGINE.repo} target="_blank" rel="noopener noreferrer" className="text-[var(--color-accent-blue)] hover:underline">
+                {COURSE_ENGINE.name}
+              </a>
+              , an MIT-licensed engine you can run for yourself.
+            </p>
+          </div>
         </div>
       </section>
 

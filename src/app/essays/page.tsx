@@ -4,6 +4,9 @@ import EntryCard from '@/components/EntryCard';
 import { getAllCollectionEntries } from '@/lib/collectionUtils';
 import { ESSAYS_DIR, ESSAYS_FEED_PATH, ESSAYS_PATH, essaysSection } from '@/data/essays';
 import { OG_IMAGE } from '@/lib/seo';
+import { courseUrl, learnCourses } from '@/data/learn';
+
+const faithAndTechnologyUrl = courseUrl(learnCourses.find((c) => c.slug === 'faith-and-technology')!);
 
 export const metadata: Metadata = {
   title: essaysSection.title,
@@ -47,6 +50,13 @@ export default function EssaysPage() {
           <a href={ESSAYS_FEED_PATH} className="text-[var(--color-accent-blue)] hover:underline">
             RSS
           </a>
+        </p>
+        <p className="mt-2 text-sm text-[var(--color-text-muted)]">
+          The essays are also a free reading track, with progress saved as you go, at{' '}
+          <a href={faithAndTechnologyUrl} target="_blank" rel="noopener noreferrer" className="text-[var(--color-accent-blue)] hover:underline">
+            Learn with Adam
+          </a>
+          .
         </p>
       </section>
 

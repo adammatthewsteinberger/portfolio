@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Metadata } from 'next';
 import { OG_IMAGE } from '@/lib/seo';
+import { LEARN, courseTitleList, learnGroups } from '@/data/learn';
 import {
   BOOK_AUTHOR,
   LIVING_WATERS_SERIES,
@@ -118,6 +119,14 @@ export default function BooksPage() {
               engineering-influence
             </Link>
             , an open-source pipeline I wrote for the job.
+          </p>
+
+          <p className="text-[var(--color-text-muted)] text-sm text-center">
+            Prefer short lessons to a long read? Some of these books are also courses at{' '}
+            <a href={LEARN.url} target="_blank" rel="noopener noreferrer" className="text-[var(--color-accent-blue)] hover:underline">
+              {LEARN.name}
+            </a>
+            : {courseTitleList(learnGroups[0].courses)}. The first chapter of each is free.
           </p>
 
           <p className="text-[var(--color-text-muted)] text-sm text-center">

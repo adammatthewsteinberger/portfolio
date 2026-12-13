@@ -4,6 +4,7 @@ import { getAllBlogPosts } from '@/lib/blogUtils';
 import { OG_IMAGE } from '@/lib/seo';
 import { ESSAYS_PATH, essaysSection } from '@/data/essays';
 import { WRITING_ARTICLES_PATH, writingArticlesSection } from '@/data/writingArticles';
+import { LEARN, LEARN_BLURB } from '@/data/learn';
 
 export const metadata: Metadata = {
   title: 'Writing',
@@ -85,6 +86,15 @@ export default function WritingPage() {
               Engineering Influence, each linked by format.
             </p>
           </Link>
+          <a
+            href={LEARN.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-[var(--color-dark-card)] border border-[var(--color-dark-border)] hover:border-[var(--color-accent-blue)]/50 rounded-xl p-6 no-underline transition-colors"
+          >
+            <h2 className="text-xl font-bold text-[var(--color-text-primary)] mb-2">{LEARN.name}</h2>
+            <p className="text-[var(--color-text-muted)]">{LEARN_BLURB}</p>
+          </a>
         </div>
       </section>
     </div>
