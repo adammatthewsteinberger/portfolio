@@ -20,7 +20,7 @@ export const quickstart: QuickstartStep[] = [
   { cmd: 'vibey answer <gate-id> --defaults', note: 'answers a question. When the specification is ready, vibey design accept <project-id> starts the build.' },
 ];
 
-/** The invitation, verbatim from the bio. One source so every surface says the same thing. */
+/** The invitation. One source so every surface says the same thing. */
 export const INVITATION =
-  'Volunteers in Albany, Greenville, or anywhere in the US (remote) are welcome and encouraged to get involved at any time.';
-export const INVITATION_CTA = 'Everything a developer needs to get started';
+  'It’s ready for you to try. Give it something small this week, and tell me how it went.';
+export const INVITATION_CTA = 'Try vibey';

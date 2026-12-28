@@ -24,8 +24,8 @@ describe('quickstart', () => {
     }
   });
 
-  it('carries the bio invitation verbatim', () => {
-    expect(INVITATION).toBe('Volunteers in Albany, Greenville, or anywhere in the US (remote) are welcome and encouraged to get involved at any time.');
-    expect(INVITATION_CTA).toBe('Everything a developer needs to get started');
+  it('invites people to try it', () => {
+    expect(INVITATION).toBe('It’s ready for you to try. Give it something small this week, and tell me how it went.');
+    expect(INVITATION_CTA).toBe('Try vibey');
   });
 });

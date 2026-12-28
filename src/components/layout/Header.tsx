@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { SITE_HOST } from '@/lib/hostRouting';
 
-// The last three items follow the site's tracks: Join Me (covering
+// The last three items follow the site's tracks: Try vibey (covering
 // developers, academia, governments, and nonprofits), then Freelance, then
 // Hire Me (industry).
 const navItems = [
@@ -14,13 +14,13 @@ const navItems = [
   { href: '/expertise', label: 'Expertise' },
   { href: '/work', label: 'Work' },
   { href: '/writing', label: 'Writing' },
-  { href: '/join-me', label: 'Join Me' },
+  { href: '/join-me', label: 'Try vibey' },
   { href: '/freelance', label: 'Freelance' },
   { href: '/hire-me', label: 'Hire Me' },
 ];
 
-/** The header pill: an invitation to contributors, linking to the developer section. */
-const CONTRIBUTORS_PILL = { href: '/join-me#developers', label: 'Contributors welcome' };
+/** The header pill: says vibey is released, linking to how to run it. */
+const RELEASE_PILL = { href: '/join-me#developers', label: 'Stable release is out' };
 
 const PILL_CLASSES =
   'items-center px-3 py-1 rounded-full bg-[var(--color-accent-green)]/15 border border-[var(--color-accent-green)]/30 text-[var(--color-accent-green)] text-xs font-semibold whitespace-nowrap no-underline hover:border-[var(--color-accent-green)]';
@@ -94,8 +94,8 @@ export default function Header({ preview = false }: HeaderProps = {}) {
                 {item.label}
               </Link>
             ))}
-            <Link href={CONTRIBUTORS_PILL.href} className={`mx-2 hidden xl:inline-flex ${PILL_CLASSES}`}>
-              {CONTRIBUTORS_PILL.label}
+            <Link href={RELEASE_PILL.href} className={`mx-2 hidden xl:inline-flex ${PILL_CLASSES}`}>
+              {RELEASE_PILL.label}
             </Link>
           </div>
 
@@ -144,8 +144,8 @@ export default function Header({ preview = false }: HeaderProps = {}) {
             >
               Contact
             </Link>
-            <Link href={CONTRIBUTORS_PILL.href} onClick={closeMenu} className={`mt-4 self-start inline-flex ${PILL_CLASSES}`}>
-              {CONTRIBUTORS_PILL.label}
+            <Link href={RELEASE_PILL.href} onClick={closeMenu} className={`mt-4 self-start inline-flex ${PILL_CLASSES}`}>
+              {RELEASE_PILL.label}
             </Link>
           </div>
         </div>

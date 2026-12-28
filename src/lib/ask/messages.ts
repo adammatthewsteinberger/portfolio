@@ -5,7 +5,7 @@
  * light line and an invitation instead of "something went wrong".
  */
 export const OUT_OF_COFFEE =
-  'The coffee has run out. Send more, please ☕ (Or join us at /join-me; we can use every hand.)';
+  'The coffee has run out. Send more, please ☕ (Meanwhile, vibey is ready to try at /join-me.)';
 
 export const GENERIC_FAILURE = 'Something went wrong answering that. Try again in a moment.';
 

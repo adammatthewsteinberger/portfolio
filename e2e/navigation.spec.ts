@@ -22,8 +22,8 @@ test.describe('Navigation', () => {
   test('join-me page loads with its four sections in order', async ({ page }) => {
     await gotoAndDismiss(page, '/join-me');
     await expect(page).toHaveURL('/join-me');
-    await expect(page.locator('h1').first()).toHaveText('Join Me');
-    await expect(page.locator('h2')).toHaveText(['Help build vibey', 'Nonprofits', 'Universities and academia', 'Governments and military']);
+    await expect(page.locator('h1').first()).toHaveText('Try vibey');
+    await expect(page.locator('h2')).toHaveText(['Run it on your own machine', 'Nonprofits', 'Universities and academia', 'Governments and military']);
   });
 
   test('blog page loads', async ({ page }) => {

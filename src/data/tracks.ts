@@ -2,7 +2,7 @@
  * The site's six tracks, in priority order. The homepage's "Who This Is For"
  * cards and the knowledge base follow this list.
  *
- * 1. Open-source developers: help build vibey (the primary audience).
+ * 1. Open-source developers: try vibey (the primary audience).
  * 2. Freelance clients: fixed-scope projects (src/data/freelance.ts).
  * 3. Universities and academia: the paper, the book, the citation file.
  * 4. Governments and military: vibey's checkable guarantees.
@@ -11,14 +11,14 @@
  *
  * Open-source developers, academia, governments, and nonprofits live on /join-me
  * (src/data/audiences.ts); freelance and industry have pages of their own.
- * The header reflects the main navigation paths (Join Me, Freelance, Hire Me).
+ * The header reflects the main navigation paths (Try vibey, Freelance, Hire Me).
  * The site never names a target employer; the industry card describes the work.
  */
 
 import { audiences, type Audience, type AudienceId } from './audiences';
 import { FREELANCE_SUMMARY } from './freelance';
 
-export type TrackId = 'contributors' | 'clients' | 'academia' | 'governments' | 'nonprofits' | 'employers';
+export type TrackId = 'developers' | 'clients' | 'academia' | 'governments' | 'nonprofits' | 'employers';
 
 export interface Track {
   id: TrackId;
@@ -37,7 +37,7 @@ const fromAudience = (id: AudienceId, trackId: TrackId, title = audience(id).tit
 };
 
 export const tracks: Track[] = [
-  fromAudience('developers', 'contributors', 'Open-source developers'),
+  fromAudience('developers', 'developers', 'Open-source developers'),
   {
     id: 'clients',
     title: 'Freelance projects',

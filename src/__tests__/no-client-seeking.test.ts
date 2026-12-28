@@ -3,7 +3,7 @@ import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 
 // The site has six tracks, in priority order (src/data/tracks.ts):
-// open-source developers who want to help build vibey, freelance clients,
+// open-source developers who want to try vibey, freelance clients,
 // universities and academia, governments and military, nonprofits,
 // and industry hiring teams (/hire-me).
 //

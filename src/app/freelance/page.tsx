@@ -262,7 +262,7 @@ export default function FreelancePage() {
             </Link>
             , or{' '}
             <Link href="/join-me#developers" className={link}>
-              help build it
+              try it yourself
             </Link>
             .
           </p>

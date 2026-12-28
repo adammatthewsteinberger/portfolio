@@ -63,7 +63,7 @@ The chaos test is how the first two are checked: 500 jobs, 8 workers, and about 
 
 ## Run it
 
-macOS or Linux, and one Claude Code login. The full quickstart is on [Join Me](/join-me):
+macOS or Linux, and one Claude Code login. The full quickstart is on [Try vibey](/join-me):
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/the-vibey-project/vibey/main/scripts/install.sh | sh -s -- --full
@@ -91,23 +91,20 @@ VIBEY_FEATURE_GPTOSSLOOP=1 vibey worker --provider gptossloop --engines gptosslo
 
 It needs 24 GB of memory, and it is slower and weaker than the paid engines. Design research still searches the web.
 
-## What it does not do yet
+## Good to know before you start
 
-- Spending is uncapped until you set `--max-cycle-dollars` or `--max-cycle-turns`.
-- From a chat, vibey starts projects only in new folders. For a repository you already have, use `vibey new --repo` in a terminal.
-- The full pipeline was validated live on an earlier set of engines. That run has not been repeated on today's engines.
+- Set a spending cap with `--max-cycle-dollars` or `--max-cycle-turns`. Spending is uncapped until you do.
+- For a repository you already have, start with `vibey new --repo` in a terminal. From a chat, vibey starts projects in new folders.
+- The README keeps [the current list of limits](https://github.com/the-vibey-project/vibey#limits).
 
-## Where to help
+## Good first things to try
 
-The most useful contributions right now:
+- **Something small you need.** A command-line tool, a one-page site, the script you keep putting off.
+- **One change to a repository you already have.** The result lands on an integration branch, so your main branch stays as you left it.
+- **The same job on a local model.** Run one specification on Claude Code and on `gptossloop`, and compare the two.
+- **Pulling the plug.** Stop a worker in the middle of a build, start another, and see the job picked up from the last recorded row.
 
-- **The whole pipeline on a real project.** Take something you care about from the first question to the review, and report where it breaks.
-- **The local engine against a paid one.** How the two compare on the same specification is an open question.
-- **A new engine.** The adapter contract is small: a run directory, an exit code for graceful wind-down, a completion marker, and a verdict fence.
-- **A chaos scenario the test does not cover yet.** If you can make it lose a job or commit one twice, that is the most valuable issue you can open.
-- **A doc that lied to you.** If you had to read the source to find out, the doc was wrong.
-
-The repository carries a CONTRIBUTING guide, a code of conduct, and a security policy. Pull requests go against `develop`. The full contributor path is on [Join Me](/join-me#developers).
+The commands, and what to expect from a first run, are on [Try vibey](/join-me#developers). Tell me how it went in [Discussions](https://github.com/the-vibey-project/vibey/discussions).
 
 ## The write-up
 
