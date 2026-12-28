@@ -4,11 +4,11 @@ import MultipleCTAs from '../MultipleCTAs';
 import { audiences } from '@/data/audiences';
 
 describe('MultipleCTAs', () => {
-  it('leads with the primary ask: help build vibey, linking to the developer section', () => {
+  it('leads with the primary ask: try vibey, linking to the developer section', () => {
     render(<MultipleCTAs />);
-    expect(screen.getByRole('heading', { level: 2, name: 'Help build vibey' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 2, name: 'Try vibey' })).toBeInTheDocument();
     expect(screen.getByText(audiences[0].summary)).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /how to get started/i })).toHaveAttribute('href', '/join-me#developers');
+    expect(screen.getByRole('link', { name: /run your first project/i })).toHaveAttribute('href', '/join-me#developers');
   });
 
   it('offers the other audiences, in order, after the primary ask', () => {

@@ -16,15 +16,15 @@ describe('ChatPage', () => {
     expect(screen.getByTestId('ask-adam')).toHaveAttribute('data-variant', 'page');
   });
 
-  it('links back to Join Me and the contact form', () => {
+  it('links back to Try vibey and the contact form', () => {
     render(<ChatPage />);
-    expect(screen.getByRole('link', { name: 'Join Me' })).toHaveAttribute('href', '/join-me');
+    expect(screen.getByRole('link', { name: 'Try vibey' })).toHaveAttribute('href', '/join-me');
     expect(screen.getByRole('link', { name: 'get in touch' })).toHaveAttribute('href', '/contact');
   });
 
   it('is canonical on the chat subdomain', () => {
     expect(metadata.title).toBe('Ask about Adam');
-    expect(metadata.description).toMatch(/his open-source project vibey, and how to get involved/);
+    expect(metadata.description).toMatch(/his open-source project vibey, and how to try it/);
     expect(metadata.description).not.toMatch(/résumé|availability/);
     expect(metadata.alternates?.canonical).toBe(CHAT_URL);
     expect(metadata.openGraph?.url).toBe(CHAT_URL);

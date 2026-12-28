@@ -1,15 +1,15 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen, within } from '@testing-library/react';
 import JoinMePage, { metadata } from '../page';
-import { academiaItems, getStartedSteps, governmentClaims, helpWanted, nonprofitClaims } from '@/data/audiences';
+import { VIBEY, academiaItems, firstRunSteps, governmentClaims, nonprofitClaims, thingsToTry } from '@/data/audiences';
 import { quickstart } from '@/data/quickstart';
 
 describe('/join-me', () => {
-  it('leads with the invitation to developers and jumps to the four sections in priority order', () => {
+  it('leads with trying vibey and jumps to the four sections in priority order', () => {
     render(<JoinMePage />);
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Join Me');
-    expect(screen.getByText(/looking for developers to help build/i)).toBeInTheDocument();
-    expect(screen.getByText(/Volunteers in Albany, Greenville, or anywhere in the US \(remote\) are welcome/i)).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Try vibey');
+    expect(screen.getByText(/came\s+out in December 2026, and one command installs it/i)).toBeInTheDocument();
+    expect(screen.getByText(/ready for you to try/i)).toBeInTheDocument();
     const jump = screen.getByRole('navigation', { name: 'Sections on this page' });
     expect(within(jump).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual([
       '#developers',
@@ -34,23 +34,29 @@ describe('/join-me', () => {
     expect(sections[1].compareDocumentPosition(sections[2]) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(sections[2].compareDocumentPosition(sections[3]) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     const h2s = screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent);
-    expect(h2s).toEqual(['Help build vibey', 'Nonprofits', 'Universities and academia', 'Governments and military']);
+    expect(h2s).toEqual(['Run it on your own machine', 'Nonprofits', 'Universities and academia', 'Governments and military']);
   });
 
-  it('gives developers a concrete path: every step, its commands, and the quickstart', () => {
+  it('gives developers a concrete path: the commands, the first run, and things to try', () => {
     render(<JoinMePage />);
     const developers = document.getElementById('developers')!;
-    for (const step of getStartedSteps) {
-      expect(within(developers).getByText(step.title)).toBeInTheDocument();
-      for (const cmd of step.commands) expect(developers.textContent).toContain(cmd);
-      for (const link of step.links) {
-        expect(within(developers).getAllByRole('link', { name: link.label })[0]).toHaveAttribute('href', link.href);
-      }
+    for (const step of quickstart) expect(within(developers).getByText(step.cmd, { selector: 'pre code' })).toBeInTheDocument();
+    for (const step of firstRunSteps) expect(within(developers).getByText(step.title)).toBeInTheDocument();
+    for (const idea of thingsToTry) {
+      expect(within(developers).getByText(idea.title)).toBeInTheDocument();
+      expect(within(developers).getByRole('link', { name: `${idea.source.label} →` })).toHaveAttribute('href', idea.source.href);
     }
-    for (const step of quickstart) expect(within(developers).getByText(step.cmd)).toBeInTheDocument();
-    for (const item of helpWanted) expect(within(developers).getByText(item.title)).toBeInTheDocument();
     // Inline code in the step copy renders as <code>.
-    expect(within(developers).getByText('VIBEY_TEST_DATABASE_URL').tagName).toBe('CODE');
+    expect(within(developers).getByText('vibey gates', { selector: 'p code' })).toBeInTheDocument();
+  });
+
+  it('says what a run can cost before anyone starts one, and where feedback goes', () => {
+    render(<JoinMePage />);
+    const developers = document.getElementById('developers')!;
+    expect(developers.textContent).toMatch(/spending is uncapped until you set --max-cycle-dollars/);
+    expect(within(developers).getByRole('link', { name: 'the current list of limits' })).toHaveAttribute('href', VIBEY.limits);
+    expect(within(developers).getByRole('link', { name: 'report a bug' })).toHaveAttribute('href', VIBEY.newIssue);
+    expect(within(developers).getByRole('link', { name: 'the contributing guide' })).toHaveAttribute('href', VIBEY.contributing);
   });
 
   it('states what vibey offers governments, with sources, official channels, and no claimed customers', () => {
@@ -106,6 +112,6 @@ describe('/join-me', () => {
     expect(governments.compareDocumentPosition(hire[0]) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(governments.contains(hire[0])).toBe(false);
     expect(metadata.alternates?.canonical).toBe('/join-me');
-    expect(metadata.title).toBe('Join Me: Help Build vibey');
+    expect(metadata.title).toBe('Try vibey: A Free AI Principal Software Engineer');
   });
 });

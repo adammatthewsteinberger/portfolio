@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { openSourcePackages } from '../open-source';
 import { freelanceChunks, joinMeChunks, kbSources } from '../kb-sources';
 import { freelanceFaq, offers } from '../freelance';
-import { academiaItems, audiences, getStartedSteps, governmentClaims, nonprofitClaims } from '../audiences';
+import { academiaItems, audiences, firstRunSteps, governmentClaims, nonprofitClaims, thingsToTry } from '../audiences';
 
 /** Closed / renamed packages that must never reappear as current KB inventory. */
 const CLOSED_PACKAGE_NAMES = ['engineering-influence-skills', 'content-pipeline-skills'] as const;
@@ -78,10 +78,10 @@ describe('joinMeChunks', () => {
 
   it('is generated from the page data, so the bot and /join-me cannot drift', () => {
     const [overview, developers, nonprofits, academia, governments] = chunks;
-    expect(overview.text).toContain('looking for developers to help build vibey');
+    expect(overview.text).toContain('invites developers to try vibey');
     for (const audience of audiences) expect(overview.text).toContain(audience.title);
-    for (const step of getStartedSteps) expect(developers.text).toContain(step.title);
-    expect(developers.text).toContain('git checkout -b feature/short-description develop');
+    for (const step of [...firstRunSteps, ...thingsToTry]) expect(developers.text).toContain(step.title);
+    expect(developers.text).toContain('vibey new my-app --repo ~/src/my-app');
     expect(developers.text).not.toContain('`');
     for (const claim of nonprofitClaims) expect(nonprofits.text).toContain(claim.title);
     expect(nonprofits.text).toContain('claims no nonprofit customer, partnership, grant, or endorsement');

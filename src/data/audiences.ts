@@ -4,7 +4,7 @@
  * homepage, /contact, the site directory and the shared CTA link to it, and
  * the "Ask about Adam" knowledge base is generated from it (src/data/kb-sources.ts).
  *
- * 1. Developers: help build vibey and get started.
+ * 1. Developers: try vibey on a project of their own.
  * 2. Nonprofits.
  * 3. Universities and academia.
  * 4. Governments and military.
@@ -37,8 +37,8 @@ export const audiences: Audience[] = [
     title: 'Developers',
     href: '/join-me#developers',
     summary:
-      'I’m looking for developers to help build vibey. Clone it, run the gates, pick an issue, and open a pull request against develop. The whole path is on one page.',
-    cta: 'How to get started',
+      'vibey is out, free, and MIT licensed. Install it with one command, give it something small to build, answer its questions, and decide on the result. The whole path is on one page.',
+    cta: 'Try vibey',
   },
   {
     id: 'nonprofits',
@@ -69,8 +69,6 @@ export const audiences: Audience[] = [
 const REPO = 'https://github.com/the-vibey-project/vibey';
 const BLOB = `${REPO}/blob/develop`;
 const DOCS = 'https://the-vibey-project.github.io/vibey/main';
-const issuesWithLabel = (label: string) =>
-  `${REPO}/issues?q=${encodeURIComponent(`is:issue is:open label:"${label}"`)}`;
 
 /** Every external vibey link the page uses, in one place. */
 export const VIBEY = {
@@ -86,15 +84,16 @@ export const VIBEY = {
   bookEpub: `${DOCS}/book.epub`,
   bookPrint: `${DOCS}/book-print.html`,
   contributing: `${BLOB}/CONTRIBUTING.md`,
-  nonNegotiables: `${BLOB}/CLAUDE.md`,
   security: `${BLOB}/SECURITY.md`,
-  codeOfConduct: `${BLOB}/CODE_OF_CONDUCT.md`,
   citation: `${BLOB}/CITATION.cff`,
   license: `${BLOB}/LICENSE`,
   discussions: `${REPO}/discussions`,
-  goodFirstIssues: issuesWithLabel('good first issue'),
-  helpWanted: issuesWithLabel('help wanted'),
-  bugs: issuesWithLabel('bug'),
+  newIssue: `${REPO}/issues/new/choose`,
+  quickstart: `${REPO}#quickstart`,
+  oneSentence: `${BLOB}/docs/guides/say-it-in-one-sentence.md`,
+  driveAProject: `${BLOB}/docs/guides/drive-a-project.md`,
+  crashRecovery: `${REPO}#what-happens-if-an-agent-crashes-mid-task`,
+  auditRecord: `${BLOB}/docs/guides/outcomes/keep-a-tamper-evident-record.md`,
   defaultEngineAdr: `${BLOB}/docs/architecture/decisions/0107-claude-code-cli-is-the-default-engine.md`,
   localModels: `${BLOB}/docs/guides/local-models-ollama.md`,
   ownHardware: `${BLOB}/docs/guides/outcomes/run-agents-on-your-own-hardware.md`,
@@ -114,145 +113,95 @@ export interface Source {
   href: string;
 }
 
-export interface GetStartedStep {
-  /** A Feynman and Daniel conversation that teaches why the step works. */
-  dialogue?: Dialogue;
+export interface FirstRunStep {
   title: string;
   /** Plain text; `backticks` render as inline code. */
   body: string;
-  commands: string[];
-  links: Source[];
+  /** A Feynman and Daniel conversation that teaches why the step works. */
+  dialogue: Dialogue;
 }
 
-/** The contributor path, from vibey's CONTRIBUTING.md (environment, gates, branch model, commits, PRs). */
-export const getStartedSteps: GetStartedStep[] = [
+/** What a first run is like, in order: the questions, the build, the decision. The commands are in quickstart.ts. */
+export const firstRunSteps: FirstRunStep[] = [
   {
-    title: 'Set up the repository',
-    body: 'You need Python 3.12+, uv, PostgreSQL, and macOS or Linux. Fork the repository, clone your fork, and run one setup command: it installs the dependencies and every hook, and says whether your test database can be reached. The test suite needs no engine binaries and no paid accounts. It reads `VIBEY_TEST_DATABASE_URL` (default `postgresql://$USER@localhost:5432/vibey_test`), and that role needs `CREATEDB`.',
-    commands: [
-      'git clone https://github.com/<you>/vibey.git && cd vibey',
-      'uv run --extra dev vibey-gh setup',
-    ],
-    links: [{ label: 'CONTRIBUTING.md', href: VIBEY.contributing }],
+    title: 'It questions you first',
+    body: 'Say what you want in one sentence. vibey asks until the change has acceptance criteria, and `vibey answer <gate-id> --defaults` takes its suggested answers when you have no strong opinion. Building starts when you run `vibey design accept <project-id>`.',
     dialogue: [
-      { speaker: 'Feynman', line: 'Setup means your machine can run the checks the project runs. You fork, clone, and run vibey-gh setup, which installs the packages and then the hooks. Which of the things it installs do you think matters least?' },
-      { speaker: 'Daniel', line: 'The hooks. The packages let me run the code, and hooks sound like decoration.' },
-      { speaker: 'Feynman', line: 'Picture a workshop where the safety checklist hangs on the door. The door is where it gets read for you. The hooks are that checklist, hung on three doors: pre-commit, commit-msg, and pre-push. What do you think waits behind each one?' },
-      { speaker: 'Daniel', line: 'A check that runs when I commit, when I write the message, and when I push. And I suppose the tests need engine accounts, so I should sign up for those first.' },
-      { speaker: 'Feynman', line: 'The step says the test suite needs no engine binaries and no paid accounts. It needs PostgreSQL, and it reads VIBEY_TEST_DATABASE_URL, which defaults to postgresql://$USER@localhost:5432/vibey_test. Where would you point it if your database lives somewhere else?' },
-      { speaker: 'Daniel', line: 'I would set VIBEY_TEST_DATABASE_URL to my own address, and the role in it needs CREATEDB. So setup is tools, a local database, and hooks on three doors.' },
-      { speaker: 'Feynman', line: 'Yes, and no accounts appear anywhere in that list. I do not know why the role needs CREATEDB, so I would read CONTRIBUTING.md for the reason. Short version: install the hooks, point the tests at your own PostgreSQL, and the checklist travels with you. Which door will you meet first?' },
+      { speaker: 'Feynman', line: 'vibey starts by asking, and it keeps asking until the specification is testable. What do you think testable means here?' },
+      { speaker: 'Daniel', line: 'That I have described the feature clearly. "A booking page for a small clinic" sounds clear to me.' },
+      { speaker: 'Feynman', line: 'Picture telling a builder you want a nice kitchen. You both nod, and each of you sees a different kitchen. What would you have to add before either of you could check the finished one?' },
+      { speaker: 'Daniel', line: 'Measurements, and where the sink goes. For the booking page, what happens when two people pick the same slot.' },
+      { speaker: 'Feynman', line: 'Those are acceptance criteria, and each one ends in a yes or a no. What will you do when you have no opinion on a question?' },
+      { speaker: 'Daniel', line: 'Take the default and move on. Then I suppose it starts building the moment the last question is answered.' },
+      { speaker: 'Feynman', line: 'It waits for you. The build begins when you run vibey design accept in your own terminal. Short version: it asks, you answer or take the default, and your yes starts the work. Which question would you want it to ask about your own project?' },
     ],
   },
   {
-    title: 'Run the gates',
-    body: 'The gates are a ladder, and each level holds everything the one below it holds. A commit runs ruff and a secret scan. A push adds `mypy --strict`, the import rules, and the tests your change can affect, with branch coverage on the lines you changed. CI adds bandit, pip-audit, and a 100% branch-coverage floor on every layer except the terminal interface. Start with the chaos test, which needs only PostgreSQL. To run the full set on your own machine, push with `VIBEY_PREPUSH_FULL=1`.',
-    commands: ['uv run pytest tests/infrastructure/db/test_chaos.py -q'],
-    links: [],
+    title: 'It builds while you do something else',
+    body: 'Each piece is built in its own git worktree, checked, and repaired when a check fails. The result lands on an integration branch and your main branch is left alone. If an agent dies or a usage window closes, the next worker carries on from the ledger.',
     dialogue: [
-      { speaker: 'Feynman', line: 'A gate is a question the code must answer yes to before it moves on. vibey stacks its gates like a ladder: commit, push, then CI. Why would a project put the small questions first?' },
-      { speaker: 'Daniel', line: 'Because they are quick. A commit happens many times an hour, so it should only ask what it can answer in a moment.' },
-      { speaker: 'Feynman', line: 'Picture proofreading your own letter before it goes in the post box. You check the spelling as you write, read it through before you seal it, and the post office checks the address. What does each level of the ladder check?' },
-      { speaker: 'Daniel', line: 'A commit runs ruff and looks for secrets. A push adds the types, the import rules, and the tests my change can affect. CI adds bandit, pip-audit, and the coverage floors.' },
-      { speaker: 'Feynman', line: 'Good. Now a word you used: what is a floor in a coverage floor?' },
-      { speaker: 'Daniel', line: 'The lowest allowed. A layer under 100% branch coverage fails the gate, and the terminal interface is the one layer without a floor.' },
-      { speaker: 'Feynman', line: 'Right. The chaos test is a fine first run. It gives 8 workers 500 jobs, abandons about one claim in five, and fails if any job is lost or committed twice. Short version: small questions early, big ones in CI, and VIBEY_PREPUSH_FULL=1 when you want them all at your desk. Which level will you meet first?' },
+      { speaker: 'Feynman', line: 'Once you accept, vibey builds without you. Each piece of work gets its own git worktree. Why give every piece a separate copy?' },
+      { speaker: 'Daniel', line: 'So two pieces never trip over each other, and a half-finished one cannot break my main branch.' },
+      { speaker: 'Feynman', line: 'Good. Picture a workshop with several benches and one logbook by the door. A worker goes home sick in the middle of a job. How does the next one know where to start?' },
+      { speaker: 'Daniel', line: 'They ask the first worker what was done.' },
+      { speaker: 'Feynman', line: 'The first worker has gone home. What is still in the room?' },
+      { speaker: 'Daniel', line: 'The logbook. So every step is written down as it happens, and the next worker reads the last line and carries on.' },
+      { speaker: 'Feynman', line: 'That logbook is the ledger, a table in PostgreSQL that takes new rows and refuses changes to old ones. Short version: separate benches, one logbook, and any worker can pick up from the last line. Where would you look to see how far the work has got?' },
     ],
   },
   {
-    title: 'Pick an issue',
-    body: 'Start with an issue labelled `good first issue` or `help wanted`, or with an open bug. Read CONTRIBUTING.md and the short list of non-negotiables in CLAUDE.md first, because the gates enforce both. Take usage questions to Discussions.',
-    commands: [],
-    links: [
-      { label: 'Good first issues', href: VIBEY.goodFirstIssues },
-      { label: 'Help wanted', href: VIBEY.helpWanted },
-      { label: 'Open bugs', href: VIBEY.bugs },
-      { label: 'The non-negotiables', href: VIBEY.nonNegotiables },
-      { label: 'Discussions', href: VIBEY.discussions },
-    ],
+    title: 'You decide on the result',
+    body: 'vibey reviews the change against the specification and brings it back to you. `vibey gates` lists what is waiting, and your verdict closes it. Nothing is deployed unless you opt in, so staying on your own machine is a complete finish.',
     dialogue: [
-      { speaker: 'Feynman', line: 'Picking an issue starts with reading, because the gates enforce the rules in CONTRIBUTING.md and the short list of non-negotiables in CLAUDE.md. Where would you start looking for work?' },
-      { speaker: 'Daniel', line: 'The issue list, and I would read the rules once my change is written.' },
-      { speaker: 'Feynman', line: 'Think of learning the rules of a board game after you have moved a piece. The gates will check your move against those rules, so the reading comes first. Where does the step say to look for work?' },
-      { speaker: 'Daniel', line: 'Issues labelled good first issue or help wanted, or an open bug. And if I have a question about how to use vibey, I open an issue about it.' },
-      { speaker: 'Feynman', line: 'The step sends usage questions to Discussions. Why might a project give questions their own place?' },
-      { speaker: 'Daniel', line: 'I would guess so the issue list holds work to pick up, and a question there would sit among the tasks.' },
-      { speaker: 'Feynman', line: 'A fair guess, though the step gives no reason, so I hold it loosely. Which two documents do you read before you choose?' },
-      { speaker: 'Daniel', line: 'CONTRIBUTING.md and the non-negotiables in CLAUDE.md, since the gates enforce both.' },
-      { speaker: 'Feynman', line: 'Short version: read the two documents, pick a labelled issue or an open bug, and ask usage questions in Discussions. Which label would you try first?' },
-    ],
-  },
-  {
-    title: 'Branch from develop and commit conventionally',
-    body: 'Commit messages follow Conventional Commits (`feat`, `fix`, `docs`, …). The commit-msg hook appends the `Made-With:` provenance trailer. A commit made in the GitHub web UI skips the hooks and fails the Provenance check.',
-    commands: ['git checkout -b feature/short-description develop'],
-    links: [],
-    dialogue: [
-      { speaker: 'Feynman', line: 'A commit message has two jobs here. It follows Conventional Commits, with types such as feat, fix, and docs, and it carries the Made-With: provenance trailer. Who do you think writes the trailer?' },
-      { speaker: 'Daniel', line: 'I do, at the bottom of every message.' },
-      { speaker: 'Feynman', line: 'The step says the commit-msg hook appends it. Picture a mail room that stamps every parcel on its way out, so no sender has to remember. What happens to a parcel that skips the mail room?' },
-      { speaker: 'Daniel', line: 'It goes out without a stamp. So a commit made in the GitHub web UI skips the hooks and gets no trailer.' },
-      { speaker: 'Feynman', line: 'And the step says that commit fails the Provenance check. Now the branch: git checkout -b feature/short-description develop. Why start from develop, do you think?' },
-      { speaker: 'Daniel', line: 'Because my pull request goes into develop, so I start from the place it will land.' },
-      { speaker: 'Feynman', line: 'That fits the next step, where the pull request opens into develop. Can you say the whole step back in one breath?' },
-      { speaker: 'Daniel', line: 'Branch from develop, commit on my machine so the hook adds Made-With:, and write Conventional Commits.' },
-      { speaker: 'Feynman', line: 'Short version: start from develop, commit where the hooks run, and let the hook write the trailer. What will you name your branch?' },
-    ],
-  },
-  {
-    title: 'Open a pull request into develop',
-    body: 'A person reviews your pull request while CI runs the gates again on a clean machine. Once it is green and approved, a maintainer merges it, squashed, into develop. Later, develop is promoted to main, and a push to main publishes the release.',
-    commands: [],
-    links: [{ label: 'Code of Conduct', href: VIBEY.codeOfConduct }],
-    dialogue: [
-      { speaker: 'Feynman', line: 'Your part ends when the pull request is open. CI runs the gates again on a clean machine and a person reviews the change. Why run gates twice, when you ran them before you pushed?' },
-      { speaker: 'Daniel', line: 'My machine might have something installed that nobody else has. A clean machine would notice.' },
-      { speaker: 'Feynman', line: 'A good reason. Picture a recipe that works in your kitchen. You learn whether it is a recipe when someone cooks it in theirs. What has to be true before the change is merged?' },
-      { speaker: 'Daniel', line: 'It has to be green and approved. Then a maintainer merges it, and it lands in main and is published.' },
-      { speaker: 'Feynman', line: 'You skipped a stop. The change is squashed into develop first. Later develop is promoted to main, and a push to main publishes the release. Where does your change land first?' },
-      { speaker: 'Daniel', line: 'In develop, as one squashed commit. Main comes later, and the release after that.' },
-      { speaker: 'Feynman', line: 'Short version: open it into develop, answer the review, and let the two checks do their work. The step also links the Code of Conduct. Which of the two, green or approved, can you settle before you push?' },
+      { speaker: 'Feynman', line: 'The last word is yours. vibey reviews the change against the specification, and then it stops at a gate. What is a gate for, when the checks have already passed?' },
+      { speaker: 'Daniel', line: 'The checks can only ask what someone thought to write down. I might notice something nobody wrote down.' },
+      { speaker: 'Feynman', line: 'Picture a tailor who measures every seam and still asks you to try the jacket on. What does the fitting catch that the tape missed?' },
+      { speaker: 'Daniel', line: 'Whether I can lift my arms. And once I say yes, the change goes live.' },
+      { speaker: 'Feynman', line: 'Your yes closes the review. Going live is a second question, and you can answer that one with stay local. What does that leave you with?' },
+      { speaker: 'Daniel', line: 'A finished change on an integration branch, on my own machine, and a record of how it got there.' },
+      { speaker: 'Feynman', line: 'Short version: the checks ask what was written down, you judge the rest, and nothing is deployed until you opt in. What would you hand it first?' },
     ],
   },
 ];
 
-export interface HelpWanted {
+export interface TryIdea {
   title: string;
+  /** Plain text; `backticks` render as inline code. */
   body: string;
   source: Source;
 }
 
-/** Where a contribution does the most good right now. */
-export const helpWanted: HelpWanted[] = [
+/** Good first things to do with vibey, each linked to the guide that covers it. */
+export const thingsToTry: TryIdea[] = [
   {
-    title: 'Run the whole pipeline on a real project',
-    body: 'The full pipeline was validated live on an earlier set of engines, and that run has not been repeated on the engines vibey uses today. Take a project you care about from the first question to the review, and report where it breaks.',
-    source: { label: 'What vibey does not do yet', href: VIBEY.limits },
+    title: 'Something small you need',
+    body: 'A command-line tool, a one-page site, the script you keep putting off. A small project shows you the whole path, from the first question to the review, before you trust it with more.',
+    source: { label: 'The quickstart', href: VIBEY.quickstart },
   },
   {
-    title: 'Compare the local engine with a paid one',
-    body: 'The default engine is the Claude Code CLI. Switch on gptossloop (GPT-OSS 20B on Ollama) and the same work can run on your own machine. How the two compare on the same specification is an open question.',
+    title: 'One change to a repository you already have',
+    body: 'Point `vibey new --repo` at it and ask for one change. The result lands on an integration branch, so your main branch stays as you left it.',
+    source: { label: 'Drive a project', href: VIBEY.driveAProject },
+  },
+  {
+    title: 'One sentence, from the session you already use',
+    body: 'Run `vibey connect`, start the hub, and tell Claude Code, Codex, Cursor, or VS Code what to build. The design questions come back to the same chat.',
+    source: { label: 'Say it in one sentence', href: VIBEY.oneSentence },
+  },
+  {
+    title: 'A local model on your own hardware',
+    body: 'Switch on gptossloop (GPT-OSS 20B on Ollama) and builds run on your own machine at no cost per token. It needs 24 GB of memory, and it is slower and weaker than the paid engines, so give it a small job.',
     source: { label: 'Run vibey on local models', href: VIBEY.localModels },
   },
   {
-    title: 'Fix a reported bug',
-    body: 'Open bugs are a fast way to learn the codebase. A fix lands with its tests, under the same 100% branch-coverage floor as everything else.',
-    source: { label: 'Open bugs', href: VIBEY.bugs },
+    title: 'Pull the plug on it',
+    body: 'Stop a worker in the middle of a build and start another. When the first one’s lease lapses, the job is picked up again from the last recorded row.',
+    source: { label: 'What happens when an agent crashes', href: VIBEY.crashRecovery },
   },
   {
-    title: 'Add an engine',
-    body: 'The *loop contract is small and documented: a run directory, an exit code for graceful wind-down, a completion marker, and a verdict fence. gptossloop and qwenloop, the local engines, are the newest examples of implementing it. The Cursor and Antigravity runners were retired (ADR-0078), so the pool is now claudeloop and codexloop (paid) and the local engines.',
-    source: { label: 'The local runner’s README', href: VIBEY.localRunner },
-  },
-  {
-    title: 'Add a skill',
-    body: 'vibey-skills is a marketplace of evidence-grounded practitioner references. Every claim cites the standard, vendor document, or paper it comes from, so bring the citation with the skill.',
-    source: { label: 'The repository', href: VIBEY.repo },
-  },
-  {
-    title: 'Improve the docs',
-    body: 'The documentation is the product, and it is also published as a book and a research paper on every release. If you had to read the source to find something out, the doc was wrong.',
-    source: { label: 'The docs', href: VIBEY.docs },
+    title: 'Read back what it did',
+    body: 'Run `vibey ledger show` when it finishes. The questions, answers, decisions, and costs are all there, in a table that refuses edits.',
+    source: { label: 'Keep a tamper-evident record', href: VIBEY.auditRecord },
   },
 ];
 

@@ -7,7 +7,7 @@ import { FREELANCE_SUMMARY } from '../freelance';
 
 describe('tracks', () => {
   it('are in priority order: developers, freelance, academia, governments, nonprofits, industry', () => {
-    expect(tracks.map((t) => t.id)).toEqual(['contributors', 'clients', 'academia', 'governments', 'nonprofits', 'employers']);
+    expect(tracks.map((t) => t.id)).toEqual(['developers', 'clients', 'academia', 'governments', 'nonprofits', 'employers']);
     expect(tracks.map((t) => t.title)).toEqual([
       'Open-source developers',
       'Freelance projects',
@@ -37,9 +37,9 @@ describe('tracks', () => {
   });
 
   it('lead with the developer audience from /join-me, word for word', () => {
-    const [contributors] = tracks;
-    expect(contributors.summary).toBe(audiences[0].summary);
-    expect(contributors.href).toBe('/join-me#developers');
+    const [developers] = tracks;
+    expect(developers.summary).toBe(audiences[0].summary);
+    expect(developers.href).toBe('/join-me#developers');
   });
 
   it('describe freelance work from its own source as track 2', () => {

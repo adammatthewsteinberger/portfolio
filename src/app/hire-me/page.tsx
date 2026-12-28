@@ -212,8 +212,8 @@ export default function HireMePage() {
           .
         </p>
         <p className="text-sm text-[var(--color-text-muted)] mt-6">
-          Prefer to contribute first?{' '}
-          <Link href="/join-me#developers" className="hover:underline">Help build vibey: how to get started</Link>.
+          Prefer to see the work first?{' '}
+          <Link href="/join-me#developers" className="hover:underline">Try vibey on your own machine</Link>.
           {' '}Need one defined piece of work done?{' '}
           <Link href="/freelance" className="hover:underline">See the fixed-scope packages</Link>.
         </p>

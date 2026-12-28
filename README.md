@@ -1,6 +1,6 @@
 # portfolio
 
-Source for [vibewithadam.matthewsteinberger.com](https://vibewithadam.matthewsteinberger.com): Adam Matthew Steinberger's site and the front door to vibey, his free and open-source AI principal software engineer. It is for three audiences, in this order: developers who want to help build vibey, governments and military, and universities and academia. Portfolio, blog, a free 33-article course on AI chatbots for business, and an "Ask about Adam" widget that answers from the site's own content, all in one Next.js app. Full-page chat also lives at [chatwithadam.matthewsteinberger.com](https://chatwithadam.matthewsteinberger.com). Deprecated hosts (`hire.adam.*`, `chat.adam.*`) 301 to the canonical pair.
+Source for [vibewithadam.matthewsteinberger.com](https://vibewithadam.matthewsteinberger.com): Adam Matthew Steinberger's site and the front door to vibey, his free and open-source AI principal software engineer. It is for three audiences, in this order: developers who want to try vibey, governments and military, and universities and academia. Portfolio, blog, a free 33-article course on AI chatbots for business, and an "Ask about Adam" widget that answers from the site's own content, all in one Next.js app. Full-page chat also lives at [chatwithadam.matthewsteinberger.com](https://chatwithadam.matthewsteinberger.com). Deprecated hosts (`hire.adam.*`, `chat.adam.*`) 301 to the canonical pair.
 
 [![Live site](https://img.shields.io/badge/live-vibewithadam.matthewsteinberger.com-0a7ea4)](https://vibewithadam.matthewsteinberger.com)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black)](https://nextjs.org)
@@ -9,7 +9,7 @@ Source for [vibewithadam.matthewsteinberger.com](https://vibewithadam.matthewste
 
 ## Why this repo exists
 
-- **It's the invitation, and it runs.** The primary page, [/join-me](https://vibewithadam.matthewsteinberger.com/join-me), walks a developer from clone to first pull request on vibey, then speaks to governments and the military, then to universities. Instead of a slide about RAG, the homepage has a RAG widget you can poke at.
+- **It's the invitation, and it runs.** The primary page, [/join-me](https://vibewithadam.matthewsteinberger.com/join-me), walks a developer through a first project with vibey, then speaks to governments and the military, then to universities. Instead of a slide about RAG, the homepage has a RAG widget you can poke at.
 - **RAG with the boring parts included.** Feature flag, honeypot, per-IP rate limit, daily spend cap, 6-turn session cap, prompt that refuses to invent facts. All in `src/app/api/ask/` and `src/lib/ask/`.
 - **Content is Markdown.** 115 blog posts, 33 Novice to Navigator articles, and 20 case studies, each a `.md` file with typed frontmatter.
 - **Discoverability surfaces built in.** RSS (`/feed.xml`), sitemap, `llms.txt`, JSON-LD, per-page OG images.
@@ -88,7 +88,7 @@ Production deploys to Cloudflare Workers from `.github/workflows/deploy.yml` on 
 
 - [`AGENTS.md`](./AGENTS.md): the canonical agent/contributor guide (schemas, conventions, RAG internals). `CLAUDE.md`, `WARP.md`, `GEMINI.md`, `.agent`, `.agents` are symlinks to it.
 - [`SECURITY.md`](./SECURITY.md) · [`CONTRIBUTING.md`](./CONTRIBUTING.md) · [`LICENSE`](./LICENSE)
-- Live: [Join me](https://vibewithadam.matthewsteinberger.com/join-me) · [Work](https://vibewithadam.matthewsteinberger.com/work) · [Writing](https://vibewithadam.matthewsteinberger.com/writing) · [Novice to Navigator](https://vibewithadam.matthewsteinberger.com/novice-to-navigator) · [Books](https://vibewithadam.matthewsteinberger.com/books) · [Open source](https://vibewithadam.matthewsteinberger.com/open-source) · [RSS](https://vibewithadam.matthewsteinberger.com/feed.xml) · [llms.txt](https://vibewithadam.matthewsteinberger.com/llms.txt)
+- Live: [Try vibey](https://vibewithadam.matthewsteinberger.com/join-me) · [Work](https://vibewithadam.matthewsteinberger.com/work) · [Writing](https://vibewithadam.matthewsteinberger.com/writing) · [Novice to Navigator](https://vibewithadam.matthewsteinberger.com/novice-to-navigator) · [Books](https://vibewithadam.matthewsteinberger.com/books) · [Open source](https://vibewithadam.matthewsteinberger.com/open-source) · [RSS](https://vibewithadam.matthewsteinberger.com/feed.xml) · [llms.txt](https://vibewithadam.matthewsteinberger.com/llms.txt)
 
 ## Related repos
 

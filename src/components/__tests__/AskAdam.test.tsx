@@ -238,7 +238,7 @@ describe('AskAdam', () => {
     fetchMock.mockResolvedValueOnce({
       ok: false,
       body: null,
-      json: async () => ({ message: 'The coffee has run out. Send more, please ☕ (Or join us at /join-me; we can use every hand.)' }),
+      json: async () => ({ message: 'The coffee has run out. Send more, please ☕ (Meanwhile, vibey is ready to try at /join-me.)' }),
     });
     global.fetch = fetchMock;
     const user = userEvent.setup();
@@ -472,7 +472,7 @@ describe('AskAdam', () => {
 
       expect(screen.queryByRole('button', { name: /ask about adam/i })).not.toBeInTheDocument();
       await waitFor(() => {
-        expect(screen.getByText(/ask about adam's work, vibey, or how to get involved/i)).toBeInTheDocument();
+        expect(screen.getByText(/ask about adam's work, vibey, or how to try it/i)).toBeInTheDocument();
       });
     });
 
@@ -517,7 +517,7 @@ describe('AskAdam', () => {
 
       const region = await screen.findByRole('region', { name: 'Ask about Adam' });
       expect(region).toHaveTextContent(/resting right now/i);
-      expect(screen.getByRole('link', { name: 'Join Me' })).toHaveAttribute('href', '/join-me');
+      expect(screen.getByRole('link', { name: 'Try vibey' })).toHaveAttribute('href', '/join-me');
       expect(screen.queryByRole('link', { name: /hire me/i })).not.toBeInTheDocument();
       expect(screen.getByRole('link', { name: 'get in touch' })).toHaveAttribute('href', '/contact');
       expect(screen.queryByPlaceholderText(/ask a question/i)).not.toBeInTheDocument();

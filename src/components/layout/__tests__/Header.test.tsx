@@ -11,8 +11,8 @@ describe('Header', () => {
     );
   });
 
-  // The tracks: Join Me, Freelance, Hire Me, then the contributors pill.
-  it('renders the desktop nav items, with Join Me, then Freelance, then Hire Me, and no executive link', () => {
+  // The tracks: Try vibey, Freelance, Hire Me, then the release pill.
+  it('renders the desktop nav items, with Try vibey, then Freelance, then Hire Me, and no executive link', () => {
     render(<Header />);
     expect(document.querySelector('a[href="/hire-me"]')).not.toBeNull();
     expect(document.querySelector('a[href^="/for-executives"]')).toBeNull();
@@ -23,15 +23,15 @@ describe('Header', () => {
     expect(screen.getAllByRole('link', { name: 'Expertise' }).length).toBeGreaterThan(0);
     expect(screen.getAllByRole('link', { name: 'Work' }).length).toBeGreaterThan(0);
     expect(screen.getAllByRole('link', { name: 'Writing' }).length).toBeGreaterThan(0);
-    const joinMe = screen.getAllByRole('link', { name: 'Join Me' });
+    const joinMe = screen.getAllByRole('link', { name: 'Try vibey' });
     expect(joinMe[0]).toHaveAttribute('href', '/join-me');
     const navLinks = Array.from(document.querySelectorAll('nav .lg\\:flex a')).map((a) => a.textContent);
-    expect(navLinks.slice(-4)).toEqual(['Join Me', 'Freelance', 'Hire Me', 'Contributors welcome']);
+    expect(navLinks.slice(-4)).toEqual(['Try vibey', 'Freelance', 'Hire Me', 'Stable release is out']);
   });
 
-  it('shows a contributors pill that links to the developer section, never an availability pill', () => {
+  it('shows a release pill that links to the developer section, never an availability pill', () => {
     render(<Header />);
-    const pill = screen.getByRole('link', { name: 'Contributors welcome' });
+    const pill = screen.getByRole('link', { name: 'Stable release is out' });
     expect(pill).toHaveAttribute('href', '/join-me#developers');
     expect(document.body.textContent).not.toMatch(/available/i);
   });
@@ -59,7 +59,7 @@ describe('Header', () => {
     expect(screen.getByRole('button', { name: 'Open menu' })).toBeInTheDocument();
   });
 
-  it('opens the mobile menu on click, and it contains the nav links, Hire Me, contact, and the contributors pill, and none of the retired pages', () => {
+  it('opens the mobile menu on click, and it contains the nav links, Hire Me, contact, and the release pill, and none of the retired pages', () => {
     render(<Header />);
 
     fireEvent.click(screen.getByRole('button', { name: 'Open menu' }));
@@ -73,10 +73,10 @@ describe('Header', () => {
     expect(dialog.querySelector('a[href="/services"]')).not.toBeInTheDocument();
     expect(dialog.querySelector('a[href^="/for-executives"]')).not.toBeInTheDocument();
     expect(dialog.querySelector('a[href="/contact"]')).toBeInTheDocument();
-    expect(dialog.querySelector('a[href="/join-me#developers"]')).toHaveTextContent('Contributors welcome');
+    expect(dialog.querySelector('a[href="/join-me#developers"]')).toHaveTextContent('Stable release is out');
   });
 
-  it('closes the mobile menu when the contributors pill inside it is clicked', () => {
+  it('closes the mobile menu when the release pill inside it is clicked', () => {
     render(<Header />);
     fireEvent.click(screen.getByRole('button', { name: 'Open menu' }));
     const pill = screen.getByRole('dialog').querySelector('a[href="/join-me#developers"]') as HTMLElement;

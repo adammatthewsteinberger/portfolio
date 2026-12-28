@@ -8,9 +8,9 @@ describe('Footer', () => {
     expect(document.querySelector('footer')).toBeInTheDocument();
   });
 
-  it('renders the navigation links, Join Me first', () => {
+  it('renders the navigation links, Try vibey first', () => {
     render(<Footer />);
-    const joinMe = screen.getByRole('link', { name: /join me/i });
+    const joinMe = screen.getByRole('link', { name: /try vibey/i });
     expect(joinMe).toHaveAttribute('href', '/join-me');
     expect(document.querySelector('footer a')).toBe(joinMe);
     expect(screen.getByRole('link', { name: /ask about adam/i })).toHaveAttribute('href', '/chat');
