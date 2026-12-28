@@ -25,25 +25,25 @@ export const vibeyGuarantees: Evidence[] = [
   {
     claim: 'No work is lost when an agent dies',
     proof:
-      'Every decision, finding, and handoff is a row in an append-only PostgreSQL ledger; UPDATE and DELETE are no-ops. Chaos test: 500 jobs, 8 workers, 20% dropped mid-job. None lost, none run twice.',
+      'Every decision, finding, and handoff is a row in an append-only PostgreSQL ledger; UPDATE and DELETE are no-ops. Chaos test: 500 jobs, 8 workers, about one claim in five abandoned mid-job. It passes only when no job is lost and none is committed twice.',
     href: '/work/vibey-conductor',
   },
   {
     claim: 'No vendor owns the build',
     proof:
-      'One queue carries a change from spec interview through design, build, and review across Claude Code, OpenAI Codex, and local models (GPT-OSS on Ollama, or Qwen), local engines first and a paid one only when no local one can. A cross-vendor handoff must pass a model-free no-loss check or it retries, escalates, or parks for a human.',
+      'One queue carries a change from spec interview through design, build, and review. It builds with the Claude Code CLI by default, with OpenAI Codex, or with a local model you switch on (GPT-OSS on Ollama, or Qwen). A cross-vendor handoff must pass a model-free no-loss check or it retries, escalates, or parks for a human.',
     href: '/work/vibey-conductor',
   },
   {
     claim: 'A human decides only where it matters',
     proof:
-      'Workers claim jobs under SKIP LOCKED leases and run unattended. They stop at recorded approval gates (design, review, budget) and nowhere else. The spend cap is enforced from the ledger.',
+      'Workers claim jobs under SKIP LOCKED leases and run unattended. They stop at recorded approval gates for design, review, deployment, and budget. A spending cap, once you set one, is counted from the ledger.',
     href: '/join-me',
   },
   {
     claim: 'The gates it asks of you, it passes itself',
     proof:
-      '100% branch-coverage floors in CI on the conductor, every runner, and the release tool. The Helm chart (KEDA, kopf operator) installs on minikube in CI. Every hard call is argued in one of 86 written architecture decision records.',
+      '100% branch-coverage floors in CI on every architectural layer except the terminal interface. The Helm chart (KEDA, kopf operator) installs on minikube in CI. Every hard call is argued in a written architecture decision record, and there are more than 140.',
     href: '/open-source',
   },
 ];

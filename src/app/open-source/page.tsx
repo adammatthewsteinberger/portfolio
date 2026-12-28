@@ -7,13 +7,13 @@ import { OG_IMAGE } from '@/lib/seo';
 export const metadata: Metadata = {
   title: 'Open Source',
   description:
-    'One MIT-licensed repository and one PyPI distribution, vibey-engine: the *loop family of autonomous AI-agent session runners, the vibey conductor and its release automation, a Claude Code skills marketplace, and a production Azure Functions bootstrap library.',
+    'One MIT-licensed repository and one PyPI distribution, vibey-engine: vibey, a free and open-source AI principal software engineer, with the *loop engines it builds on, its release automation, a Claude Code skills marketplace, and an Azure Functions bootstrap library.',
   alternates: { canonical: '/open-source' },
   openGraph: {
     images: [OG_IMAGE],
     title: 'Open Source | Adam Matthew Steinberger',
     description:
-      'One MIT-licensed repository and one PyPI distribution, vibey-engine: the *loop runners, the vibey conductor and its release automation, a Claude Code skills marketplace, and an Azure Functions bootstrap library.',
+      'One MIT-licensed repository and one PyPI distribution, vibey-engine: vibey, a free and open-source AI principal software engineer, with the *loop engines it builds on, its release automation, and a Claude Code skills marketplace.',
     url: 'https://vibewithadam.matthewsteinberger.com/open-source',
   },
 };
@@ -23,13 +23,13 @@ const families: { family: OpenSourcePackage['family']; title: string; blurb: str
     family: 'loop',
     title: 'The *loop engines',
     blurb:
-      'One contract, one onion architecture, five vendors. Each runner drives a different coding agent without ever blocking on a human, and tells an exhausted rate-limit window apart from exhausted credits so a build can rotate to another engine and keep going.',
+      'One contract, one architecture. Each engine drives a different coding agent: Claude Code by default, OpenAI Codex, or a local model you switch on. Each tells an exhausted rate-limit window apart from exhausted credits so a build can rotate to another engine and keep going.',
   },
   {
     family: 'vibey',
     title: 'vibey and its tooling',
     blurb:
-      'The conductor that turns those runners into autonomous delivery: spec interview, design pass, unattended build, review, opt-in deploy. Around it grew the release automation, the skills marketplace, and the Azure runtime layer.',
+      'The engineer around those agents: it interviews you, plans, builds, checks, repairs, and brings the result back for review, with deployment only if you opt in. Around it grew the release automation, the skills marketplace, and the Azure runtime layer.',
   },
 ];
 
@@ -44,7 +44,7 @@ const jsonLd = {
   '@type': 'SoftwareSourceCode',
   name: 'vibey',
   description:
-    'Open-source conductor for autonomous software delivery across a pool of coding agents, with its agent runners, release automation, skills marketplace, and platform library.',
+    'A free and open-source AI principal software engineer: a copilot for a Claude Code or Codex session, with its engines, release automation, skills marketplace, and platform library.',
   codeRepository: VIBEY_DISTRIBUTION.repo,
   url: VIBEY_DISTRIBUTION.pypi,
   programmingLanguage: 'Python',

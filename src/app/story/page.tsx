@@ -33,6 +33,7 @@ const timeline = [
   { year: 'Sep 2026', label: 'vibey on PyPI: the conductor and the whole *loop family in one MIT-licensed distribution' },
   { year: 'Oct 2026', label: 'vibey-engine: a local model runs the design interview and the build decomposition by default, with hybrid dispatch for paid overflow and the krypton apps' },
   { year: 'Nov 2026', label: 'engineering-influence on PyPI: an MIT-licensed pipeline that writes a book on a local model and builds the files KDP asks for' },
+  { year: 'Dec 2026', label: 'vibey reaches its first stable release: a free and open-source AI principal software engineer for Claude Code and Codex sessions' },
 ];
 
 const jsonLd = {
@@ -199,7 +200,7 @@ export default function StoryPage() {
               . Underneath all of it sat OIDC workload identity across 20 CI workflows in 9 repos,
               supply-chain scanning and keyless signing, and{' '}
               <a
-                href="https://github.com/the-vibey-project/vibey/tree/develop/src/vibey_tools/bootstrap"
+                href="https://github.com/the-vibey-project/vibey/tree/develop/docs/bootstrap"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[var(--color-accent-blue)] hover:underline"
