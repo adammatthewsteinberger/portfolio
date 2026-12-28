@@ -83,10 +83,10 @@ A novel swaps the research for a **story bible**, a small set of facts about who
 
 ## Run it
 
-Python 3.12 or newer, on macOS with Homebrew or Linux with apt-get. The repository's [README](https://github.com/adammatthewsteinberger/engineering-influence) has the whole path:
+Python 3.12 or newer, on macOS with Homebrew or Linux with apt-get. The repository's [README](https://github.com/the-vibey-project/engineering-influence) has the whole path:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/adammatthewsteinberger/engineering-influence/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/the-vibey-project/engineering-influence/main/install.sh | sh
 ei doctor --ready
 ei book create --kind nonfiction "how to keep herbs alive indoors" --budget-usd 5 \
   --out ./my-book --profile ~/.config/engineering-influence/author.toml
