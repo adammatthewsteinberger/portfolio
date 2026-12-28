@@ -17,7 +17,7 @@ import { OG_IMAGE } from '@/lib/seo';
 export const metadata: Metadata = {
   title: 'Join Me: Help Build vibey',
   description:
-    'I’m looking for developers to help build vibey, the open-source conductor for autonomous software delivery. Here is how to get started. Nonprofits, universities and academia, and governments and military each have their own section.',
+    'I’m looking for developers to help build vibey, a free and open-source AI principal software engineer. Here is how to get started. Nonprofits, universities and academia, and governments and military each have their own section.',
   alternates: { canonical: '/join-me' },
   openGraph: {
     images: [OG_IMAGE],
@@ -47,8 +47,9 @@ export default function JoinMePage() {
         <h1 className="text-4xl md:text-5xl font-bold text-[var(--color-text-primary)] mb-4">Join Me</h1>
         <p className="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">
           I&apos;m looking for developers to help build{' '}
-          <External href={VIBEY.repo}>vibey</External>, the open-source conductor that turns AI coding
-          agents into autonomous software delivery. Everything you need to get started is below.
+          <External href={VIBEY.repo}>vibey</External>, a free and
+          open-source AI principal software engineer that works beside Claude Code and Codex.
+          Everything you need to get started is below.
         </p>
         <p className="mt-4 text-[var(--color-text-primary)] max-w-2xl mx-auto">{INVITATION}</p>
         <nav aria-label="Sections on this page" className="mt-8">
@@ -79,15 +80,15 @@ export default function JoinMePage() {
             Help build vibey
           </h2>
           <p className="text-[var(--color-text-muted)]">
-            AI coding agents can write code. Delivery still means babysitting them: re-prompting when
-            one loses the thread, re-explaining everything after a crash, and watching a run die at
-            2am because one vendor&apos;s credits ran out. vibey takes that job over. It interviews you
-            until the spec is sharp, builds unattended across a pool of engines, and brings you back only
-            for the decisions that are yours.
+            AI coding agents write code fast. Shipping it well still takes an engineer: someone to pin
+            down the requirement, check the result, and pick the work back up after a crash or when one
+            vendor&apos;s credits run out at 2am. vibey does that part. It questions you until the
+            specification is testable, builds each piece in its own git worktree, runs the checks,
+            repairs what fails, and brings the result back for your decision.
           </p>
           <p className="text-[var(--color-text-muted)]">
-            It&apos;s MIT licensed and one <code>uv tool install</code> away. The whole family lives in{' '}
-            <External href={VIBEY.repo}>one repository</External>: the five <code>*loop</code> engines,
+            It&apos;s MIT licensed, and one command installs it. The whole family lives in{' '}
+            <External href={VIBEY.repo}>one repository</External>: vibey, the <code>*loop</code> engines,
             vibey-gh, vibey-skills, and vibey-bootstrap.
           </p>
           <p className="text-[var(--color-text-muted)]">
@@ -123,8 +124,8 @@ export default function JoinMePage() {
 
           <h3 className="text-2xl font-bold text-[var(--color-text-primary)] mt-10 mb-2">Run it before you change it</h3>
           <p className="text-[var(--color-text-muted)] mb-4">
-            The user&apos;s path takes about ten minutes and uses the same commands this site was built with.
-            It needs one agent login.
+            The installer takes about fifteen minutes, plus the download of a local model that stays off
+            until you switch it on. The default engine needs one Claude Code login.
           </p>
           <ol className="space-y-2 list-none pl-0">
             {quickstart.map((step) => (
@@ -159,7 +160,7 @@ export default function JoinMePage() {
               It got the mechanical work right: the page, the component variant, the footer and sitemap
               entries, the tests, and the docs. A human still had to fix three things afterward: the core
               routing criterion it skipped, a relative canonical, and first-person copy on a page that
-              speaks in the third person. That is where autonomous delivery stands in 2026, and it is
+              speaks in the third person. That run used an early version. It is still
               why the spec, the gates, and the review are the product.
             </p>
           </div>
@@ -198,7 +199,9 @@ export default function JoinMePage() {
               <a href="mailto:adam@matthewsteinberger.com" className={LINK}>adam@matthewsteinberger.com</a>{' '}
               with a few lines on the project and the people who would run it, or ask in{' '}
               <External href={VIBEY.discussions}>GitHub Discussions</External> if you would rather the answer
-              help others too.
+              help others too. The{' '}
+              <External href={VIBEY.nonprofitDemo}>non-profit demo</External> walks one project through and
+              says where it stops.
             </p>
             <p className="text-sm text-[var(--color-text-muted)] mb-0">
               This page claims no nonprofit customer, partnership, grant, or endorsement. vibey is
@@ -260,8 +263,8 @@ export default function JoinMePage() {
           </div>
           <p className="text-sm text-[var(--color-text-muted)] mt-6">
             The book also comes as an <External href={VIBEY.bookEpub}>EPUB</External> and as{' '}
-            <External href={VIBEY.bookPrint}>print-ready HTML</External>, and the companion paper on the
-            exact-head release calculus is <External href={VIBEY.companionPaper}>in the repository</External>.
+            <External href={VIBEY.bookPrint}>print-ready HTML</External>, and the exact-head release
+            calculus has <External href={VIBEY.releaseCalculus}>its own section of the paper</External>.
             This page claims no institutional affiliation or endorsement.
           </p>
         </div>
@@ -304,7 +307,8 @@ export default function JoinMePage() {
               a public issue. Ask public questions in{' '}
               <External href={VIBEY.discussions}>GitHub Discussions</External>. The longer case, written for a
               defense institution, is{' '}
-              <External href={VIBEY.governmentPage}>vibey-gh for governments</External>.
+              <External href={VIBEY.governmentPage}>vibey-gh for governments</External>, and the{' '}
+              <External href={VIBEY.governmentDemo}>government demo</External> walks one project through.
             </p>
             <p className="text-sm text-[var(--color-text-muted)] mb-0">
               This page claims no government or military customer, contract, clearance, accreditation,

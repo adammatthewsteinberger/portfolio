@@ -17,7 +17,7 @@ const TITLE = 'Adam Matthew Steinberger | Staff Software Architect & AI Automati
 // Search engines truncate near 155 characters: the open-source pitch comes first
 // and fits whole; availability lives in /hire-me's description.
 const DESCRIPTION =
-  'vibey: run a team of coding agents that can’t lose your work. Open-source conductor on an append-only PostgreSQL ledger. MIT on PyPI; contributors welcome.';
+  'vibey: a free, open-source AI principal software engineer for your Claude Code or Codex session, from the first question to reviewed code. Contributors welcome.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -54,14 +54,14 @@ export default function Home() {
         </h2>
         <div className="scanline mx-auto md:mx-0 mb-6" aria-hidden="true" />
         <p className="text-2xl font-semibold text-[var(--color-text-primary)] max-w-2xl mx-auto md:mx-0 mb-3">
-          Run a team of coding agents that can&apos;t lose your work.
+          AI coding agents write code fast. Shipping it well still takes an engineer.
         </p>
         <p className="text-lg text-[var(--color-text-muted)] max-w-2xl mx-auto md:mx-0 mb-4">
-          vibey carries a change from spec to reviewed merge across Claude Code, OpenAI Codex, and
-          local models (GPT-OSS on Ollama, Qwen), local engines first. Every decision is a row in an
-          append-only ledger, so when an agent dies, the next one starts from the last row. Driven via
-          CLI or the cross-platform krypton apps, it&apos;s free, MIT licensed, on PyPI, and this site is
-          built with it.
+          vibey is that engineer: free, open source, and a copilot for your Claude Code or Codex
+          session. It questions you until the specification is testable, builds in isolation, checks
+          its work, and leaves the last word to you. Every decision is a row in an append-only
+          ledger, so when an agent dies, the next one starts from the last row. The first stable
+          release came out in December 2026.
         </p>
         <p className="text-lg text-[var(--color-text-primary)] max-w-2xl mx-auto md:mx-0 mb-8">
           I&apos;m looking for developers to help build it. {INVITATION}
@@ -105,13 +105,13 @@ export default function Home() {
         </ol>
       </section>
 
-      {/* Run it in ten minutes */}
+      {/* Run it yourself */}
       <section className="container mx-auto px-4 py-12">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-2xl font-bold text-[var(--color-text-primary)] mb-2">Run the whole stack in ten minutes</h2>
+          <h2 className="text-2xl font-bold text-[var(--color-text-primary)] mb-2">Run it on your own machine</h2>
           <p className="text-[var(--color-text-muted)] mb-6">
-            Python 3.12+, PostgreSQL, one agent login. Free, generic, and the same commands this
-            site was built with.
+            macOS or Linux, and one Claude Code login. The installer takes about fifteen minutes, plus
+            the download of a local model that stays off until you switch it on.
           </p>
           <ol className="space-y-2 list-none pl-0">
             {quickstart.map((step) => (

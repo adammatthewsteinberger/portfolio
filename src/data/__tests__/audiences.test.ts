@@ -24,13 +24,13 @@ describe('the developer path', () => {
       'Open a pull request into develop',
     ]);
     const commands = getStartedSteps.flatMap((s) => s.commands);
-    expect(commands).toContain('git clone https://github.com/the-vibey-project/vibey.git && cd vibey');
-    expect(commands).toContain('uv sync --extra dev');
-    expect(commands).toContain('uv run pre-commit run --all-files --hook-stage pre-push');
+    expect(commands).toContain('git clone https://github.com/<you>/vibey.git && cd vibey');
+    expect(commands).toContain('uv run --extra dev vibey-gh setup');
+    expect(commands).toContain('uv run pytest tests/infrastructure/db/test_chaos.py -q');
     expect(commands).toContain('git checkout -b feature/short-description develop');
     const body = getStartedSteps.map((s) => s.body).join(' ');
     expect(body).toMatch(/Conventional Commits/);
-    expect(body).toMatch(/merge train/);
+    expect(body).toMatch(/a maintainer merges it, squashed, into develop/);
     expect(body).toMatch(/good first issue/);
   });
 
@@ -58,7 +58,7 @@ describe('claims', () => {
   it('tells nonprofits about license, cost ceiling, hardware, audit, approval, and docs, all from the repository', () => {
     expect(nonprofitClaims.map((c) => c.title)).toEqual([
       'Nothing to subscribe to',
-      'A bill that does not hinge on one vendor',
+      'A bill you can cap',
       'Runs on hardware you choose',
       'A record you can show a board or a funder',
       'Your people decide what ships',
@@ -67,8 +67,9 @@ describe('claims', () => {
     ]);
     const text = nonprofitClaims.map((c) => c.body).join(' ');
     expect(text).toMatch(/MIT licensed/);
-    expect(text).toMatch(/paid engine runs only when no local one can/);
-    expect(text).toMatch(/daily spend cap/);
+    // Spending is uncapped until someone sets a cap, and the page says so.
+    expect(text).toMatch(/uncapped until you set a cap/);
+    expect(text).toMatch(/--max-cycle-dollars/);
     // No dollar figure, discount, or savings claim: the repository shows none.
     expect(text).not.toMatch(/[$€£]\s?\d|\bsav(e|es|ing|ings)\b|\bfree of charge\b|\bdiscount/i);
   });
@@ -77,12 +78,13 @@ describe('claims', () => {
     const sovereign = governmentClaims[0];
     const nonprofitSpend = nonprofitClaims[1];
     expect(nonprofitSpend.body).not.toMatch(/(runs|operates|works) (fully|entirely|completely) (locally|offline)|air-gapped/i);
-    // vibey#115 closed with 4.x: design and decomposition run on the local gptossloop provider.
+    // The local engine is opt-in (ADR-0107); switched on, it covers design, decomposition, and build.
     expect(sovereign.body).toMatch(/decomposition/);
     expect(sovereign.body).toMatch(/gptossloop/);
     expect(sovereign.body).not.toMatch(/issue #115|still open/i);
-    // A paid engine still runs when no local one can; the page must not claim an end-to-end offline pipeline.
-    expect(sovereign.body).toMatch(/paid engine runs only when no local one can/);
+    // The default is a paid cloud engine and design research uses the web: the page must say both.
+    expect(sovereign.body).toMatch(/By default vibey builds with the Claude Code CLI/);
+    expect(sovereign.body).toMatch(/still searches the web/);
     expect(sovereign.body).not.toMatch(/(runs|operates|works) (fully|entirely|completely) (locally|offline)|air-gapped/i);
   });
 

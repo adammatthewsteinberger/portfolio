@@ -44,7 +44,7 @@ test.describe('Navigation', () => {
   test('package links point into the one vibey repository and PyPI distribution', async ({ page }) => {
     for (const path of ['/', '/open-source']) {
       await gotoAndDismiss(page, path);
-      await expect(page.locator('a[href="https://github.com/the-vibey-project/vibey/tree/develop/src/vibey_runners/claude"]').first()).toBeVisible();
+      await expect(page.locator('a[href="https://github.com/the-vibey-project/vibey/tree/develop/src/vibey/domain/claudeloop"]').first()).toBeVisible();
       await expect(page.locator('a[href="https://pypi.org/project/vibey-engine/"]').first()).toBeVisible();
       await expect(page.locator('a[href^="https://pypi.org/project/claudeloop"], a[href^="https://github.com/adammatthewsteinberger/claudeloop"]')).toHaveCount(0);
     }
