@@ -24,18 +24,17 @@ describe('openSourcePackages', () => {
     }
   });
 
-  it('points runners at src/vibey_runners, tools at src/vibey_tools, and only vibey at PyPI', () => {
+  it('points engines at src/vibey/domain, tools at their docs or plugins, and only vibey at PyPI', () => {
     const source = (name: string) => openSourcePackages.find((p) => p.name === name)!.links[0].href;
     const tree = `${VIBEY_DISTRIBUTION.repo}/tree/develop`;
-    expect(source('claudeloop')).toBe(`${tree}/src/vibey_runners/claude`);
-    expect(source('codexloop')).toBe(`${tree}/src/vibey_runners/codex`);
+    expect(source('claudeloop')).toBe(`${tree}/src/vibey/domain/claudeloop`);
+    expect(source('codexloop')).toBe(`${tree}/src/vibey/domain/codexloop`);
     // gptossloop and qwenloop are two engines of one local runner (ADR-0064).
-    expect(source('gptossloop')).toBe(`${tree}/src/vibey_runners/qwen`);
-    expect(source('qwenloop')).toBe(`${tree}/src/vibey_runners/qwen`);
-    expect(source('krypton')).toBe(`${VIBEY_DISTRIBUTION.docs}guides/downloads/`);
-    expect(source('vibey-gh')).toBe(`${tree}/src/vibey_tools/gh`);
-    expect(source('vibey-bootstrap')).toBe(`${tree}/src/vibey_tools/bootstrap`);
-    expect(source('vibey-skills')).toBe(`${tree}/src/vibey_tools/skills`);
+    expect(source('gptossloop')).toBe(`${tree}/src/vibey/domain/qwenloop`);
+    expect(source('qwenloop')).toBe(`${tree}/src/vibey/domain/qwenloop`);
+    expect(source('vibey-gh')).toBe(`${tree}/docs/gh`);
+    expect(source('vibey-bootstrap')).toBe(`${tree}/docs/bootstrap`);
+    expect(source('vibey-skills')).toBe(`${tree}/plugins`);
     const pypi = openSourcePackages.filter((p) => p.links.some((l) => l.href.startsWith('https://pypi.org/')));
     expect(pypi.map((p) => p.name)).toEqual(['vibey']);
     expect(VIBEY_DISTRIBUTION).toEqual({
@@ -54,7 +53,7 @@ describe('openSourcePackages', () => {
   });
 
   it('formats the names as an Oxford-comma list', () => {
-    expect(packageNameList()).toMatch(/^claudeloop, .*, and krypton$/);
+    expect(packageNameList()).toMatch(/^claudeloop, .*, and vibey-skills$/);
     expect(packageNameList(openSourcePackages.slice(0, 2))).toBe('claudeloop, and codexloop');
   });
 });
@@ -123,6 +122,30 @@ describe('no retired engines named as current', () => {
       .join('\n')
       .match(RETIRED_ENGINE);
     expect(hit?.[0] ?? null).toBeNull();
+  });
+});
+
+// ADR-0108 retired the krypton apps, and the source tree moved under src/vibey.
+// Copy may name krypton only as dated history: the story page's timeline row.
+describe('no retired app or source path named as current', () => {
+  const root = process.cwd();
+  const RETIRED = /krypton|src\/vibey_(?:runners|tools)\b/i;
+  const DATED_HISTORY = /^\s*\{ year: 'Oct 2026',/;
+  const surfaces = [
+    ...walk(path.join(root, 'src/app')),
+    ...walk(path.join(root, 'src/components')),
+    ...walk(path.join(root, 'src/data')),
+    path.join(root, 'public/llms.txt'),
+    path.join(root, 'README.md'),
+    path.join(root, 'src/content/projects/vibey-conductor.md'),
+  ];
+
+  it.each(surfaces.map((f) => [path.relative(root, f), f]))('%s names no retired app or path', (_rel, file) => {
+    const current = fs
+      .readFileSync(file, 'utf8')
+      .split('\n')
+      .filter((line) => !DATED_HISTORY.test(line) && !/ADR-0108 retired/.test(line));
+    expect(current.join('\n').match(RETIRED)?.[0] ?? null).toBeNull();
   });
 });
 

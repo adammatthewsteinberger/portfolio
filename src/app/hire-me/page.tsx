@@ -91,7 +91,7 @@ export default function HireMePage() {
 
         <div className="max-w-3xl mx-auto mt-6 flex flex-wrap gap-3 justify-center">
           <a
-            href="https://github.com/adammatthewsteinberger/resume/raw/main/adam-steinberger-resume.pdf"
+            href="https://github.com/adammatthewsteinberger/resume/raw/HEAD/adam-steinberger-resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-accent-blue)] hover:bg-[var(--color-accent-blue-light)] font-bold rounded-lg transition-colors no-underline"
@@ -136,8 +136,8 @@ export default function HireMePage() {
             <Link href="/work/vibey-conductor" className="text-[var(--color-accent-blue)] hover:underline">
               vibey
             </Link>
-            , a ledger-mediated conductor for coding agents, chaos-tested at 500 jobs with 20% of
-            workers dropped mid-job and none lost.
+            , a free and open-source AI principal software engineer, chaos-tested at 500 jobs with about
+            one claim in five abandoned mid-job and none lost.
           </p>
         </div>
       </section>

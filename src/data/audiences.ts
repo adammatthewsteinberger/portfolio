@@ -45,7 +45,7 @@ export const audiences: Audience[] = [
     title: 'Nonprofits',
     href: '/join-me#nonprofits',
     summary:
-      'MIT licensed with nothing to subscribe to, local models by preference so the bill does not hinge on one vendor, your own hardware, and and a ledger that can answer what a run did. All of it is checkable.',
+      'MIT licensed with nothing to subscribe to, a spending cap you set, a local model you can switch on to run on your own hardware, and a ledger that can answer what a run did. All of it is checkable.',
     cta: 'What vibey offers nonprofits',
   },
   {
@@ -61,7 +61,7 @@ export const audiences: Audience[] = [
     title: 'Governments and military',
     href: '/join-me#governments',
     summary:
-      'Local models by preference, an append-only ledger you can audit, provenance on every commit, and and review bound to the exact code it examined. All of it is MIT licensed and checkable.',
+      'An append-only ledger you can audit, provenance on every commit, review bound to the exact code it examined, and a local model you can switch on to keep every model call on your own hardware. All of it is MIT licensed and checkable.',
     cta: 'What vibey offers',
   },
 ];
@@ -81,7 +81,7 @@ export const VIBEY = {
   paperPdf: `${DOCS}/paper.pdf`,
   paperTitle:
     'Ledger-Mediated Orchestration: Vendor-Independent Autonomous Software Delivery over a Pool of Coding Agents',
-  companionPaper: `${BLOB}/src/vibey_tools/gh/docs/paper.md`,
+  releaseCalculus: `${DOCS}/paper/#exact-head-evaluation-and-the-release-calculus`,
   bookPdf: `${DOCS}/book.pdf`,
   bookEpub: `${DOCS}/book.epub`,
   bookPrint: `${DOCS}/book-print.html`,
@@ -95,13 +95,18 @@ export const VIBEY = {
   goodFirstIssues: issuesWithLabel('good first issue'),
   helpWanted: issuesWithLabel('help wanted'),
   bugs: issuesWithLabel('bug'),
-  sovereignDesignAdr: `${BLOB}/docs/architecture/decisions/0027-sovereign-design-provider.md`,
-  gptossloopAdr: `${BLOB}/docs/architecture/decisions/0064-gptossloop-is-the-sovereign-engine.md`,
-  localRunner: `${BLOB}/src/vibey_runners/qwen/README.md`,
+  defaultEngineAdr: `${BLOB}/docs/architecture/decisions/0107-claude-code-cli-is-the-default-engine.md`,
+  localModels: `${BLOB}/docs/guides/local-models-ollama.md`,
+  ownHardware: `${BLOB}/docs/guides/outcomes/run-agents-on-your-own-hardware.md`,
+  spendCap: `${BLOB}/docs/guides/outcomes/cap-agent-spending.md`,
+  localRunner: `${BLOB}/docs/qwenloop/README.md`,
+  limits: `${REPO}#limits`,
   everythingAsCodeAdr: `${BLOB}/docs/architecture/decisions/0018-everything-as-code.md`,
-  governmentPage: `${BLOB}/src/vibey_tools/gh/docs/government.md`,
-  doctrines: `${BLOB}/src/vibey_tools/gh/docs/doctrines.md`,
-  sd01: `${BLOB}/src/vibey_tools/gh/docs/sd-01-counterparties-trust-verification.md`,
+  governmentPage: `${BLOB}/docs/governance/government.md`,
+  governmentDemo: `${BLOB}/docs/guides/demos/government.md`,
+  nonprofitDemo: `${BLOB}/docs/guides/demos/non-profit.md`,
+  doctrines: `${BLOB}/docs/governance/doctrines.md`,
+  sd01: `${BLOB}/docs/governance/sd-01-counterparties-trust-verification.md`,
 } as const;
 
 export interface Source {
@@ -123,17 +128,15 @@ export interface GetStartedStep {
 export const getStartedSteps: GetStartedStep[] = [
   {
     title: 'Set up the repository',
-    body: 'You need Python 3.12+, PostgreSQL, and macOS or Linux. The test suite needs no engine binaries and no paid accounts. It reads `VIBEY_TEST_DATABASE_URL` (default `postgresql://$USER@localhost:5432/vibey_test`), and that role needs `CREATEDB`.',
+    body: 'You need Python 3.12+, uv, PostgreSQL, and macOS or Linux. Fork the repository, clone your fork, and run one setup command: it installs the dependencies and every hook, and says whether your test database can be reached. The test suite needs no engine binaries and no paid accounts. It reads `VIBEY_TEST_DATABASE_URL` (default `postgresql://$USER@localhost:5432/vibey_test`), and that role needs `CREATEDB`.',
     commands: [
-      'git clone https://github.com/the-vibey-project/vibey.git && cd vibey',
-      'uv sync --extra dev',
-      'uv run pre-commit install --hook-type pre-commit --hook-type commit-msg --hook-type pre-push',
-      'uv run vibey-gh install',
+      'git clone https://github.com/<you>/vibey.git && cd vibey',
+      'uv run --extra dev vibey-gh setup',
     ],
     links: [{ label: 'CONTRIBUTING.md', href: VIBEY.contributing }],
     dialogue: [
-      { speaker: 'Feynman', line: 'Setup means your machine can run the checks the project runs. You clone, run uv sync --extra dev, install three kinds of hook with pre-commit, and run vibey-gh install. Which of those steps do you think matters least?' },
-      { speaker: 'Daniel', line: 'The hooks. The clone and the sync give me code and packages, and hooks sound like decoration.' },
+      { speaker: 'Feynman', line: 'Setup means your machine can run the checks the project runs. You fork, clone, and run vibey-gh setup, which installs the packages and then the hooks. Which of the things it installs do you think matters least?' },
+      { speaker: 'Daniel', line: 'The hooks. The packages let me run the code, and hooks sound like decoration.' },
       { speaker: 'Feynman', line: 'Picture a workshop where the safety checklist hangs on the door. The door is where it gets read for you. The hooks are that checklist, hung on three doors: pre-commit, commit-msg, and pre-push. What do you think waits behind each one?' },
       { speaker: 'Daniel', line: 'A check that runs when I commit, when I write the message, and when I push. And I suppose the tests need engine accounts, so I should sign up for those first.' },
       { speaker: 'Feynman', line: 'The step says the test suite needs no engine binaries and no paid accounts. It needs PostgreSQL, and it reads VIBEY_TEST_DATABASE_URL, which defaults to postgresql://$USER@localhost:5432/vibey_test. Where would you point it if your database lives somewhere else?' },
@@ -143,19 +146,17 @@ export const getStartedSteps: GetStartedStep[] = [
   },
   {
     title: 'Run the gates',
-    body: 'Run the same seven gates CI runs: ruff lint and format, `mypy --strict`, the test suite with a 100% branch-coverage floor on each architectural layer, import-linter, bandit, and pip-audit. One command runs them the way the pre-push hook does.',
-    commands: ['uv run pre-commit run --all-files --hook-stage pre-push'],
+    body: 'The gates are a ladder, and each level holds everything the one below it holds. A commit runs ruff and a secret scan. A push adds `mypy --strict`, the import rules, and the tests your change can affect, with branch coverage on the lines you changed. CI adds bandit, pip-audit, and a 100% branch-coverage floor on every layer except the terminal interface. Start with the chaos test, which needs only PostgreSQL. To run the full set on your own machine, push with `VIBEY_PREPUSH_FULL=1`.',
+    commands: ['uv run pytest tests/infrastructure/db/test_chaos.py -q'],
     links: [],
     dialogue: [
-      { speaker: 'Feynman', line: 'A gate is a question the code must answer yes to before it moves on. There are seven, and they are the same seven CI runs. Why would a project ask you to run them yourself first?' },
-      { speaker: 'Daniel', line: 'To save CI time, I think. Or so the server does less work.' },
-      { speaker: 'Feynman', line: 'Maybe, though the step gives no reason. Picture proofreading your own letter before it goes in the post box. The post office checks it too, and you hear about the typo at your own desk. Where would you rather hear about it?' },
-      { speaker: 'Daniel', line: 'At my desk. So local and CI are the same check run twice, and passing here means passing there.' },
-      { speaker: 'Feynman', line: 'The step says CI runs the same seven gates, and one command runs them the way the pre-push hook does: uv run pre-commit run --all-files --hook-stage pre-push. Can you name what the seven check?' },
-      { speaker: 'Daniel', line: 'Ruff lint and ruff format, mypy --strict, the tests with a 100% branch-coverage floor on each architectural layer, import-linter, bandit, and pip-audit. That makes seven.' },
-      { speaker: 'Feynman', line: 'It does. Now a word you used: what is a floor in a coverage floor?' },
-      { speaker: 'Daniel', line: 'The lowest allowed. A layer under 100% branch coverage fails the gate.' },
-      { speaker: 'Feynman', line: 'Right. Short version: the seven gates run on your machine with one command, so you hear the verdict at your desk before CI repeats it. Which command was it?' },
+      { speaker: 'Feynman', line: 'A gate is a question the code must answer yes to before it moves on. vibey stacks its gates like a ladder: commit, push, then CI. Why would a project put the small questions first?' },
+      { speaker: 'Daniel', line: 'Because they are quick. A commit happens many times an hour, so it should only ask what it can answer in a moment.' },
+      { speaker: 'Feynman', line: 'Picture proofreading your own letter before it goes in the post box. You check the spelling as you write, read it through before you seal it, and the post office checks the address. What does each level of the ladder check?' },
+      { speaker: 'Daniel', line: 'A commit runs ruff and looks for secrets. A push adds the types, the import rules, and the tests my change can affect. CI adds bandit, pip-audit, and the coverage floors.' },
+      { speaker: 'Feynman', line: 'Good. Now a word you used: what is a floor in a coverage floor?' },
+      { speaker: 'Daniel', line: 'The lowest allowed. A layer under 100% branch coverage fails the gate, and the terminal interface is the one layer without a floor.' },
+      { speaker: 'Feynman', line: 'Right. The chaos test is a fine first run. It gives 8 workers 500 jobs, abandons about one claim in five, and fails if any job is lost or committed twice. Short version: small questions early, big ones in CI, and VIBEY_PREPUSH_FULL=1 when you want them all at your desk. Which level will you meet first?' },
     ],
   },
   {
@@ -200,19 +201,17 @@ export const getStartedSteps: GetStartedStep[] = [
   },
   {
     title: 'Open a pull request into develop',
-    body: 'You never press Merge. Once your pull request has one approval, a green `gates` check, and a passing PR-automation gate, the merge train squash-merges it into develop. Later, develop is promoted to main with a rebase merge, and every push to main publishes to PyPI.',
+    body: 'A person reviews your pull request while CI runs the gates again on a clean machine. Once it is green and approved, a maintainer merges it, squashed, into develop. Later, develop is promoted to main, and a push to main publishes the release.',
     commands: [],
     links: [{ label: 'Code of Conduct', href: VIBEY.codeOfConduct }],
     dialogue: [
-      { speaker: 'Feynman', line: 'You never press Merge. Once your pull request has one approval, a green gates check, and a passing PR-automation gate, the merge train squash-merges it into develop. Why might a project let a rule do the merging?' },
-      { speaker: 'Daniel', line: 'I would guess so nobody has to remember the button, and nobody presses it too early.' },
-      { speaker: 'Feynman', line: 'A fair guess, though the step gives no reason. Picture a train that leaves the moment every car is coupled. The three conditions are the couplings. Can you list them?' },
-      { speaker: 'Daniel', line: 'One approval, a green gates check, and a passing PR-automation gate. And after that it lands in main and publishes to PyPI.' },
-      { speaker: 'Feynman', line: 'You skipped a stop. After the merge train, the change sits in develop. Later develop is promoted to main with a rebase merge, and every push to main publishes to PyPI. Where does your change land first?' },
-      { speaker: 'Daniel', line: 'In develop, squash-merged. Main comes later, and PyPI after that.' },
-      { speaker: 'Feynman', line: 'Yes. The step also links the Code of Conduct. Which of the three conditions would you check first on your own pull request?' },
-      { speaker: 'Daniel', line: 'The gates check, since I can run those seven gates myself first.' },
-      { speaker: 'Feynman', line: 'Short version: meet the three conditions and the train merges you into develop. Where does it go after that?' },
+      { speaker: 'Feynman', line: 'Your part ends when the pull request is open. CI runs the gates again on a clean machine and a person reviews the change. Why run gates twice, when you ran them before you pushed?' },
+      { speaker: 'Daniel', line: 'My machine might have something installed that nobody else has. A clean machine would notice.' },
+      { speaker: 'Feynman', line: 'A good reason. Picture a recipe that works in your kitchen. You learn whether it is a recipe when someone cooks it in theirs. What has to be true before the change is merged?' },
+      { speaker: 'Daniel', line: 'It has to be green and approved. Then a maintainer merges it, and it lands in main and is published.' },
+      { speaker: 'Feynman', line: 'You skipped a stop. The change is squashed into develop first. Later develop is promoted to main, and a push to main publishes the release. Where does your change land first?' },
+      { speaker: 'Daniel', line: 'In develop, as one squashed commit. Main comes later, and the release after that.' },
+      { speaker: 'Feynman', line: 'Short version: open it into develop, answer the review, and let the two checks do their work. The step also links the Code of Conduct. Which of the two, green or approved, can you settle before you push?' },
     ],
   },
 ];
@@ -226,9 +225,14 @@ export interface HelpWanted {
 /** Where a contribution does the most good right now. */
 export const helpWanted: HelpWanted[] = [
   {
-    title: 'Test the sovereign path on a real project',
-    body: 'The design interview and the decomposition of a design into build work now run on a local model by default (gptossloop, on GPT-OSS 20B), and a paid engine runs only when no local one can. What is not yet known is how the local path compares with a paid engine on the same specification, and where it breaks. Run it on a project you care about and report what you find.',
-    source: { label: 'Decision record: gptossloop', href: VIBEY.gptossloopAdr },
+    title: 'Run the whole pipeline on a real project',
+    body: 'The full pipeline was validated live on an earlier set of engines, and that run has not been repeated on the engines vibey uses today. Take a project you care about from the first question to the review, and report where it breaks.',
+    source: { label: 'What vibey does not do yet', href: VIBEY.limits },
+  },
+  {
+    title: 'Compare the local engine with a paid one',
+    body: 'The default engine is the Claude Code CLI. Switch on gptossloop (GPT-OSS 20B on Ollama) and the same work can run on your own machine. How the two compare on the same specification is an open question.',
+    source: { label: 'Run vibey on local models', href: VIBEY.localModels },
   },
   {
     title: 'Fix a reported bug',
@@ -238,7 +242,7 @@ export const helpWanted: HelpWanted[] = [
   {
     title: 'Add an engine',
     body: 'The *loop contract is small and documented: a run directory, an exit code for graceful wind-down, a completion marker, and a verdict fence. gptossloop and qwenloop, the local engines, are the newest examples of implementing it. The Cursor and Antigravity runners were retired (ADR-0078), so the pool is now claudeloop and codexloop (paid) and the local engines.',
-    source: { label: 'Decision record: gptossloop', href: VIBEY.gptossloopAdr },
+    source: { label: 'The local runner’s README', href: VIBEY.localRunner },
   },
   {
     title: 'Add a skill',
@@ -270,14 +274,14 @@ export const nonprofitClaims: Claim[] = [
     source: { label: 'The license', href: VIBEY.license },
   },
   {
-    title: 'A bill that does not hinge on one vendor',
-    body: 'The design interview and the decomposition of a design into build work run on a local model by default (gptossloop, on GPT-OSS 20B served by Ollama), and a paid engine runs only when no local one can. In hybrid mode a paid engine takes overflow only after a wait, under a daily spend cap counted from the ledger, so the ceiling is written down before the run starts.',
-    source: { label: 'Decision record: gptossloop, the sovereign engine', href: VIBEY.gptossloopAdr },
+    title: 'A bill you can cap',
+    body: 'The software is free. The default engine is the Claude Code CLI, which bills your own account, and spending is uncapped until you set a cap. Set one per project with `--max-cycle-dollars`: when the ledger shows the cap is reached, the next piece of work waits for a person to grant more. A session already running can finish past it, so leave some headroom.',
+    source: { label: 'How to cap what agents spend', href: VIBEY.spendCap },
   },
   {
     title: 'Runs on hardware you choose',
-    body: 'vibey runs on your macOS or Linux hosts against your own PostgreSQL, with no cloud control plane. The local runner never downloads model weights on its own: you install the model you choose.',
-    source: { label: 'The local runner’s README', href: VIBEY.localRunner },
+    body: 'vibey runs on your macOS or Linux hosts against your own PostgreSQL, with no cloud control plane. Switch on the local engine, gptossloop, and the models can run there too, at no cost per token. The local model needs a machine with 24 GB of memory, and it is slower and weaker than the paid engines.',
+    source: { label: 'Run agents on your own hardware', href: VIBEY.ownHardware },
   },
   {
     title: 'A record you can show a board or a funder',
@@ -307,13 +311,13 @@ export const nonprofitClaims: Claim[] = [
  */
 export const governmentClaims: Claim[] = [
   {
-    title: 'Local models by preference',
-    body: 'The project’s governing rules make the local path the preferred way to run (sub-doctrine 8.a), because every paid platform can raise its price, change its terms, or refuse service. The design interview and the decomposition of a design into build work run on a local model by default: gptossloop, on GPT-OSS 20B served by Ollama. Local engines are preferred first for build, and a paid engine runs only when no local one can. In hybrid mode it takes overflow only after a wait, under a daily spend cap counted from the ledger. qwenloop, on Qwen, is the opt-in local alternative.',
-    source: { label: 'Decision record: gptossloop, the sovereign engine', href: VIBEY.gptossloopAdr },
+    title: 'A local engine you can switch on',
+    body: 'By default vibey builds with the Claude Code CLI, which sends code to a cloud model. When that is not acceptable, switch on the local engine, gptossloop (GPT-OSS 20B served by Ollama), and name it as the only one: `VIBEY_FEATURE_GPTOSSLOOP=1 vibey worker --provider gptossloop --engines gptossloop`. Design, decomposition, and build then use the local model. Design research still searches the web, so this keeps model calls local and is a different thing from having no network.',
+    source: { label: 'Decision record: the default engine', href: VIBEY.defaultEngineAdr },
   },
   {
     title: 'Built to run on your own hardware',
-    body: 'vibey runs on your macOS or Linux hosts against your own PostgreSQL, with no cloud control plane. The local runner never downloads model weights on its own: you install the model you choose, and for qwenloop that is an explicit `qwenloop model install`. Research on the local path reads only evidence an operator supplies, and it refuses to invent a citation.',
+    body: 'vibey runs on your macOS or Linux hosts against your own PostgreSQL, with no cloud control plane. The local runner never downloads model weights on its own: installing a model is always a step someone asks for. The model needs a machine with 24 GB of memory.',
     source: { label: 'The local runner’s README', href: VIBEY.localRunner },
   },
   {
@@ -333,7 +337,7 @@ export const governmentClaims: Claim[] = [
   },
   {
     title: 'Everything as code, behind the same gates',
-    body: 'The project’s rule is everything as code: branch protection, pipelines, policy, and infrastructure are declared in the repository and reconciled from it. Nobody sets them by hand on a settings page. Changes to the conductor pass the gates CI enforces: static security analysis (bandit), a dependency vulnerability audit (pip-audit), strict typing, enforced layering, and a 100% branch-coverage floor on each architectural layer.',
+    body: 'The project’s rule is everything as code: branch protection, pipelines, policy, and infrastructure are declared in the repository and reconciled from it. Nobody sets them by hand on a settings page. Changes to vibey pass the gates CI enforces: static security analysis (bandit), a dependency vulnerability audit (pip-audit), strict typing, enforced layering, and a 100% branch-coverage floor on every architectural layer except the terminal interface.',
     source: { label: 'Decision record: everything as code', href: VIBEY.everythingAsCodeAdr },
   },
   {
@@ -347,7 +351,7 @@ export const governmentClaims: Claim[] = [
 export const academiaItems: Claim[] = [
   {
     title: 'The research paper',
-    body: `${VIBEY.paperTitle} states the ledger invariant, the queue semantics, the no-loss handoff gate, and the gate-soundness argument formally. Its companion paper, on the exact-head release calculus, is in the same repository.`,
+    body: `${VIBEY.paperTitle} states the ledger invariant, the queue semantics, the no-loss handoff gate, and the gate-soundness argument formally. It also sets out the exact-head release calculus, which ties every automated verdict to one commit.`,
     source: { label: 'Read it online', href: VIBEY.paperHtml },
   },
   {
@@ -372,7 +376,7 @@ export const academiaItems: Claim[] = [
   },
   {
     title: 'Collaboration and research partnerships',
-    body: 'Some open questions worth a study: how the local path compares with paid engines on the same specifications, how the no-loss handoff gate behaves at scale, and live evaluation across the paid and the local engines. Propose a study, a course project, or a research partnership in Discussions or by email.',
+    body: 'Some open questions worth a study: how the local engine compares with paid engines on the same specifications, how the no-loss handoff gate behaves at scale, and live evaluation across the paid and the local engines. Propose a study, a course project, or a research partnership in Discussions or by email.',
     source: { label: 'Discussions', href: VIBEY.discussions },
   },
 ];

@@ -6,10 +6,10 @@ import { openSourcePackages, VIBEY_DISTRIBUTION } from '@/data/open-source';
 const byName = (name: string) => openSourcePackages.find((p) => p.name === name)!;
 
 describe('PackageLinks', () => {
-  it('links a runner to its source directory in the vibey repository', () => {
+  it('links an engine to its source directory in the vibey repository', () => {
     render(<p><PackageLinks pkg={byName('claudeloop')} /></p>);
     const link = screen.getByRole('link', { name: 'Source' });
-    expect(link).toHaveAttribute('href', 'https://github.com/the-vibey-project/vibey/tree/develop/src/vibey_runners/claude');
+    expect(link).toHaveAttribute('href', 'https://github.com/the-vibey-project/vibey/tree/develop/src/vibey/domain/claudeloop');
     expect(link).toHaveAttribute('target', '_blank');
     expect(link).toHaveAttribute('rel', 'noopener noreferrer');
   });
