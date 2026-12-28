@@ -5,25 +5,25 @@ import {
   VIBEY,
   academiaItems,
   audiences,
-  getStartedSteps,
+  firstRunSteps,
   governmentClaims,
-  helpWanted,
   nonprofitClaims,
+  thingsToTry,
 } from '@/data/audiences';
 import Dialogue from '@/components/Dialogue';
 import { INVITATION, quickstart } from '@/data/quickstart';
 import { OG_IMAGE } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Join Me: Help Build vibey',
+  title: 'Try vibey: A Free AI Principal Software Engineer',
   description:
-    'I’m looking for developers to help build vibey, a free and open-source AI principal software engineer. Here is how to get started. Nonprofits, universities and academia, and governments and military each have their own section.',
+    'vibey is a free and open-source AI principal software engineer for your Claude Code or Codex session. One command installs it. Here is how to run your first project, and what it offers nonprofits, universities, and governments.',
   alternates: { canonical: '/join-me' },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'Join Me: Help Build vibey | Adam Matthew Steinberger',
+    title: 'Try vibey: A Free AI Principal Software Engineer | Adam Matthew Steinberger',
     description:
-      'How developers get started on vibey, what it offers nonprofits, the research paper and book for universities, and what it offers governments and the military.',
+      'How to run your first project with vibey, what it offers nonprofits, the research paper and book for universities, and what it offers governments and the military.',
     url: 'https://vibewithadam.matthewsteinberger.com/join-me',
   },
 };
@@ -44,12 +44,11 @@ export default function JoinMePage() {
     <div>
       {/* Bottom line up front: who this page is for, in priority order. */}
       <section className="container mx-auto px-4 pt-8 pb-10 text-center">
-        <h1 className="text-4xl md:text-5xl font-bold text-[var(--color-text-primary)] mb-4">Join Me</h1>
+        <h1 className="text-4xl md:text-5xl font-bold text-[var(--color-text-primary)] mb-4">Try vibey</h1>
         <p className="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">
-          I&apos;m looking for developers to help build{' '}
-          <External href={VIBEY.repo}>vibey</External>, a free and
-          open-source AI principal software engineer that works beside Claude Code and Codex.
-          Everything you need to get started is below.
+          <External href={VIBEY.repo}>vibey</External> is a free and open-source AI principal
+          software engineer that works beside Claude Code and Codex. Its first stable release came
+          out in December 2026, and one command installs it.
         </p>
         <p className="mt-4 text-[var(--color-text-primary)] max-w-2xl mx-auto">{INVITATION}</p>
         <nav aria-label="Sections on this page" className="mt-8">
@@ -77,7 +76,7 @@ export default function JoinMePage() {
         <div className="max-w-3xl mx-auto">
           <p className="text-xs font-mono uppercase tracking-wider text-[var(--color-accent-blue)] mb-2">01 · Developers</p>
           <h2 id="developers-heading" className="text-3xl font-bold text-[var(--color-text-primary)] mb-4">
-            Help build vibey
+            Run it on your own machine
           </h2>
           <p className="text-[var(--color-text-muted)]">
             AI coding agents write code fast. Shipping it well still takes an engineer: someone to pin
@@ -96,36 +95,10 @@ export default function JoinMePage() {
             <Link href="/work/vibey-conductor" className={LINK}>how vibey works</Link>.
           </p>
 
-          <h3 className="text-2xl font-bold text-[var(--color-text-primary)] mt-10 mb-4">How to get started</h3>
-          <ol className="space-y-4 list-none pl-0">
-            {getStartedSteps.map((step, i) => (
-              <li key={step.title} className={`${CARD} p-5`}>
-                <h4 className="text-lg font-bold text-[var(--color-text-primary)] mb-2">
-                  <span className="font-mono text-[var(--color-accent-blue)] mr-2">{i + 1}.</span>
-                  {step.title}
-                </h4>
-                <p className="text-sm text-[var(--color-text-muted)] mb-0">
-                  <InlineCode text={step.body} />
-                </p>
-                {step.commands.length > 0 && (
-                  <pre className="mt-3 mb-0 overflow-x-auto"><code>{step.commands.join('\n')}</code></pre>
-                )}
-                {step.dialogue && <Dialogue dialogue={step.dialogue} label={`${step.title}, explained`} />}
-                {step.links.length > 0 && (
-                  <p className="text-sm mt-3 mb-0 flex flex-wrap gap-x-4 gap-y-1">
-                    {step.links.map((link) => (
-                      <External key={link.href} href={link.href}>{link.label}</External>
-                    ))}
-                  </p>
-                )}
-              </li>
-            ))}
-          </ol>
-
-          <h3 className="text-2xl font-bold text-[var(--color-text-primary)] mt-10 mb-2">Run it before you change it</h3>
+          <h3 className="text-2xl font-bold text-[var(--color-text-primary)] mt-10 mb-2">How to try it</h3>
           <p className="text-[var(--color-text-muted)] mb-4">
-            The installer takes about fifteen minutes, plus the download of a local model that stays off
-            until you switch it on. The default engine needs one Claude Code login.
+            You need macOS or Linux and one Claude Code login. The installer takes about fifteen
+            minutes, plus the download of a local model that stays off until you switch it on.
           </p>
           <ol className="space-y-2 list-none pl-0">
             {quickstart.map((step) => (
@@ -135,17 +108,47 @@ export default function JoinMePage() {
               </li>
             ))}
           </ol>
+          <p className="text-[var(--color-text-muted)] mt-4">
+            Good to know before you start: the default engine bills your own Claude account, and
+            spending is uncapped until you set <code>--max-cycle-dollars</code> or{' '}
+            <code>--max-cycle-turns</code>. The README keeps{' '}
+            <External href={VIBEY.limits}>the current list of limits</External>.
+          </p>
 
-          <h3 className="text-2xl font-bold text-[var(--color-text-primary)] mt-10 mb-4">Where help matters most</h3>
+          <h3 className="text-2xl font-bold text-[var(--color-text-primary)] mt-10 mb-4">What your first run is like</h3>
+          <ol className="space-y-4 list-none pl-0">
+            {firstRunSteps.map((step, i) => (
+              <li key={step.title} className={`${CARD} p-5`}>
+                <h4 className="text-lg font-bold text-[var(--color-text-primary)] mb-2">
+                  <span className="font-mono text-[var(--color-accent-blue)] mr-2">{i + 1}.</span>
+                  {step.title}
+                </h4>
+                <p className="text-sm text-[var(--color-text-muted)] mb-0">
+                  <InlineCode text={step.body} />
+                </p>
+                <Dialogue dialogue={step.dialogue} label={`${step.title}, explained`} />
+              </li>
+            ))}
+          </ol>
+
+          <h3 className="text-2xl font-bold text-[var(--color-text-primary)] mt-10 mb-4">Good first things to try</h3>
           <div className="space-y-4">
-            {helpWanted.map((item) => (
-              <div key={item.title} className={`${CARD} p-5`}>
-                <h4 className="text-lg font-bold text-[var(--color-text-primary)] mb-1">{item.title}</h4>
-                <p className="text-sm text-[var(--color-text-muted)] mb-2">{item.body}</p>
-                <p className="text-sm mb-0"><External href={item.source.href}>{item.source.label} →</External></p>
+            {thingsToTry.map((idea) => (
+              <div key={idea.title} className={`${CARD} p-5`}>
+                <h4 className="text-lg font-bold text-[var(--color-text-primary)] mb-1">{idea.title}</h4>
+                <p className="text-sm text-[var(--color-text-muted)] mb-2"><InlineCode text={idea.body} /></p>
+                <p className="text-sm mb-0"><External href={idea.source.href}>{idea.source.label} →</External></p>
               </div>
             ))}
           </div>
+
+          <h3 className="text-2xl font-bold text-[var(--color-text-primary)] mt-10 mb-2">Tell me how it went</h3>
+          <p className="text-[var(--color-text-muted)]">
+            Ask questions in <External href={VIBEY.discussions}>Discussions</External>,{' '}
+            <External href={VIBEY.newIssue}>report a bug</External>, or email me. If you end up
+            wanting to change something, it&apos;s MIT licensed and{' '}
+            <External href={VIBEY.contributing}>the contributing guide</External> shows how.
+          </p>
 
           <div className={`${CARD} border-[var(--color-accent-purple)]/30 p-6 mt-8`}>
             <h3 className="text-xl font-bold text-[var(--color-text-primary)] mb-2">Dogfooding: this site is built with it</h3>
@@ -160,8 +163,8 @@ export default function JoinMePage() {
               It got the mechanical work right: the page, the component variant, the footer and sitemap
               entries, the tests, and the docs. A human still had to fix three things afterward: the core
               routing criterion it skipped, a relative canonical, and first-person copy on a page that
-              speaks in the third person. That run used an early version. It is still
-              why the spec, the gates, and the review are the product.
+              speaks in the third person. That was months before
+              the stable release, and it is why the spec, the gates, and the review are the product.
             </p>
           </div>
         </div>

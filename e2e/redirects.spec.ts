@@ -29,7 +29,7 @@ test.describe('Retired pages redirect', () => {
     await expect(page).toHaveURL('/');
   });
 
-  test('the header offers Join Me, then Hire Me', async ({ page }) => {
+  test('the header offers Try vibey, then Hire Me', async ({ page }) => {
     await gotoAndDismiss(page, '/');
     await expect(page.locator('header a[href="/hire-me"]').first()).toBeAttached();
     await expect(page.locator('a[href="/join-me#developers"]').first()).toBeAttached();

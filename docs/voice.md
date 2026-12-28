@@ -29,7 +29,7 @@ The register of C. S. Lewis's talks and essays: a clear first-person voice, plai
 
 ## Teaching dialogues: Professor Feynman and Daniel
 
-Where a page teaches a concept (Novice to Navigator, how-to posts, the expertise pillars, the contributor path), the teaching is a short dialogue between **Professor Feynman** and **Daniel**, a student. The method is the Feynman method.
+Where a page teaches a concept (Novice to Navigator, how-to posts, the expertise pillars, the first run with vibey), the teaching is a short dialogue between **Professor Feynman** and **Daniel**, a student. The method is the Feynman method.
 
 Format, in Markdown:
 

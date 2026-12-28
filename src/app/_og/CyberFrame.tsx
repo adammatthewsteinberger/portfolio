@@ -158,7 +158,7 @@ export function CyberFrame({
             {`// ${kicker}`}
           </div>
           <div style={{ display: 'flex', fontSize: 15, letterSpacing: 3, color: og.magenta }}>
-            STATUS: BUILDING_IN_THE_OPEN
+            STATUS: STABLE_RELEASE_OUT
           </div>
         </div>
 
@@ -180,7 +180,7 @@ export function CyberFrame({
             }}
           >
             <div style={{ display: 'flex', width: 10, height: 10, borderRadius: 999, background: og.green, marginRight: 12 }} />
-            ADAM MATTHEW STEINBERGER · CONTRIBUTORS WELCOME
+            ADAM MATTHEW STEINBERGER · FREE AND OPEN SOURCE
           </div>
           <div style={{ display: 'flex', fontSize: 18, color: og.muted, letterSpacing: 1, whiteSpace: 'nowrap' }}>
             vibewithadam.matthewsteinberger.com

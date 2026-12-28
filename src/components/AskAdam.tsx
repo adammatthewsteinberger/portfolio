@@ -17,7 +17,7 @@ interface Citation {
 const MAX_TURNS = 6;
 
 const SUGGESTED_QUESTIONS = [
-  'How do I start contributing to vibey?',
+  'How do I try vibey?',
   'Can vibey run on local models?',
   'Is there a paper I can cite?',
   'Has he shipped RAG in production?',
@@ -87,7 +87,7 @@ export function AskAdam({ variant = 'widget' }: AskAdamProps = {}) {
             {NAME} is resting right now. It needs a live model key to answer. In the
             meantime, the{' '}
             <a href="/join-me" className={LINK_CLASSES}>
-              Join Me
+              Try vibey
             </a>{' '}
             page has the short version, or{' '}
             <a href="/contact" className={LINK_CLASSES}>
@@ -186,7 +186,7 @@ export function AskAdam({ variant = 'widget' }: AskAdamProps = {}) {
         {messages.length === 0 && (
           <div>
             <p className="text-sm text-[var(--color-text-muted)] mb-3">
-              Ask about Adam&apos;s work, vibey, or how to get involved. Every answer comes from what is
+              Ask about Adam&apos;s work, vibey, or how to try it. Every answer comes from what is
               on this site.
             </p>
             <div className="flex flex-wrap gap-2">

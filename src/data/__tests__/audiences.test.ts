@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { VIBEY, academiaItems, audiences, getStartedSteps, governmentClaims, helpWanted, nonprofitClaims } from '../audiences';
+import { VIBEY, academiaItems, audiences, firstRunSteps, governmentClaims, nonprofitClaims, thingsToTry } from '../audiences';
 
 describe('audiences', () => {
   it('are developers, then nonprofits, then universities and academia, then governments and military', () => {
@@ -10,33 +10,32 @@ describe('audiences', () => {
       expect(audience.summary.length).toBeGreaterThan(40);
       expect(audience.cta.length).toBeGreaterThan(0);
     }
-    expect(audiences[0].summary).toMatch(/looking for developers to help build vibey/i);
+    expect(audiences[0].summary).toMatch(/install it with one command/i);
   });
 });
 
 describe('the developer path', () => {
-  it('follows vibey’s CONTRIBUTING: set up, gates, issue, branch from develop, PR into develop', () => {
-    expect(getStartedSteps.map((s) => s.title)).toEqual([
-      'Set up the repository',
-      'Run the gates',
-      'Pick an issue',
-      'Branch from develop and commit conventionally',
-      'Open a pull request into develop',
+  it('walks through a first run: the questions, the build, the decision', () => {
+    expect(firstRunSteps.map((s) => s.title)).toEqual([
+      'It questions you first',
+      'It builds while you do something else',
+      'You decide on the result',
     ]);
-    const commands = getStartedSteps.flatMap((s) => s.commands);
-    expect(commands).toContain('git clone https://github.com/<you>/vibey.git && cd vibey');
-    expect(commands).toContain('uv run --extra dev vibey-gh setup');
-    expect(commands).toContain('uv run pytest tests/infrastructure/db/test_chaos.py -q');
-    expect(commands).toContain('git checkout -b feature/short-description develop');
-    const body = getStartedSteps.map((s) => s.body).join(' ');
-    expect(body).toMatch(/Conventional Commits/);
-    expect(body).toMatch(/a maintainer merges it, squashed, into develop/);
-    expect(body).toMatch(/good first issue/);
+    const body = firstRunSteps.map((s) => s.body).join(' ');
+    // Building starts only when a person accepts the specification, and deploying is opt-in.
+    expect(body).toMatch(/Building starts when you run `vibey design accept <project-id>`/);
+    expect(body).toMatch(/your main branch is left alone/);
+    expect(body).toMatch(/Nothing is deployed unless you opt in/);
   });
 
-  it('points help at real, linked work', () => {
-    expect(helpWanted.length).toBeGreaterThan(0);
-    for (const item of helpWanted) expect(item.source.href.startsWith(VIBEY.repo) || item.source.href.startsWith(VIBEY.docs)).toBe(true);
+  it('offers things to try, each linked to the guide that covers it', () => {
+    expect(thingsToTry.length).toBeGreaterThan(3);
+    for (const idea of thingsToTry) {
+      expect(idea.body.length).toBeGreaterThan(60);
+      expect(idea.source.href.startsWith(VIBEY.repo) || idea.source.href.startsWith(VIBEY.docs)).toBe(true);
+    }
+    // The local engine is opt-in and weaker, and the card says so.
+    expect(thingsToTry.find((idea) => /local model/i.test(idea.title))?.body).toMatch(/slower and weaker/);
   });
 });
 
@@ -96,12 +95,11 @@ describe('claims', () => {
     expect(VIBEY.paperHtml).toBe('https://the-vibey-project.github.io/vibey/main/paper/');
     expect(VIBEY.paperPdf).toBe('https://the-vibey-project.github.io/vibey/main/paper.pdf');
     expect(VIBEY.bookPdf).toBe('https://the-vibey-project.github.io/vibey/main/book.pdf');
-    expect(VIBEY.goodFirstIssues).toBe('https://github.com/the-vibey-project/vibey/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22');
   });
 
-  it('teaches each get-started step with a Feynman and Daniel dialogue of 6 to 10 turns', () => {
-    for (const step of getStartedSteps) {
-      const turns = step.dialogue ?? [];
+  it('teaches each first-run step with a Feynman and Daniel dialogue of 6 to 10 turns', () => {
+    for (const step of firstRunSteps) {
+      const turns = step.dialogue;
       expect(turns.length).toBeGreaterThanOrEqual(6);
       expect(turns.length).toBeLessThanOrEqual(10);
       expect(turns[0].speaker).toBe('Feynman');

@@ -17,7 +17,7 @@ const TITLE = 'Adam Matthew Steinberger | Staff Software Architect & AI Automati
 // Search engines truncate near 155 characters: the open-source pitch comes first
 // and fits whole; availability lives in /hire-me's description.
 const DESCRIPTION =
-  'vibey: a free, open-source AI principal software engineer for your Claude Code or Codex session, from the first question to reviewed code. Contributors welcome.';
+  'vibey: a free, open-source AI principal software engineer for your Claude Code or Codex session, from the first question to reviewed code. Try it today.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -64,7 +64,7 @@ export default function Home() {
           release came out in December 2026.
         </p>
         <p className="text-lg text-[var(--color-text-primary)] max-w-2xl mx-auto md:mx-0 mb-8">
-          I&apos;m looking for developers to help build it. {INVITATION}
+          {INVITATION}
         </p>
         <div className="flex flex-wrap gap-3 justify-center md:justify-start mb-6">
           <Link
@@ -310,8 +310,8 @@ export default function Home() {
       {/* Final CTA: the same memo as the top */}
       <section className="container mx-auto px-4 py-12">
         <div className="max-w-2xl mx-auto text-center bg-gradient-to-br from-[var(--color-accent-blue)]/10 to-[var(--color-accent-green)]/10 border border-[var(--color-accent-blue)]/30 rounded-xl p-10">
-          <h2 className="text-2xl font-bold text-[var(--color-text-primary)] mb-3">Join Me</h2>
-          <p className="text-[var(--color-text-muted)] mb-8">{INVITATION}</p>
+          <h2 className="text-2xl font-bold text-[var(--color-text-primary)] mb-3">Try vibey</h2>
+          <p className="text-[var(--color-text-muted)] mb-8">One command installs it. {INVITATION}</p>
           <Link
             href="/join-me"
             className="inline-flex items-center gap-2 px-8 py-3 bg-[var(--color-accent-blue)] hover:bg-[var(--color-accent-blue-light)] font-bold rounded-lg transition-colors no-underline"

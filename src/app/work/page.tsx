@@ -130,16 +130,16 @@ export default function WorkPage() {
       {/* Call to Action */}
       <section className="container mx-auto px-4 py-16 text-center">
         <h2 className="text-2xl font-bold mb-4 bg-gradient-to-r from-[var(--color-accent-blue)] to-[var(--color-accent-blue-light)] bg-clip-text text-transparent">
-          Build the Next One in the Open
+          Try the Tool Behind the Practices
         </h2>
         <p className="text-xl text-[var(--color-text-muted)] mb-8 max-w-2xl mx-auto">
           The practices behind these case studies now go into vibey, which is open source and MIT
-          licensed. I&apos;m looking for developers to help build it.
+          licensed. Install it with one command and run it on a project of your own.
         </p>
         <div className="flex gap-4 justify-center flex-wrap">
           <Link href="/join-me" className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-accent-blue)] hover:bg-[var(--color-accent-blue-light)] text-white font-bold rounded-lg transition-colors no-underline">
             <Icon name="code-branch" />
-            Join Me
+            Try vibey
           </Link>
           <Link href="/expertise" className="inline-flex items-center gap-2 px-6 py-3 border-2 border-[var(--color-accent-blue)] text-[var(--color-accent-blue)] hover:bg-[var(--color-accent-blue)] hover:text-white font-bold rounded-lg transition-colors no-underline">
             <Icon name="layer-group" />

@@ -131,8 +131,8 @@ export default function StoryPage() {
             <p>
               I hold myself to a plain test: if I cannot explain an idea to a newcomer in
               ordinary words, I have not understood it yet. That is why the teaching on this
-              site, in the Novice to Navigator series and in the guide for people who want to
-              help build vibey, is written as a conversation between Professor Feynman and a
+              site, in the Novice to Navigator series and in the guide to a first run
+              with vibey, is written as a conversation between Professor Feynman and a
               student named Daniel. Each idea is explained twice, once the way an expert says it
               and once the way a friend would.
             </p>
@@ -164,11 +164,12 @@ export default function StoryPage() {
                 The Vizius Group
               </a>
               , a cybersecurity firm in Greenville. The year ended in August 2026. What I&apos;m
-              building now is{' '}
+              building since is{' '}
               <Link href="/join-me" className="text-[var(--color-accent-blue)] hover:underline">
                 vibey
               </Link>
-              , in the open, and I&apos;m looking for developers to build it with me.
+              , in the open. Its first stable release came out in December 2026, and it&apos;s yours
+              to try.
             </p>
             <p>
               The year was dense. I was sole architect of the firm&apos;s{' '}
@@ -274,7 +275,7 @@ export default function StoryPage() {
               className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-accent-blue)] hover:bg-[var(--color-accent-blue-light)] font-bold rounded-lg transition-colors no-underline"
               style={{ color: '#ffffff' }}
             >
-              Help build vibey →
+              Try vibey →
             </Link>
           </div>
         </div>

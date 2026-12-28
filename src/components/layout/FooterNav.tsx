@@ -10,10 +10,10 @@ interface FooterLink {
 
 const NEWSLETTER = { href: 'https://eepurl.com/jiYXCQ', label: 'Newsletter', external: true };
 
-// Join Me first: it is the primary page (developers, then nonprofits,
+// Try vibey first: it is the primary page (developers, then nonprofits,
 // universities and academia, and governments and military).
 const links: FooterLink[] = [
-  { href: '/join-me', label: 'Join Me' },
+  { href: '/join-me', label: 'Try vibey' },
   { href: '/chat', label: 'Ask about Adam' },
   { href: '/work', label: 'Work' },
   { href: '/expertise', label: 'Expertise' },

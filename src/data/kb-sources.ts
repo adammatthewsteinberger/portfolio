@@ -9,8 +9,9 @@
  */
 
 import { availabilityHeading } from '@/lib/availability';
-import { VIBEY, academiaItems, audiences, type AudienceId, getStartedSteps, governmentClaims, helpWanted, nonprofitClaims } from './audiences';
+import { VIBEY, academiaItems, audiences, type AudienceId, firstRunSteps, governmentClaims, nonprofitClaims, thingsToTry } from './audiences';
 import { teachingText } from './dialogue';
+import { quickstart } from './quickstart';
 import { essaysSection } from './essays';
 import { writingArticlesSection } from './writingArticles';
 import { booksSummary } from './books';
@@ -66,25 +67,27 @@ export function joinMeChunks(): KBSource[] {
     {
       id: 'join-me-overview',
       url: '/join-me',
-      title: 'Join Me',
+      title: 'Try vibey',
       section: 'Who the site is for',
-      text: `Adam is looking for developers to help build vibey, his free and open-source AI principal software engineer (${VIBEY.repo}, MIT licensed, installed with one command or with uv tool install vibey-engine; the PyPI distribution is vibey-engine and the command it installs is vibey). The /join-me page has these sections, in this order: ${audiences
+      text: `Adam invites developers to try vibey, his free and open-source AI principal software engineer (${VIBEY.repo}, MIT licensed, installed with one command or with uv tool install vibey-engine; the PyPI distribution is vibey-engine and the command it installs is vibey). The /join-me page has these sections, in this order: ${audiences
         .map((a) => `${a.title} (${a.href}): ${a.summary}`)
-        .join(' ')} Volunteers in Albany, Greenville, or anywhere in the US (remote) are welcome and encouraged to get involved at any time. Contact: adam@matthewsteinberger.com.`,
+        .join(' ')} Its first stable release came out in December 2026. Contact: adam@matthewsteinberger.com.`,
     },
     {
       id: 'join-me-developers',
       url: developers.href,
-      title: 'Join Me',
-      section: 'Developers: how to get started',
-      text: `How to get started contributing to vibey: ${getStartedSteps
-        .map((step, i) => `${i + 1}. ${step.title}. ${plain(step.body)}${step.commands.length ? ` Commands: ${step.commands.join('; ')}.` : ''}${teachingText(step.dialogue)}`)
-        .join(' ')} Where help matters most: ${helpWanted.map((h) => `${h.title}: ${h.body}`).join(' ')}`,
+      title: 'Try vibey',
+      section: 'Developers: how to try vibey',
+      text: `How to try vibey, command by command: ${quickstart
+        .map((step, i) => `${i + 1}. ${step.cmd} (${step.note})`)
+        .join(' ')} What a first run is like: ${firstRunSteps
+        .map((step, i) => `${i + 1}. ${step.title}. ${plain(step.body)}${teachingText(step.dialogue)}`)
+        .join(' ')} Good first things to try: ${thingsToTry.map((idea) => `${idea.title}: ${plain(idea.body)}`).join(' ')} Questions go to GitHub Discussions (${VIBEY.discussions}) and bugs to ${VIBEY.newIssue}. The code is MIT licensed and takes pull requests; the contributing guide is at ${VIBEY.contributing}.`,
     },
     {
       id: 'join-me-nonprofits',
       url: nonprofits.href,
-      title: 'Join Me',
+      title: 'Try vibey',
       section: 'Nonprofits',
       text: `What vibey offers nonprofits: ${nonprofitClaims
         .map((c) => `${c.title}: ${plain(c.body)}`)
@@ -93,7 +96,7 @@ export function joinMeChunks(): KBSource[] {
     {
       id: 'join-me-academia',
       url: academia.href,
-      title: 'Join Me',
+      title: 'Try vibey',
       section: 'Universities and academia',
       text: `What vibey offers universities and researchers: ${academiaItems
         .map((c) => `${c.title}: ${plain(c.body)}`)
@@ -102,7 +105,7 @@ export function joinMeChunks(): KBSource[] {
     {
       id: 'join-me-governments',
       url: governments.href,
-      title: 'Join Me',
+      title: 'Try vibey',
       section: 'Governments and military',
       text: `What vibey offers governments and military organizations: ${governmentClaims
         .map((c) => `${c.title}: ${plain(c.body)}`)
@@ -201,7 +204,7 @@ Roles that do not fit: pure front-end or design roles with no backend/architectu
     section: 'Who Adam is',
     text: `Adam Matthew Steinberger is a Staff Software Architect and AI Automation Engineer based in Albany, New York, and Greenville, South Carolina. He builds AI systems that run inside enterprise environments: production platforms that handle real data, real security requirements, and real organizational complexity. He has 13+ years of professional software engineering experience. After those years, the hard part of the work is the design: a system shaped so that the people who inherit it receive a product that just works. That means architecture before code, juniors trained in parallel, and handoffs that hold.
 His method on every engagement: ${method.join(', then ').toLowerCase()}.
-What a team gets from Adam: decisions written down where the next engineer will find them, with the reasons and the sources, for the same reason a RAG pipeline cites its sources; one hard problem carried through to a lasting fix, with long stretches of focused time given to it; architecture settled before code, and juniors trained alongside, so the system ends up in the hands of someone who can own it; remote work from Albany, New York and Greenville, South Carolina, with a written record that carries the work across any distance; free and open-source software built in public, and an open door for a connection or a coffee. Volunteers in Albany, Greenville, or anywhere in the US (remote) are welcome to get involved.
+What a team gets from Adam: decisions written down where the next engineer will find them, with the reasons and the sources, for the same reason a RAG pipeline cites its sources; one hard problem carried through to a lasting fix, with long stretches of focused time given to it; architecture settled before code, and juniors trained alongside, so the system ends up in the hands of someone who can own it; remote work from Albany, New York and Greenville, South Carolina, with a written record that carries the work across any distance; free and open-source software built in public, and an open door for a connection or a coffee.
 Before Vizius: four consulting engagements in six months through Adam Matthew Steinberger LLC (a self-hosted RAG chatbot, a cloud RAG chatbot, a production push-notification system, and a codebase review with a refactor roadmap), and two years moving Lima One Capital's integration layer from Mulesoft to NestJS microservices.`,
   },
   {
@@ -211,7 +214,7 @@ Before Vizius: four consulting engagements in six months through Adam Matthew St
     section: 'How Adam thinks about systems',
     text: `How Adam thinks about systems. He begins by taking the disguise off the problem: a request for a chatbot is usually a question about where a company keeps what it knows, and a request for automation is usually a question about which steps in a long manual process anyone still understands. He keeps asking why until the answer fits in one sentence. Then he holds the whole system in mind at once: the data, the people who touch it, the vendor behind the model, and the failure that has not happened yet. Most outages live in the seams between those parts, so he draws the seams first, and a design document comes before code. He notices the row that does not match: the one document that contradicts the other nine hundred is usually the one that matters, so he follows that row until he knows why it differs. The documentation is a deliverable, written as the work happens.
 When he automates a process, he looks for the few steps that carry the weight and gives the rest to the machine. A model earns its place by passing checks he writes for it, he runs those checks on a local model before trusting any vendor's claim, and a person approves every step that matters. He learns a domain to the bottom: insurance, toll billing, lab calibration, identity governance, and payroll each arrived unfamiliar, and each time he stayed until he could draw the whole of it from memory and explain it to a junior engineer.
-His plain test is that an idea he cannot explain to a newcomer in ordinary words is an idea he has not yet understood. That is why the teaching on this site, in the Novice to Navigator series and in the guide for people who want to help build vibey, is written as a conversation between Professor Feynman and a student named Daniel.`,
+His plain test is that an idea he cannot explain to a newcomer in ordinary words is an idea he has not yet understood. That is why the teaching on this site, in the Novice to Navigator series and in the guide to a first run with vibey, is written as a conversation between Professor Feynman and a student named Daniel.`,
   },
   {
     id: 'story-vizius',
@@ -254,7 +257,7 @@ His plain test is that an idea he cannot explain to a newcomer in ordinary words
     url: '/work/vibey-conductor',
     title: 'vibey: Ledger-Mediated Orchestration',
     section: 'What vibey guarantees',
-    text: `vibey is Adam's free and open-source (MIT, PyPI, vibey-engine) AI principal software engineer: a copilot for a Claude Code or Codex session that takes work from the first question to reviewed code. It questions you until the specification is testable, plans, builds each piece in its own git worktree, runs the checks, repairs what fails, and brings the result back for a person to decide. It works beside Claude Code and Codex and drives them; it does not replace them. ${evidenceText(vibeyGuarantees)} Can vibey run on local models? Yes, when you switch one on. The default engine is the Claude Code CLI, which is paid and sends code to a cloud model. The local engine is gptossloop (GPT-OSS 20B on Ollama), switched on with VIBEY_FEATURE_GPTOSSLOOP=1; it costs nothing per token, needs a machine with 24 GB of memory, and is slower and weaker than the paid engines. Once it is on, build work goes to it first. Design research still searches the web. Limits: spending is uncapped until you set a cap, and the full pipeline was validated live on an earlier set of engines and has not been repeated on today's. Adam began vibey in July 2026, and its first stable release came out in December 2026. Its hard calls are argued in more than 140 architecture decision records. The design is written up in the paper "Ledger-Mediated Orchestration: Vendor-Independent Autonomous Software Delivery over a Pool of Coding Agents" (not refereed), published at ${VIBEY.paperHtml}. Contributors are welcome; start at /join-me#developers.`,
+    text: `vibey is Adam's free and open-source (MIT, PyPI, vibey-engine) AI principal software engineer: a copilot for a Claude Code or Codex session that takes work from the first question to reviewed code. It questions you until the specification is testable, plans, builds each piece in its own git worktree, runs the checks, repairs what fails, and brings the result back for a person to decide. It works beside Claude Code and Codex and drives them; it does not replace them. ${evidenceText(vibeyGuarantees)} Can vibey run on local models? Yes, when you switch one on. The default engine is the Claude Code CLI, which is paid and sends code to a cloud model. The local engine is gptossloop (GPT-OSS 20B on Ollama), switched on with VIBEY_FEATURE_GPTOSSLOOP=1; it costs nothing per token, needs a machine with 24 GB of memory, and is slower and weaker than the paid engines. Once it is on, build work goes to it first. Design research still searches the web. Limits: spending is uncapped until you set a cap, and the full pipeline was validated live on an earlier set of engines and has not been repeated on today's. Adam began vibey in July 2026, and its first stable release came out in December 2026. Its hard calls are argued in more than 140 architecture decision records. The design is written up in the paper "Ledger-Mediated Orchestration: Vendor-Independent Autonomous Software Delivery over a Pool of Coding Agents" (not refereed), published at ${VIBEY.paperHtml}. To try it, start at /join-me#developers.`,
   },
   {
     id: 'engineering-influence',
@@ -314,6 +317,6 @@ His plain test is that an idea he cannot explain to a newcomer in ordinary words
     url: '/chat',
     title: 'Ask about Adam',
     section: 'Chat',
-    text: `"Ask about Adam" is a small RAG chat assistant that answers questions about Adam's work, his technical stack, his open-source project vibey, and how to get involved. It lives full-page at https://chatwithadam.matthewsteinberger.com (also reachable at /chat) and as an inline widget on the homepage. It answers only using facts published on this site and is capped at six questions per session. For anything more, visitors can use the contact form or read the Join Me page.`,
+    text: `"Ask about Adam" is a small RAG chat assistant that answers questions about Adam's work, his technical stack, his open-source project vibey, and how to try it. It lives full-page at https://chatwithadam.matthewsteinberger.com (also reachable at /chat) and as an inline widget on the homepage. It answers only using facts published on this site and is capped at six questions per session. For anything more, visitors can use the contact form or read the Try vibey page.`,
   },
 ];

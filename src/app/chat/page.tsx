@@ -10,7 +10,7 @@ const CHAT_URL = 'https://chatwithadam.matthewsteinberger.com/';
 export const metadata: Metadata = {
   title: 'Ask about Adam',
   description:
-    "A small RAG assistant that answers questions about Adam Matthew Steinberger's work, his open-source project vibey, and how to get involved, using only what's on his site.",
+    "A small RAG assistant that answers questions about Adam Matthew Steinberger's work, his open-source project vibey, and how to try it, using only what's on his site.",
   alternates: {
     canonical: CHAT_URL,
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     images: [OG_IMAGE],
     title: 'Ask about Adam | Adam Matthew Steinberger',
     description:
-      "A small RAG assistant that answers questions about Adam's work, vibey, and how to get involved, using only what's on his site.",
+      "A small RAG assistant that answers questions about Adam's work, vibey, and how to try it, using only what's on his site.",
     url: CHAT_URL,
   },
 };
@@ -31,7 +31,7 @@ export default function ChatPage() {
           Ask about Adam
         </h1>
         <p className="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">
-          Ask about Adam&apos;s work, his open-source project vibey, or how to get involved. Answers
+          Ask about Adam&apos;s work, his open-source project vibey, or how to try it. Answers
           come only from what&apos;s on this site, and each session is capped at six questions.
         </p>
       </section>
@@ -42,7 +42,7 @@ export default function ChatPage() {
           <p className="mt-6 text-sm text-center text-[var(--color-text-muted)]">
             Prefer the short version? See{' '}
             <Link href="/join-me" className="underline hover:text-[var(--color-accent-blue)]">
-              Join Me
+              Try vibey
             </Link>{' '}
             or{' '}
             <Link href="/contact" className="underline hover:text-[var(--color-accent-blue)]">

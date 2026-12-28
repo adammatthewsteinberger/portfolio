@@ -152,9 +152,9 @@ export default function OpenSourcePage() {
 
       <section className="container mx-auto px-4 py-12 text-center">
         <p className="text-[var(--color-text-muted)] max-w-2xl mx-auto">
-          Want to run the whole stack, contribute, or just say hi?{' '}
+          Ready to run it on a project of your own?{' '}
           <Link href="/join-me" className="text-[var(--color-accent-blue)] hover:underline">
-            Join me
+            Try vibey
           </Link>
           .
         </p>

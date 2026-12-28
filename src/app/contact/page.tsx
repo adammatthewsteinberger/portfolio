@@ -8,12 +8,12 @@ import { audiences } from '@/data/audiences';
 export const metadata: Metadata = {
   title: 'Contact',
   description:
-    'Reach Adam Matthew Steinberger: to help build vibey, evaluate it for a nonprofit, university, or government, start a fixed-scope project, or hire. Replies within 24 hours.',
+    'Reach Adam Matthew Steinberger: ask about vibey, evaluate it for a nonprofit, university, or government, start a fixed-scope project, or hire. Replies within 24 hours.',
   alternates: { canonical: '/contact' },
   openGraph: {
     images: [OG_IMAGE],
     title: 'Contact | Adam Matthew Steinberger',
-    description: 'For contributors, nonprofits, universities and governments, project teams, and hiring teams. Replies within 24 hours.',
+    description: 'For developers, nonprofits, universities and governments, project teams, and hiring teams. Replies within 24 hours.',
     url: 'https://vibewithadam.matthewsteinberger.com/contact',
     siteName: 'Adam Matthew Steinberger',
     locale: 'en_US',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     images: [OG_IMAGE],
     title: 'Contact | Adam Matthew Steinberger',
-    description: 'For contributors, nonprofits, universities and governments, project teams, and hiring teams.',
+    description: 'For developers, nonprofits, universities and governments, project teams, and hiring teams.',
   },
 };
 
