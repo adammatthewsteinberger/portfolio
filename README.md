@@ -1,37 +1,37 @@
 # portfolio
 
-Source for [vibewithadam.matthewsteinberger.com](https://vibewithadam.matthewsteinberger.com): Adam Matthew Steinberger's site and the front door to vibey, his free and open-source AI principal software engineer. It is for three audiences, in this order: developers who want to try vibey, governments and military, and universities and academia. Portfolio, blog, a free 33-article course on AI chatbots for business, and an "Ask about Adam" widget that answers from the site's own content, all in one Next.js app. Full-page chat also lives at [chatwithadam.matthewsteinberger.com](https://chatwithadam.matthewsteinberger.com). Deprecated hosts (`hire.adam.*`, `chat.adam.*`) 301 to the canonical pair.
+This is the source of [vibewithadam.matthewsteinberger.com](https://vibewithadam.matthewsteinberger.com), Adam Matthew Steinberger's website. The site
+introduces vibey, his free and open-source AI principal software engineer.
+
+It is one Next.js app that holds:
+
+- [a first project with vibey](https://vibewithadam.matthewsteinberger.com/join-me), step by step
+- a portfolio, a blog and a free 33-article course on AI chatbots for business
+- "Ask about Adam", a chat widget that answers from the site's own pages
+
+It is written for developers who want to try vibey first, then governments and the military, then universities
+and academia.
 
 [![Live site](https://img.shields.io/badge/live-vibewithadam.matthewsteinberger.com-0a7ea4)](https://vibewithadam.matthewsteinberger.com)
-[![Next.js 16](https://img.shields.io/badge/Next.js-16-black)](https://nextjs.org)
-[![TypeScript strict](https://img.shields.io/badge/TypeScript-strict-3178c6)](tsconfig.json)
-[![License: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE) [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-blue)](LICENSE-CONTENT.md)
-
-## Why this repo exists
-
-- **It's the invitation, and it runs.** The primary page, [/join-me](https://vibewithadam.matthewsteinberger.com/join-me), walks a developer through a first project with vibey, then speaks to governments and the military, then to universities. Instead of a slide about RAG, the homepage has a RAG widget you can poke at.
-- **RAG with the boring parts included.** Feature flag, honeypot, per-IP rate limit, daily spend cap, 6-turn session cap, prompt that refuses to invent facts. All in `src/app/api/ask/` and `src/lib/ask/`.
-- **Content is Markdown.** 115 blog posts, 33 Novice to Navigator articles, and 20 case studies, each a `.md` file with typed frontmatter.
-- **Discoverability surfaces built in.** RSS (`/feed.xml`), sitemap, `llms.txt`, JSON-LD, per-page OG images.
-
-## Stack
-
-Next.js 16 (App Router) · React 19 · TypeScript 5 strict · Tailwind CSS v4 (CSS-native `@theme` tokens, no `tailwind.config.js`) · `react-markdown` + `gray-matter` · `@anthropic-ai/sdk` + `minisearch` (BM25, no vector DB) · Vitest + Testing Library (100% coverage enforced) · Playwright · Cloudflare Workers via `@opennextjs/cloudflare`.
+[![License: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE)
+[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-blue)](LICENSE-CONTENT.md)
 
 ## Quick start
 
-Node 22 (see `.nvmrc`).
+You need Node 22 (see `.nvmrc`). No environment variables are required.
 
 ```sh
 npm ci
-npm run dev            # http://localhost:3000; predev rebuilds the RAG knowledge base first
-npm test               # Vitest (pretest rebuilds the KB)
-npm run test:coverage  # must stay at 100% statements/branches/functions/lines
-npm run test:e2e       # Playwright (e2e/*.spec.ts)
-npm run lint && npm run typecheck
+npm run dev    # http://localhost:3000
 ```
 
-Everything works with zero environment variables. The "Ask about Adam" widget stays hidden unless both `ASK_BOT_ENABLED=true` and `ANTHROPIC_API_KEY` are set.
+Before you push, run the checks:
+
+```sh
+npm run lint && npm run typecheck
+npm run test:coverage  # must stay at 100%
+npm run test:e2e       # browser tests, with Playwright
+```
 
 <details>
 <summary>All npm scripts</summary>
@@ -54,59 +54,115 @@ Husky runs `lint-staged` + `typecheck` on pre-commit and `test` + `build` on pre
 
 </details>
 
-## Content architecture
+## What is worth copying
 
-```
+- **A chat widget with the dull parts done.** It has spending and rate limits, a trap for bots, and a rule against
+  inventing facts. [How it works](#the-ask-about-adam-widget) is below.
+- **Content is Markdown.** The 115 posts, 33 articles and 20 case studies are each one `.md` file with typed
+  frontmatter.
+- **Search engines and AI tools can read it.** It has an RSS feed (`/feed.xml`), a sitemap, `llms.txt`, JSON-LD and a
+  preview image for every page.
+
+## Add content
+
+```text
 src/content/
-├── blog/*.md        # 115 posts            → /blog/[slug]        (directory-scanned)
-├── articles/*.md    # 33 N2N articles      → /novice-to-navigator (metadata in src/data/articles.ts)
-└── projects/*.md    # 20 case studies      → /work/[slug]        (metadata in src/data/projects.ts)
-src/data/kb-sources.ts   # hand-reviewed text the RAG bot is allowed to answer from
-src/data/audiences.ts    # the three audiences and everything /join-me says to them
+  blog/       posts           /blog/[slug]
+  articles/   course          /novice-to-navigator
+  projects/   case studies    /work/[slug]
 ```
 
-Adding content = adding a `.md` file with the frontmatter schema in [`AGENTS.md`](./AGENTS.md#content-model--frontmatter-schemas), then (for articles/projects) an entry in the matching `src/data/*.ts` array. House rules that are enforced on purpose: no looking-for-work copy and no pricing anywhere on the site, no invented metrics in case studies, and the books are not for sale, with email capture only.
+1. Add a `.md` file. [`AGENTS.md`](./AGENTS.md#content-model--frontmatter-schemas) lists the frontmatter it needs.
+2. For an article or a case study, add an entry to `src/data/articles.ts` or `src/data/projects.ts` too. Posts are
+   found on their own.
 
-## The RAG widget (`/api/ask`)
+Two other files hold words that visitors read:
 
-1. `scripts/build-kb.ts` chunks `src/data/kb-sources.ts` plus live case-study and blog content into `src/generated/kb.json` (~900-char chunks; gitignored, rebuilt by npm pre-hooks so it's never stale).
-2. `src/lib/ask/kbIndex.ts` builds an in-memory MiniSearch (BM25) index on first request.
-3. `POST /api/ask` retrieves the top chunks, builds a per-request system prompt, and streams a Claude response (`max_tokens: 400`, thinking off for latency).
-4. `GET /api/ask` reports `{ enabled }`; the widget renders nothing when it's off.
+- `src/data/kb-sources.ts` is the hand-reviewed text the chat widget may answer from.
+- `src/data/audiences.ts` is everything `/join-me` says to its three audiences.
 
-Guardrails: honeypot field, per-IP rate limit and daily output-token cap (`src/lib/ask/rateLimit.ts`, in-memory and documented as best-effort), 6-turn session cap client- and server-side, and a system prompt that must cite the source page, may not invent facts, and points hiring or consulting questions at `/join-me`. When the daily spend cap is hit or Anthropic reports credit/billing exhaustion, visitors see a "The coffee has run out" message with a `/join-me` link (`src/lib/ask/messages.ts`) instead of a generic failure.
+**House rules:**
 
-| Env var | Effect |
-| --- | --- |
-| `ASK_BOT_ENABLED=true` | Turns the widget on (requires the key too) |
-| `ANTHROPIC_API_KEY` | Server-side only; never shipped to the client |
-| `GOOGLE_SITE_VERIFICATION` | Optional Search Console tag |
+- No page looks for work or shows a price.
+- Case studies hold no invented numbers.
+- The books are not for sale. Their pages only collect email addresses.
 
-Production deploys to Cloudflare Workers from `.github/workflows/deploy.yml` on push to `main` (`npm run deploy` from a logged-in machine; `npm run preview` runs the Worker locally). Pushes to `develop` deploy the preview Worker via `.github/workflows/deploy-preview.yml` to [preview.vibewithadam.matthewsteinberger.com](https://preview.vibewithadam.matthewsteinberger.com) and [preview.chatwithadam.matthewsteinberger.com](https://preview.chatwithadam.matthewsteinberger.com) (`SITE_ENV=preview`: `noindex`, preview banner, no analytics). `ASK_BOT_ENABLED` is a var in `wrangler.jsonc`; `ANTHROPIC_API_KEY` is a Worker secret.
+## The "Ask about Adam" widget
 
-## Docs & links
+The widget stays hidden until both `ASK_BOT_ENABLED=true` and `ANTHROPIC_API_KEY` are set. The same chat fills the page
+at [chatwithadam.matthewsteinberger.com](https://chatwithadam.matthewsteinberger.com).
 
-- [`AGENTS.md`](./AGENTS.md): the canonical agent/contributor guide (schemas, conventions, RAG internals). `CLAUDE.md`, `WARP.md`, `GEMINI.md`, `.agent`, `.agents` are symlinks to it.
-- [`SECURITY.md`](./SECURITY.md) · [`CONTRIBUTING.md`](./CONTRIBUTING.md) · [`LICENSE`](./LICENSE)
-- Live: [Try vibey](https://vibewithadam.matthewsteinberger.com/join-me) · [Work](https://vibewithadam.matthewsteinberger.com/work) · [Writing](https://vibewithadam.matthewsteinberger.com/writing) · [Novice to Navigator](https://vibewithadam.matthewsteinberger.com/novice-to-navigator) · [Books](https://vibewithadam.matthewsteinberger.com/books) · [Open source](https://vibewithadam.matthewsteinberger.com/open-source) · [RSS](https://vibewithadam.matthewsteinberger.com/feed.xml) · [llms.txt](https://vibewithadam.matthewsteinberger.com/llms.txt)
+**How a question is answered**
 
-## Related repos
+1. Before each build, `scripts/build-kb.ts` cuts the site's text into pieces of about 900 characters. It writes them to
+   `src/generated/kb.json`, which Git ignores.
+2. The first request builds a keyword index in memory with MiniSearch. There is no vector database.
+3. `POST /api/ask` finds the best pieces, puts them in the prompt and streams Claude's answer, up to 400 tokens.
 
-Open source (MIT): the whole family lives in one repository, **[the-vibey-project/vibey](https://github.com/the-vibey-project/vibey)**, and ships as one PyPI distribution: `uv tool install vibey-engine` installs `vibey`, every `*loop` engine, and the tools ([PyPI](https://pypi.org/project/vibey-engine/) · [docs](https://the-vibey-project.github.io/vibey/main/)). Source: [vibey](https://github.com/the-vibey-project/vibey/tree/develop/src/vibey) · [claudeloop](https://github.com/the-vibey-project/vibey/tree/develop/src/vibey/domain/claudeloop) · [codexloop](https://github.com/the-vibey-project/vibey/tree/develop/src/vibey/domain/codexloop) · [gptossloop and qwenloop](https://github.com/the-vibey-project/vibey/tree/develop/src/vibey/domain/qwenloop) · [vibey-gh](https://github.com/the-vibey-project/vibey/tree/develop/docs/gh) · [vibey-bootstrap](https://github.com/the-vibey-project/vibey/tree/develop/docs/bootstrap) · [vibey-skills](https://github.com/the-vibey-project/vibey/tree/develop/plugins)
+`GET /api/ask` says whether the widget is on.
 
-Also open source (MIT, on PyPI): **[engineering-influence](https://github.com/the-vibey-project/engineering-influence)**, the pipeline that writes a book and builds the files KDP asks for ([PyPI](https://pypi.org/project/engineering-influence/); case study at [/work/engineering-influence](https://vibewithadam.matthewsteinberger.com/work/engineering-influence)).
+**What keeps it safe and cheap**
 
-Also open source (MIT): **[arcadia](https://github.com/the-vibey-project/arcadia)**, the engine behind [Learn with Adam](https://learnwithadam.matthewsteinberger.com), the short courses built from Adam's books and code (the first chapter of every course is free).
+- A hidden form field catches bots.
+- Each address has a rate limit, and each day has a cap on output. Both live in memory, so they are best-effort
+  (`src/lib/ask/rateLimit.ts`).
+- A session stops after 6 turns. The browser and the server both check.
+- The prompt must name its source page and may not invent facts. It sends questions about hiring to `/join-me`.
+- When the daily cap is reached or the account runs out of credit, visitors see "The coffee has run out" and a link to
+  `/join-me` (`src/lib/ask/messages.ts`).
 
-Sites (private repository): humbleberger
+**Settings**
 
-## Contributing
+- `ASK_BOT_ENABLED=true` turns the widget on.
+- `ANTHROPIC_API_KEY` stays on the server and never reaches the browser.
+- `GOOGLE_SITE_VERIFICATION` is an optional Search Console tag.
 
-Free and open-source software. Issues and pull requests are welcome. Start with [`CONTRIBUTING.md`](./CONTRIBUTING.md) and [`AGENTS.md`](./AGENTS.md), or with the wider stack at [/join-me](https://vibewithadam.matthewsteinberger.com/join-me).
+## Deploy
 
-## License
+The site runs on Cloudflare Workers. A push deploys it:
 
-Code: [MIT](./LICENSE). Written content (posts, articles, case studies, service pages, curated prose): [CC BY 4.0](./LICENSE-CONTENT.md). Adam's name, likeness, and the book titles and cover art are reserved.
+- **`main`** goes to production, through `.github/workflows/deploy.yml`.
+- **`develop`** goes to the preview site, through `.github/workflows/deploy-preview.yml`. Preview has a
+  [site](https://preview.vibewithadam.matthewsteinberger.com) and a
+  [chat page](https://preview.chatwithadam.matthewsteinberger.com). It shows a banner, stays out of search engines and
+  runs no analytics.
+
+From a logged-in machine, `npm run deploy` does the same for production. `npm run preview` runs the Worker locally.
+
+`ASK_BOT_ENABLED` is set in `wrangler.jsonc`, and `ANTHROPIC_API_KEY` is a Worker secret. The old addresses `hire.adam.*`
+and `chat.adam.*` redirect permanently to the current two.
+
+## Built with
+
+- **App:** Next.js 16 (App Router), React 19 and strict TypeScript 5
+- **Styles:** Tailwind CSS v4, with its theme in CSS and no `tailwind.config.js`
+- **Content:** `react-markdown` and `gray-matter`
+- **Chat:** `@anthropic-ai/sdk` and `minisearch`
+- **Tests:** Vitest, Testing Library and Playwright
+- **Hosting:** Cloudflare Workers, through `@opennextjs/cloudflare`
+
+## Related projects
+
+All three are free, open source and MIT-licensed:
+
+- **[vibey](https://github.com/the-vibey-project/vibey)** is the AI principal software engineer. `uv tool install vibey-engine` installs it with all its
+  engines and tools ([documentation](https://the-vibey-project.github.io/vibey/main/)).
+- **[engineering-influence](https://github.com/the-vibey-project/engineering-influence)** writes a book and builds the
+  files Amazon KDP asks for ([case study](https://vibewithadam.matthewsteinberger.com/work/engineering-influence)).
+- **[arcadia](https://github.com/the-vibey-project/arcadia)** is the engine behind
+  [Learn with Adam](https://learnwithadam.matthewsteinberger.com). The first chapter of every course there is free.
+
+The Humbleberger site has its own private repository.
+
+## Contributing and license
+
+Issues and pull requests are welcome. Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) first, then
+[`AGENTS.md`](./AGENTS.md), the full guide for people and coding agents. `CLAUDE.md`, `WARP.md`, `GEMINI.md`, `.agent`
+and `.agents` all point to it. Report security problems as [`SECURITY.md`](./SECURITY.md) explains.
+
+- **Code:** [MIT](./LICENSE)
+- **Written content:** [CC BY 4.0](./LICENSE-CONTENT.md)
+- **Reserved:** Adam's name and likeness, and the books' titles and cover art
 
 ---
 
