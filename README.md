@@ -79,11 +79,12 @@ src/content/
 Two other files hold words that visitors read:
 
 - `src/data/kb-sources.ts` is the hand-reviewed text the chat widget may answer from.
-- `src/data/audiences.ts` is everything `/join-me` says to its three audiences.
+- `src/data/audiences.ts` is everything `/join-me` says to its four audiences.
 
 **House rules:**
 
-- No page looks for work or shows a price.
+- No page shows a price or sells open-ended consulting. `/freelance` offers fixed-scope projects, and `/hire-me` is for
+  employers.
 - Case studies hold no invented numbers.
 - The books are not for sale. Their pages only collect email addresses.
 
@@ -107,7 +108,8 @@ at [chatwithadam.matthewsteinberger.com](https://chatwithadam.matthewsteinberger
 - Each address has a rate limit, and each day has a cap on output. Both live in memory, so they are best-effort
   (`src/lib/ask/rateLimit.ts`).
 - A session stops after 6 turns. The browser and the server both check.
-- The prompt must name its source page and may not invent facts. It sends questions about hiring to `/join-me`.
+- The prompt must name its source page and may not invent facts. It sends hiring questions to `/hire-me`
+  and project questions to `/freelance`.
 - When the daily cap is reached or the account runs out of credit, visitors see "The coffee has run out" and a link to
   `/join-me` (`src/lib/ask/messages.ts`).
 
